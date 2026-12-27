@@ -2,6 +2,11 @@
 
 Неофіційний український текстовий переклад ПК-версії Vanquish зі Steam: ролики, діалоги, завдання, меню, HUD, досьє, описи зброї та заголовки, намальовані в текстурах.
 
+<img src="screenshots/menu.jpg" width="49%">
+<img src="screenshots/dialogue.jpg" width="49%">
+<img src="screenshots/objective.jpg" width="49%">
+<img src="screenshots/dossier.jpg" width="49%">
+
 ## Як встановити
 
 1. Завантажте архів із розділу [Releases](../../releases).
