@@ -1,0 +1,606 @@
+# UA is what the game shows. {67} is a button icon: keep it. | forces a line break.
+
+## option
+
+EN: CAMERA
+UA: КАМЕРА
+
+EN: SCREEN
+UA: ЕКРАН
+
+EN: CONTROLLER
+UA: КОНТРОЛЕР
+
+EN: VIBRATION
+UA: ВІБРАЦІЯ
+
+EN: AUDIO VOLUME
+UA: ГУЧНІСТЬ
+
+EN: VERTICAL CONTROL
+UA: ВЕРТИКАЛЬНА ВІСЬ
+
+EN: HORIZONTAL CONTROL
+UA: ГОРИЗОНТАЛЬНА ВІСЬ
+
+EN: CAMERA SPEED
+UA: ШВИДКІСТЬ КАМЕРИ
+
+EN: BRIGHTNESS LEVEL
+UA: ЯСКРАВІСТЬ
+
+EN: SUBTITLES
+UA: СУБТИТРИ
+
+EN: COM MESSAGES
+UA: РАДІОЗВ'ЯЗОК
+
+EN: LANGUAGE SELECT
+UA: ВИБІР МОВИ
+
+EN: VOICE
+UA: ГОЛОС
+
+EN: MESSAGES
+UA: ТЕКСТ
+
+EN: INTERFACE
+UA: ІНТЕРФЕЙС
+
+EN: JAPANESE
+UA: ЯПОНСЬКА
+
+EN: ENGLISH
+UA: ENGLISH
+
+EN: DEUTSCH
+UA: DEUTSCH
+
+EN: FRANÇAIS
+UA: FRANÇAIS
+
+EN: ESPAÑOL
+UA: ESPAÑOL
+
+EN: ITALIANO
+UA: ITALIANO
+
+EN: SDTV MODE
+UA: РЕЖИМ SDTV
+
+EN: KEYBOARD & MOUSE
+UA: КЛАВІАТУРА, МИША
+
+EN: Select difficulty from four settings (can be changed at any time):|Casual Auto, Casual, Normal, or Hard.
+UA: Виберіть одну із чотирьох складностей (можна змінити будь-коли):|легко (авто), легко, нормально або важко.
+
+EN: Select between two control types.
+UA: Вибрати один із двох типів керування.
+
+EN: Adjust volume levels for in-game music,|sound effects, and voice.
+UA: Змінити гучність музики,|звукових ефектів і голосу.
+
+EN: Adjust volume for in-game music.
+UA: Змінити гучність музики.
+
+EN: Adjust volume for in-game sound effects.
+UA: Змінити гучність звукових ефектів.
+
+EN: Adjust volume for in-game character voice.
+UA: Змінити гучність голосів персонажів.
+
+EN: Turn vibration effects on or off.
+UA: Увімкнути або вимкнути вібрацію.
+
+EN: Change between Casual Auto, Casual, Normal, and Hard settings at any|time. God Hard is available via NEW GAME or the MISSION select screen.
+UA: Складність (легко (авто), легко, нормально, важко) можна змінити будь-коли.|Божественну можна вибрати в НОВІЙ ГРІ або в меню МІСІЯ.
+
+EN: Change game difficulty setting.
+UA: Змінити складність гри.
+
+EN: Select between Casual Auto and Normal difficulty settings.|This setting can be changed any time.
+UA: Вибрати складність: легко (авто) або нормально.|Її можна змінити будь-коли.
+
+EN: Adjust keyboard and mouse controls.
+UA: Налаштувати клавіатуру й мишу.
+
+EN: Adjust graphics settings.
+UA: Налаштувати графіку.
+
+EN: Select normal or inverted vertical camera controls.
+UA: Звичайне або інвертоване керування камерою по вертикалі.
+
+EN: Select normal or inverted horizontal camera controls.
+UA: Звичайне або інвертоване керування камерою по горизонталі.
+
+EN: Change camera speed settings for the three camera|modes in Vanquish: Movement, Aiming, and Zoomed view.
+UA: Змінити швидкість камери для трьох режимів:|рух, прицілювання та наближення.
+
+EN: Adjust camera speed during movement.
+UA: Змінити швидкість камери під час руху.
+
+EN: Adjust camera speed during aiming.
+UA: Змінити швидкість камери під час прицілювання.
+
+EN: Adjust camera speed when using a weapon with a zoomed view.
+UA: Змінити швидкість камери для зброї з оптичним прицілом.
+
+EN: Turn in-game score display on or off.
+UA: Показувати або сховати рахунок під час гри.
+
+EN: Adjust screen brightness settings.
+UA: Змінити яскравість екрана.
+
+EN: Turn subtitles on or off.
+UA: Увімкнути або вимкнути субтитри.
+
+EN: Turn interface and com message text on or off.
+UA: Увімкнути або вимкнути текст інтерфейсу й радіопереговорів.
+
+EN: Select language for in-game voice, messages, and interface.
+UA: Вибрати мову голосу, повідомлень та інтерфейсу.
+
+EN: Interface language cannot be changed while in-game. Please return to|the Options screen in the title menu to change this setting.
+UA: Мову інтерфейсу не можна змінити під час гри.|Зробіть це в налаштуваннях головного меню.
+
+EN: Turn on or off zoomed text for certain elements such as control|messages. (Recommended for SDTV users.)
+UA: Збільшити текст деяких елементів, як-от підказок керування.|(Радимо для телевізорів SDTV.)
+
+EN: Boost (While moving) /|Smoke Break (While in cover)
+UA: Буст (у русі) /|перекур (в укритті)
+
+EN: Aim /|Activate AR Mode|(Must be combined with|Boost or Tactical Evade.)
+UA: Приціл /|режим AR|(разом із бустом|або ухиленням)
+
+EN: Reload / (Hold) Pick|Up/Exchange Weapon
+UA: Перезарядити / (тримати)|взяти, обміняти зброю
+
+EN: Fire Weapon
+UA: Стріляти
+
+EN: Throw Grenade
+UA: Кинути гранату
+
+EN: Enter Cover
+UA: Укриття
+
+EN: Tactical Evade|(In direction of left stick.)
+UA: Ухилитися|(у бік лівого стіка)
+
+EN: Melee Attack
+UA: Удар урукопаш
+
+EN: Pause
+UA: Пауза
+
+EN: Movement
+UA: Рух
+
+EN: Camera Control|(R3 to activate|weapon zoom.)
+UA: Керування камерою|(R3 вмикає|наближення)
+
+EN: Change to Weapon A
+UA: Взяти зброю A
+
+EN: Change to Weapon B
+UA: Взяти зброю B
+
+EN: Change to Weapon C
+UA: Взяти зброю C
+
+EN: Change Grenade Type
+UA: Змінити тип гранат
+
+EN: Camera Control|(Press right stick button to|activate weapon zoom.)
+UA: Керування камерою|(натисніть правий стік,|щоб наблизити)
+
+EN: {00}OK    {01}Back    {02}Default    {04}{05}Select
+UA: {00}ОК    {01}Назад    {02}Стандартно    {04}{05}Вибрати
+
+EN: {06}{07}Volume   {00}OK    {04}{05}Select
+UA: {06}{07}Гучність   {00}ОК    {04}{05}Вибрати
+
+EN: {06}{07}Camera Speed    {00}OK    {04}{05}Select
+UA: {06}{07}Швидкість камери    {00}ОК    {04}{05}Вибрати
+
+EN: {06}{07}Brightness    {00}OK
+UA: {06}{07}Яскравість    {00}ОК
+
+EN: {00}OK    {04}{05}Select     {0B}Scroll
+UA: {00}ОК    {04}{05}Вибрати     {0B}Гортати
+
+EN: {00}OK    {04}{05}Select
+UA: {00}ОК    {04}{05}Вибрати
+
+EN: {04}{05}Change Language    {06}{07}Select    {00}OK
+UA: {04}{05}Змінити мову    {06}{07}Вибрати    {00}ОК
+
+EN: {04}{05}Change Language    {00}OK
+UA: {04}{05}Змінити мову    {00}ОК
+
+EN: {00}Confirm    {01}Back    {15}Delete Key    {02}Restore Defaults  |{06}{07}Switch Between Key1/Key2    {04}{05}Select Option
+UA: {00}Підтвердити    {01}Назад    {15}Видалити клавішу    {02}Стандартні  |{06}{07}Клавіша 1 / клавіша 2    {04}{05}Вибрати дію
+
+EN: Return all settings to defaults?|(Game difficulty will not be reset.)
+UA: Повернути всі стандартні налаштування?|(Складність гри не зміниться.)
+
+EN: Text is currently being displayed. |You cannot change language settings at this time.
+UA: Зараз на екрані є текст.|Мову поки що змінити не можна.
+
+EN: Changing difficulty mid-game will default all|ranking data and achievements to the lowest difficulty|setting played.
+UA: Якщо змінити складність під час гри, рейтинг|і досягнення зарахуються за найнижчою|складністю, на якій ви грали.
+
+EN: Changing difficulty mid-game will default all|leaderboard data and achievements to the lowest|difficulty setting played.
+UA: Якщо змінити складність під час гри, таблиця лідерів|і досягнення зарахуються за найнижчою|складністю, на якій ви грали.
+
+EN: Return all settings to defaults?
+UA: Повернути всі стандартні налаштування?
+
+EN: MOUSE SENSITIVITY
+UA: ЧУТЛИВІСТЬ МИШІ
+
+EN: MOVE FORWARD
+UA: РУХ УПЕРЕД
+
+EN: MOVE BACKWARD
+UA: РУХ НАЗАД
+
+EN: STRAFE LEFT
+UA: РУХ ЛІВОРУЧ
+
+EN: STRAFE RIGHT
+UA: РУХ ПРАВОРУЧ
+
+EN: ENTER COVER
+UA: УКРИТТЯ
+
+EN: BOOST
+UA: БУСТ
+
+EN: FIRE WEAPON
+UA: СТРІЛЯТИ
+
+EN: MELEE ATTACK
+UA: УДАР УРУКОПАШ
+
+EN: AIM
+UA: ПРИЦІЛ
+
+EN: WEAPON ZOOM
+UA: НАБЛИЖЕННЯ
+
+EN: RELOAD
+UA: ЗАРЯДІТЬ
+
+EN: THROW GRENADE
+UA: КИНУТИ ГРАНАТУ
+
+EN: TACTICAL EVADE
+UA: УХИЛЕННЯ
+
+EN: SELECT WEAPON 1
+UA: ЗБРОЯ 1
+
+EN: SELECT WEAPON 2
+UA: ЗБРОЯ 2
+
+EN: SELECT WEAPON 3
+UA: ЗБРОЯ 3
+
+EN: CHANGE GRENADE
+UA: ЗМІНИТИ ГРАНАТУ
+
+EN: PREVIOUS WEAPON
+UA: ПОПЕРЕДНЯ
+
+EN: NEXT WEAPON
+UA: НАСТУПНА
+
+EN: OPEN MENU
+UA: МЕНЮ
+
+EN: SKIP EVENTS
+UA: ПРОПУСТИТИ РОЛИК
+
+EN: ACTIVATE BOMB
+UA: ПІДІРВАТИ БОМБУ
+
+EN: LOOK UP
+UA: ДИВИТИСЯ ВГОРУ
+
+EN: LOOK DOWN
+UA: ДИВИТИСЯ ВНИЗ
+
+EN: LOOK LEFT
+UA: ДИВИТИСЯ ЛІВОРУЧ
+
+EN: LOOK RIGHT
+UA: ДИВИТИСЯ ПРАВОРУЧ
+
+EN: UPDATED
+UA: ОНОВЛЕНО
+
+EN: IN USE
+UA: ЗАЙНЯТО
+
+EN: Adjust the speed of the camera when controlled with the mouse.|Normal, aiming, and zoomed camera speeds can all be altered.
+UA: Змінити швидкість камери для миші.|Окремо для руху, прицілювання та наближення.
+
+EN: Move forward.
+UA: Рухатися вперед.
+
+EN: Move backward.
+UA: Рухатися назад.
+
+EN: Strafe to the left.
+UA: Рухатися ліворуч.
+
+EN: Strafe to the right.
+UA: Рухатися праворуч.
+
+EN: Enter cover/perform action.
+UA: Сховатися в укриття / виконати дію.
+
+EN: Boost (while moving).
+UA: Увімкнути буст (у русі).
+
+EN: Fire your weapon.
+UA: Стріляти.
+
+EN: Perform a melee attack.
+UA: Ударити врукопаш.
+
+EN: Aim/AR Mode (when evading or in cover).
+UA: Прицілитися / режим AR (під час ухилення або в укритті).
+
+EN: Adjust zoom (when using a sniper rifle).
+UA: Змінити наближення (зі снайперською гвинтівкою).
+
+EN: Reload/Hold down to pick up or swap weapons.
+UA: Перезарядити / утримувати, щоб узяти або обміняти зброю.
+
+EN: Use a grenade.
+UA: Кинути гранату.
+
+EN: Perform an evasive move (while holding down a movement key).
+UA: Ухилитися (утримуючи клавішу руху).
+
+EN: Switch to main weapon 1.
+UA: Взяти основну зброю 1.
+
+EN: Switch to main weapon 2.
+UA: Взяти основну зброю 2.
+
+EN: Switch to main weapon 3.
+UA: Взяти основну зброю 3.
+
+EN: Switch grenade type.
+UA: Змінити тип гранат.
+
+EN: Select the previous weapon.
+UA: Взяти попередню зброю.
+
+EN: Select the next weapon.
+UA: Взяти наступну зброю.
+
+EN: Open the Pause Menu.
+UA: Відкрити меню паузи.
+
+EN: Skip an event.
+UA: Пропустити ролик.
+
+EN: This is a button that will keep you safe.
+UA: Ця кнопка вбереже вас від біди.
+
+EN: Look upward.
+UA: Дивитися вгору.
+
+EN: Look downward.
+UA: Дивитися вниз.
+
+EN: Look to the left.
+UA: Дивитися ліворуч.
+
+EN: Look to the right.
+UA: Дивитися праворуч.
+
+EN: Control settings have been changed.|Apply new settings?
+UA: Керування змінено.|Застосувати нові налаштування?
+
+EN: One or more keys have been|assigned to multiple controls.|Exit without saving changes?
+UA: Одну або кілька клавіш|призначено на кілька дій.|Вийти без збереження?
+
+EN: Restore default settings?
+UA: Повернути стандартні налаштування?
+
+EN: GRAPHICS
+UA: ГРАФІКА
+
+EN: VIDEO MEMORY USAGE
+UA: ВІДЕОПАМ'ЯТЬ
+
+EN: MB
+UA: МБ
+
+EN: OUTPUT MONITOR
+UA: МОНІТОР
+
+EN: RESOLUTION
+UA: РОЗДІЛЬНІСТЬ
+
+EN: DISPLAY MODE
+UA: РЕЖИМ ЕКРАНА
+
+EN: GRAPHICS QUALITY
+UA: ЯКІСТЬ ГРАФІКИ
+
+EN: ANTI-ALIASING
+UA: ЗГЛАДЖУВАННЯ
+
+EN: TEXTURE QUALITY
+UA: ЯКІСТЬ ТЕКСТУР
+
+EN: TEXTURE FILTERING
+UA: ФІЛЬТРАЦІЯ ТЕКСТУР
+
+EN: SHADOW QUALITY
+UA: ЯКІСТЬ ТІНЕЙ
+
+EN: SSAO QUALITY
+UA: ЯКІСТЬ SSAO
+
+EN: HDR
+UA: HDR
+
+EN: LOD
+UA: LOD
+
+EN: VSYNC
+UA: VSYNC
+
+EN: REFRESH RATE
+UA: ЧАСТОТА ОНОВЛЕННЯ
+
+EN: UI ON/OFF
+UA: ІНТЕРФЕЙС
+
+EN: UI LAYOUT
+UA: ВИГЛЯД ІНТЕРФЕЙСУ
+
+EN: MOTION BLUR
+UA: РОЗМИТТЯ В РУСІ
+
+EN: Select the monitor on which the game will be played.
+UA: Вибрати монітор, на якому йтиме гра.
+
+EN: Adjust the display resolution.|Higher resolutions require greater graphical processing power.
+UA: Змінити роздільність.|Вища потребує потужнішої відеокарти.
+
+EN: Change the screen mode.
+UA: Змінити режим екрана.
+
+EN: Adjust the quality of the graphics.
+UA: Змінити якість графіки.
+
+EN: Adjust the anti-aliasing quality.
+UA: Змінити якість згладжування.
+
+EN: Adjust the texture quality.
+UA: Змінити якість текстур.
+
+EN: Adjust the texture-filtering quality.
+UA: Змінити якість фільтрації текстур.
+
+EN: Adjust the shadow quality.
+UA: Змінити якість тіней.
+
+EN: Adjust the SSAO quality.
+UA: Змінити якість SSAO.
+
+EN: Toggle HDR on/off.
+UA: Увімкнути або вимкнути HDR.
+
+EN: Toggle LOD on/off.
+UA: Увімкнути або вимкнути LOD.
+
+EN: Toggle vertical syncing on/off.
+UA: Увімкнути або вимкнути VSync.
+
+EN: Adjust the display refresh rate.
+UA: Змінити частоту оновлення екрана.
+
+EN: Toggle the user interface on/off.|(Shortcut: F8)
+UA: Показати або сховати інтерфейс.|(Клавіша: F8)
+
+EN: Adjust the layout of the user interface.
+UA: Змінити розміщення інтерфейсу.
+
+EN: KEY 1
+UA: КЛАВІША 1
+
+EN: KEY 2
+UA: КЛАВІША 2
+
+EN: Graphics settings have been changed.|Apply new settings?
+UA: Графіку змінено.|Застосувати нові налаштування?
+
+EN: {00}OK    {06}{07}Layout of the user interface
+UA: {00}ОК    {06}{07}Розміщення інтерфейсу
+
+EN: Toggle motion blur on/off.
+UA: Увімкнути або вимкнути розмиття в русі.
+
+EN: Press the key you’d like to assign to this action.
+UA: Натисніть клавішу, яку хочете призначити на цю дію.
+
+EN: DEFAULT
+UA: СТАНДАРТНО
+
+EN: TYPE A
+UA: ТИП A
+
+EN: TYPE B
+UA: ТИП B
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 1 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 1 секунду.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 2 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 2 секунди.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 3 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 3 секунди.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 4 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 4 секунди.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 5 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 5 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 6 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 6 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 7 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 7 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 8 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 8 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 9 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 9 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 10 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 10 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 11 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 11 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 12 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 12 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 13 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 13 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 14 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 14 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 15 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 15 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 16 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 16 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 17 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 17 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 18 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 18 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 19 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 19 секунд.
+
+EN: Do you want to keep these settings?|Reverting to previous settings in 20 second.
+UA: Залишити ці налаштування?|Повернення до попередніх за 20 секунд.
+
+EN: One or more controls have not|been assigned to any key.|Exit without saving changes?
+UA: Одній або кільком діям|не призначено жодної клавіші.|Вийти без збереження?

@@ -1,0 +1,507 @@
+# Short strings the game inserts itself: weapon and enemy names, setting values, names on portraits.
+
+## core
+
+EN: SAVING...
+UA: ЗБЕРЕЖЕННЯ...
+
+## option
+
+EN: CASUAL AUTO
+UA: ЛЕГКО (АВТО)
+
+EN: CASUAL
+UA: ЛЕГКО
+
+EN: NORMAL
+UA: НОРМАЛЬНО
+
+EN: HARD
+UA: ВАЖКО
+
+EN: GOD HARD
+UA: БОЖЕСТВЕННО
+
+EN: TYPE A
+UA: ТИП A
+
+EN: TYPE B
+UA: ТИП B
+
+EN: INVERTED
+UA: ІНВЕРТОВАНО
+
+EN: AIMING
+UA: ПРИЦІЛ
+
+EN: ZOOM
+UA: НАБЛИЖЕННЯ
+
+EN: ON
+UA: УВІМК.
+
+EN: OFF
+UA: ВИМК.
+
+EN: MUSIC
+UA: МУЗИКА
+
+EN: EFFECTS
+UA: ЕФЕКТИ
+
+EN: VOICE
+UA: ГОЛОС
+
+EN: Space
+UA: Пробіл
+
+EN: UP
+UA: ВГОРУ
+
+EN: LEFT
+UA: ЛІВОРУЧ
+
+EN: DOWN
+UA: ВНИЗ
+
+EN: RIGHT
+UA: ПРАВОРУЧ
+
+EN: FULLSCREEN
+UA: ПОВНИЙ ЕКРАН
+
+EN: WINDOW
+UA: ВІКНО
+
+EN: LOW
+UA: НИЗЬКА
+
+EN: HIGH
+UA: ВИСОКА
+
+EN: CUSTOM
+UA: ВЛАСНА
+
+EN: NONE
+UA: НЕМАЄ
+
+EN: BILINEAR
+UA: БІЛІНІЙНА
+
+EN: TRILINEAR
+UA: ТРИЛІНІЙНА
+
+EN: DEFAULT
+UA: СТАНДАРТНО
+
+EN: MONITOR 1
+UA: МОНІТОР 1
+
+EN: MONITOR 2
+UA: МОНІТОР 2
+
+EN: MONITOR 3
+UA: МОНІТОР 3
+
+EN: MONITOR 4
+UA: МОНІТОР 4
+
+EN: BORDERLESS
+UA: БЕЗ РАМКИ
+
+EN: MULTI MONITOR
+UA: КІЛЬКА МОНІТОРІВ
+
+## hud
+
+EN: ASSAULT RIFLE
+UA: ШТУРМОВА ГВИНТІВКА
+
+EN: LFE GUN
+UA: LFE-ГАРМАТА
+
+EN: ROCKET LAUNCHER
+UA: РАКЕТНИЦЯ
+
+EN: SNIPER RIFLE
+UA: СНАЙПЕРСЬКА ГВИНТІВКА
+
+EN: LASER CANNON
+UA: ЛАЗЕРНА ГАРМАТА
+
+EN: SHOTGUN
+UA: ДРОБОВИК
+
+EN: DISK LAUNCHER
+UA: ДИСКОМЕТ
+
+EN: ANTI-ARMOR PISTOL
+UA: ПРОТИТАНКОВИЙ ПІСТОЛЕТ
+
+EN: HEAVY MACHINE GUN
+UA: ВАЖКИЙ КУЛЕМЕТ
+
+EN: LOCK-ON LASER
+UA: САМОНАВІДНИЙ ЛАЗЕР
+
+EN: BOOST MACHINE GUN
+UA: БУСТ-КУЛЕМЕТ
+
+EN: SNIPER RIFLE(S)
+UA: СНАЙПЕРСЬКА ГВИНТ. (ГЛ.)
+
+EN: UPGRADE
+UA: ПОКРАЩЕННЯ
+
+EN: HAND GRENADE
+UA: РУЧНА ГРАНАТА
+
+EN: EMP EMITTER
+UA: ЕМІ-ВИПРОМІНЮВАЧ
+
+EN: OVERHEATING...
+UA: ПЕРЕГРІВ...
+
+EN: CHECKPOINT
+UA: КОНТРОЛЬНА ТОЧКА
+
+EN: OBJECTIVE
+UA: ЗАВДАННЯ
+
+EN: ARMORED VEHICLE:
+UA: БРОНЕМАШИНА:
+
+EN: TRANSPORT:
+UA: ТРАНСПОРТ:
+
+EN: MONORAIL:
+UA: МОНОРЕЙКА:
+
+EN: ARGUS CORE:
+UA: ЯДРО АРГУСА:
+
+EN: UNKNOWN:
+UA: НЕВІДОМИЙ:
+
+EN: CRYSTAL VIPER:
+UA: КРИШТ. ГАДЮКА:
+
+EN: BUZZARD:
+UA: БАЗЗАРД:
+
+EN: BOGEY:
+UA: ЦІЛЬ:
+
+EN: BOGEY ALPHA:
+UA: ЦІЛЬ АЛЬФА:
+
+EN: BOGEY BRAVO:
+UA: ЦІЛЬ БРАВО:
+
+EN: ROBERT BURNS:
+UA: РОБЕРТ БЕРНС:
+
+EN: R.BURNS
+UA: Р.БЕРНС
+
+EN: J.BAKER
+UA: Д.БЕЙКЕР
+
+EN: C.REYES
+UA: К.РЕЙЄС
+
+EN: C.JAMES
+UA: К.ДЖЕЙМС
+
+EN: F.KENNEDY
+UA: Ф.КЕННЕДІ
+
+EN: P.MEYERS
+UA: П.МЕЄРС
+
+EN: J.MENDEZ
+UA: Х.МЕНДЕС
+
+EN: D.SHEA
+UA: Д.ШЕЙ
+
+EN: D.KARLIN
+UA: Д.КАРЛІН
+
+EN: M.RILEY
+UA: М.РАЙЛІ
+
+EN: J.MILLER
+UA: Д.МІЛЛЕР
+
+EN: P.NORTHROP
+UA: П.НОРТРОП
+
+EN: P.VESPI
+UA: П.ВЕСПІ
+
+EN: C.RIBADOU
+UA: К.РІБАДУ
+
+EN: B.STEED
+UA: Б.СТІД
+
+EN: A.LOMINACK
+UA: А.ЛОМІНАК
+
+EN: R.STEIN
+UA: Р.СТАЙН
+
+EN: A.RABBAT
+UA: А.РАББАТ
+
+EN: J.BOWERS
+UA: Д.БАВЕРС
+
+EN: R.O`CONNELL
+UA: Р.О`КОННЕЛЛ
+
+EN: M.KESSO
+UA: М.КЕССО
+
+EN: D.GRASSI
+UA: Д.ҐРАССІ
+
+EN: T.SMITHERS
+UA: Т.СМІЗЕРС
+
+EN: M.NEW
+UA: М.НЬЮ
+
+EN: S.NUTT
+UA: С.НАТТ
+
+EN: F.CANDIDE
+UA: Ф.КАНДІД
+
+EN: D.LAMBERT
+UA: Д.ЛАМБЕРТ
+
+EN: A.OTRIZ
+UA: А.ОРТІС
+
+EN: J.HARVEY
+UA: Д.ГАРВІ
+
+EN: T.JESSOP
+UA: Т.ДЖЕССОП
+
+EN: E.COHEN
+UA: Е.КОЕН
+
+EN: J.MACINTOSH
+UA: Д.МАКІНТОШ
+
+EN: A.SMITH
+UA: А.СМІТ
+
+EN: B.MARTINEZ
+UA: Б.МАРТІНЕС
+
+EN: S.RENO
+UA: С.РІНО
+
+EN: S.MIKAMI
+UA: С.МІКАМІ
+
+EN: E.SPANN
+UA: Е.СПЕНН
+
+EN: MIKE 7-2
+UA: МАЙК 7-2
+
+EN: DEVGRU GOLD 5
+UA: DEVGRU ГОЛД 5
+
+EN: GRAY FOX 1-5
+UA: ГРЕЙ ФОКС 1-5
+
+EN: ARGUS-CORE
+UA: АРГУС-ЯДРО
+
+EN: ARGUS-LEG
+UA: АРГУС-НОГА
+
+EN: ARGUS-ARM
+UA: АРГУС-РУКА
+
+EN: ARGUS-BACK
+UA: АРГУС-СПИНА
+
+EN: ARGUS-HEAD
+UA: АРГУС-ГОЛОВА
+
+EN: BIA
+UA: БІЯ
+
+EN: ROMANOV-N
+UA: РОМАНОВ-N
+
+EN: ROMANOV-F
+UA: РОМАНОВ-F
+
+EN: ROMANOV-G
+UA: РОМАНОВ-G
+
+EN: ROMANOV-D
+UA: РОМАНОВ-D
+
+EN: ARGUS
+UA: АРГУС
+
+EN: VIEW HOUND
+UA: В`Ю ГАУНД
+
+EN: TRANSPORT
+UA: ТРАНСПОРТ
+
+EN: GORGIE-USN
+UA: ГОРГІЙ-USN
+
+EN: GORGIE-USR
+UA: ГОРГІЙ-USR
+
+EN: GORGIE-USS
+UA: ГОРГІЙ-USS
+
+EN: GORGIE-USG
+UA: ГОРГІЙ-USG
+
+EN: MOA
+UA: МОА
+
+EN: SPYBIT
+UA: СПАЙБІТ
+
+EN: JELLYFISH-S
+UA: МЕДУЗА-S
+
+EN: JELLYFISH-M
+UA: МЕДУЗА-M
+
+EN: JELLYFISH-L
+UA: МЕДУЗА-L
+
+EN: UNKNOWN
+UA: НЕВІДОМИЙ
+
+EN: CRYSTAL VIPER
+UA: КРИШТ. ГАДЮКА
+
+EN: LIGHT TRANSPORT
+UA: ЛЕГКИЙ ТРАНСПОРТ
+
+EN: BUZZARD
+UA: БАЗЗАРД
+
+EN: SEARCH LIGHT
+UA: ПРОЖЕКТОР
+
+EN: AIR GATLING
+UA: ПОВІТР. ГАТЛІНГ
+
+EN: A-2 SPHERE
+UA: СФЕРА A-2
+
+EN: CHICANE
+UA: ШИКАН
+
+EN: TANK
+UA: ТАНК
+
+EN: JAMMING CORE
+UA: ЯДРО ГЛУШІННЯ
+
+EN: GATLING GUN
+UA: ГАТЛІНГ
+
+EN: MISSILE BATTERY
+UA: РАКЕТНА БАТАРЕЯ
+
+EN: BURNS
+UA: БЕРНС
+
+EN: UNKNOWN BOGEY
+UA: НЕВІДОМА ЦІЛЬ
+
+EN: BOGEY ALPHA
+UA: ЦІЛЬ АЛЬФА
+
+EN: BOGEY BRAVO
+UA: ЦІЛЬ БРАВО
+
+EN: SOLDIER
+UA: СОЛДАТ
+
+EN: HOWITZER
+UA: ГАУБИЦЯ
+
+EN: CANNON
+UA: ГАРМАТА
+
+EN: KREON
+UA: КРЕОН
+
+EN: RESCUE
+UA: ПОРЯТУНОК
+
+EN: BONUS
+UA: БОНУС
+
+## portraits
+
+EN: ELENA IVANOVA
+UA: ЕЛЕНА ІВАНОВА
+
+EN: SAM GIDEON
+UA: СЕМ ГІДЕОН
+
+EN: ROBERT BURNS
+UA: РОБЕРТ БЕРНС
+
+EN: PROF. CANDIDE
+UA: ПРОФ. КАНДІД
+
+EN: VICTOR ZAITSEV
+UA: ВІКТОР ЗАЙЦЕВ
+
+EN: DANIEL GRASSI
+UA: ДЕНІЕЛ ҐРАССІ
+
+EN: ADAM ORTIZ
+UA: АДАМ ОРТІС
+
+EN: ALEXANDER SMITH
+UA: АЛЕКСАНДР СМІТ
+
+EN: BEN MARTINEZ
+UA: БЕН МАРТІНЕС
+
+EN: DYLAN LAMBERT
+UA: ДІЛАН ЛАМБЕРТ
+
+EN: EVAN SPANN
+UA: ЕВАН СПЕНН
+
+EN: JASON MACINTOSH
+UA: ДЖ. МАКІНТОШ
+
+EN: MIKE NEW
+UA: МАЙК НЬЮ
+
+EN: SHINJI MIKAMI
+UA: ШІНДЗІ МІКАМІ
+
+EN: SPENCER RENO
+UA: СПЕНСЕР РІНО
+
+EN: STEVE NUTE
+UA: СТІВ НАТТ
+
+EN: TERRY SMITHERS
+UA: ТЕРРІ СМІЗЕРС

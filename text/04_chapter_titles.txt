@@ -1,0 +1,146 @@
+# UA is what the game shows. {67} is a button icon: keep it. | forces a line break.
+
+## tc000
+
+EN: LANDING
+UA: ВИСАДКА
+
+## tc001
+
+EN: BREACH
+UA: ПРОРИВ
+
+## tc002
+
+EN: GIANT
+UA: ГІГАНТ
+
+## tc003
+
+EN: RESCUE
+UA: ПОРЯТУНОК
+
+## tc004
+
+EN: TRUST
+UA: ДОВІРА
+
+## tc005
+
+EN: DARKNESS
+UA: ТЕМРЯВА
+
+## tc006
+
+EN: SEISMIC
+UA: ЗЕМЛЕТРУС
+
+## tc007
+
+EN: HOSTILE
+UA: ВОРОГ
+
+## tc008
+
+EN: RIVER
+UA: РІКА
+
+## tc009
+
+EN: RAPIDS
+UA: ПОРОГИ
+
+## tc010
+
+EN: NIGHTMARE
+UA: КОШМАР
+
+## tc011
+
+EN: STRUGGLE
+UA: БОРОТЬБА
+
+## tc012
+
+EN: ASSAULT
+UA: ШТУРМ
+
+## tc013
+
+EN: STRONGHOLD
+UA: ТВЕРДИНЯ
+
+## tc014
+
+EN: FORWARD
+UA: ВПЕРЕД
+
+## tc015
+
+EN: ATTACK
+UA: АТАКА
+
+## tc016
+
+EN: VERTIGO
+UA: ЗАПАМОРОЧЕННЯ
+
+## tc017
+
+EN: DRAGON
+UA: ДРАКОН
+
+## tc018
+
+EN: DESPAIR
+UA: ВІДЧАЙ
+
+## tc019
+
+EN: INFILTRATE
+UA: ПРОНИКНЕННЯ
+
+## tc020
+
+EN: PHANTOMS
+UA: ФАНТОМИ
+
+## tc021
+
+EN: SILENCE
+UA: ТИША
+
+## tc022
+
+EN: BRINK
+UA: НА МЕЖІ
+
+## tc023
+
+EN: MANEUVER
+UA: МАНЕВР
+
+## tc024
+
+EN: SLAVE
+UA: РАБ
+
+## tc025
+
+EN: EMANCIPATION
+UA: ЗВІЛЬНЕННЯ
+
+## tc026
+
+EN: DENOUEMENT
+UA: РОЗВ'ЯЗКА
+
+## tc027
+
+EN: SOLDIER
+UA: СОЛДАТ
+
+## tc028
+
+EN: DECEPTION
+UA: ОБМАН

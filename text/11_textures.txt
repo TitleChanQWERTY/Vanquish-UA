@@ -1,0 +1,55 @@
+# Words painted into textures. | splits the rows: keep the same number of rows as in EN.
+
+EN: PAUSED
+UA: ПАУЗА
+
+EN: MISSION|FAILED
+UA: МІСІЮ|ПРОВАЛЕНО
+
+EN: OPTIONS
+UA: НАЛАШТУВАННЯ
+
+EN: KEYBOARD|MOUSE
+UA: КЛАВІАТУРА|МИША
+
+EN: GRAPHIC|SETTINGS
+UA: НАЛАШТУВАННЯ|ГРАФІКИ
+
+EN: ACT
+UA: АКТ
+
+EN: MISSION
+UA: МІСІЯ
+
+EN: ACT|MISSION
+UA: АКТ|МІСІЯ
+
+EN: CHALLENGE
+UA: ВИПРОБУВАННЯ
+
+EN: CHALLENGE RESULT
+UA: ПІДСУМОК ВИПРОБУВАННЯ
+
+EN: CHALLENGE|ROUND
+UA: ВИПРОБУВАННЯ|РАУНД
+
+EN: ARMORY
+UA: АРСЕНАЛ
+
+EN: ON
+UA: ТАК
+
+EN: EQUIPPED
+UA: В РУКАХ
+
+EN: UNEQUIPPED
+UA: У ЗАПАСІ
+
+EN: LT. COL.
+UA: ПІДПОЛК.
+
+EN: WARNING:
+UA: УВАГА:
+
+EN: This game features flashing or blinking effects that may cause seizures or temporary loss of consciousness in a very small minority of players sensitive to bright or flashing lights or television screens. Players who have experienced any such symptoms in the past should consult a physician before playing this game. Should the game cause any adverse effects, discontinue playing and see a physician immediately.
+UA: Гра містить спалахи й миготливі ефекти, які в невеликої частки гравців, чутливих до яскравого або миготливого світла чи екранів, можуть спричинити напад або короткочасну непритомність. Якщо у вас уже бували такі симптоми, перед грою порадьтеся з лікарем. Якщо під час гри вам стане зле, припиніть гру й негайно зверніться до лікаря.

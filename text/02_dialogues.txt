@@ -1,0 +1,2294 @@
+# UA is what the game shows. {67} is a button icon: keep it. | forces a line break.
+
+## od100
+
+EN: Sam, you need to get to the hangar ASAP.
+UA: Семе, тобі треба якнайшвидше до ангара.
+
+EN: I’m doing my best here, Elena.
+UA: Роблю що можу, Елено.
+
+EN: ELENA:
+UA: ЕЛЕНА:
+
+EN: SAM:
+UA: СЕМ:
+
+## od108
+
+EN: The arrivals plaza for landing bay three is up ahead.
+UA: Попереду зала прибуття третього посадкового відсіку.
+
+EN: We’ve got heavy fighting in the plaza. Bravo, move forward but maintain cover.
+UA: У залі важкий бій. Браво, рухайтеся вперед, але тримайтеся укриттів.
+
+EN: Guess it’s time for the real thing.
+UA: Ну що ж, тепер усе по-справжньому.
+
+EN: Your suit is performing at nominal levels, Sam.
+UA: Костюм працює в межах норми, Семе.
+
+EN: Never had a girl say that to me before.
+UA: Дівчата мені такого ще не казали.
+
+EN: Get through that central gate!
+UA: Прорвіться крізь центральні ворота!
+
+EN: We aren’t going to get through it like this, sir!
+UA: Так ми крізь них не пройдемо, сер!
+
+EN: Can you see the gate on the left, Sam?
+UA: Бачиш ворота ліворуч, Семе?
+
+EN: Yeah.
+UA: Так.
+
+EN: If you go there, you should be able to flank the enemy from behind.
+UA: Звідти можна обійти ворога й ударити з тилу.
+
+EN: Look out! Friendly ship coming down!!
+UA: Обережно! Падає наш корабель!!
+
+EN: Good!|Move on through!
+UA: Добре!|Проходьте!
+
+EN: Here!
+UA: Сюди!
+
+EN: BURNS:
+UA: БЕРНС:
+
+## od110
+
+EN: A little warmer reception than I was hoping for.
+UA: Прийом тепліший, ніж я сподівався.
+
+EN: Enemy reinforcements are closing in on your position.
+UA: До вас наближається підкріплення ворога.
+
+EN: Are there any other ways to get up top?
+UA: Чи є інший шлях нагору?
+
+EN: It looks like you’re just going to have to fight through this one.
+UA: Схоже, доведеться пробиватися з боєм.
+
+EN: The gate’s open now.
+UA: Ворота відчинено.
+
+EN: Good. Let’s go!
+UA: Добре. Вперед!
+
+EN: Two enemy transports approaching from the rear.
+UA: Ззаду наближаються два ворожі транспорти.
+
+EN: Prepare to intercept enemy transports.
+UA: Готуйтеся перехопити ворожі транспорти.
+
+EN: Objective complete. Well done.
+UA: Завдання виконано. Чудова робота.
+
+EN: If you say so...
+UA: Якщо ти так кажеш...
+
+EN: No time for pissin’ in the wind.|Let’s go!
+UA: Нема коли клеїти дурня.|Вперед!
+
+EN: Gladly.
+UA: Залюбки.
+
+EN: I’ve opened the main gate.
+UA: Я відчинив головні ворота.
+
+EN: Bravo, advance through the gate, but keep it closed until reinforcements arrive.
+UA: Браво, заходьте у ворота, але тримайте їх зачиненими, доки не прийде підкріплення.
+
+EN: Hatches all open...
+UA: Усі люки відчиняються...
+
+EN: You’ve got rockets incoming! Brace yourselves!
+UA: Летять ракети! Тримайтеся!
+
+EN: It initiated its transformation.
+UA: Він почав трансформацію.
+
+EN: Most likely to connect to its generator and fire its large-radius laser.
+UA: Мабуть, з'єднується з генератором, щоб вистрілити потужним лазером.
+
+EN: Can you see the core at the center of its torso?
+UA: Бачиш ядро посеред тулуба?
+
+EN: That’s the generator!
+UA: Це генератор!
+
+EN: Burns, you hear that?
+UA: Бернсе, чув?
+
+EN: Yeah. I heard you. Bravo, everyone fire on that core!
+UA: Та чув. Браво, усі вогонь по ядру!
+
+EN: There is a large energy reaction taking place within the KNRB. Take cover!
+UA: Усередині KNRB потужний викид енергії. В укриття!
+
+EN: Sam, I’m picking up some sort of interference on the scanners. Looks temporal.
+UA: Семе, на сканерах якісь завади. Схоже на викривлення часу.
+
+EN: You think they’re zapping something in?
+UA: Думаєш, вони щось телепортують?
+
+EN: Sam, back up. You’re moving too far forward.
+UA: Семе, назад. Ти забіг надто далеко.
+
+EN: Don’t worry.
+UA: Не хвилюйся.
+
+EN: You’ve got a death wish or something!? Get your ass back here!
+UA: Тобі що, жити набридло!? Ану тягни сюди свою дупу!
+
+EN: All clear!
+UA: Чисто!
+
+EN: The enemy is jamming me. I can’t hack in!
+UA: Ворог мене глушить. Не можу зламати!
+
+## od120
+
+EN: The gate is open. There should be an elevator on the other side.
+UA: Ворота відчинено. За ними має бути ліфт.
+
+EN: You all hear that? That’s our ticket out. Head for the elevator!
+UA: Усі чули? Це наш квиток звідси. До ліфта!
+
+EN: You’re going to be rendezvousing with friendlies ahead. Sending over coordinates.
+UA: Попереду зустрінетеся зі своїми. Надсилаю координати.
+
+EN: Understood. Bravo, move out!
+UA: Зрозумів. Браво, вперед!
+
+EN: Enemy transport ship nearing your position!
+UA: До вас наближається ворожий транспорт!
+
+EN: Can we adapt that teleportation system to get around the colony?
+UA: А можна тою телепортацією пересуватися колонією?
+
+EN: We’re still working on that at DARPA.
+UA: У DARPA над цим ще працюють.
+
+EN: And you haven’t tried it on humans yet?
+UA: І на людях ще не пробували?
+
+EN: No. But when we did try it out, we had a rat who literally had its head shoved up its ass.
+UA: Ні. Але якось після досліду в щура голова опинилася просто у власній дупі.
+
+EN: Figures that’s the best you could do.
+UA: Так і знав, що на більше ви не здатні.
+
+EN: Hey. It will be at least 3 more years before we can get a human in that state.
+UA: Гей. Щоб довести до такого людину, треба ще років зо три.
+
+EN: You know, I think that shock treatment actually fixed my back problems.
+UA: Знаєш, а ця шокова терапія, здається, вилікувала мені спину.
+
+EN: Bet you can get one of those things on eBay.
+UA: Можеш собі таку купити на eBay.
+
+EN: Thanks, sir.
+UA: Дякую, сер.
+
+EN: I didn’t think anyone was coming for me.
+UA: Я вже думав, по мене ніхто не прийде.
+
+EN: Thanks. You save the others?
+UA: Дякую. А решту врятували?
+
+EN: Yeah, they’re already free.
+UA: Так, вони вже вільні.
+
+EN: Their loss. Those bindings felt great!
+UA: Їм же гірше. Ті кайдани були просто клас!
+
+EN: I don’t believe this.
+UA: Повірити не можу.
+
+## od124
+
+EN: This is a bigger pain than I thought it’d be.
+UA: Мороки більше, ніж я думав.
+
+EN: I’ve got three Victory APCs heading for you.
+UA: До вас прямують три БТРи "Вікторі".
+
+EN: Ahh, something we can rely on for once.
+UA: О, хоч раз щось надійне.
+
+EN: Your DARPA railguns are a piece of work, lemme tell ya.
+UA: Ваші рейкотрони з DARPA - то ще диво, скажу я тобі.
+
+EN: I’m pinned down by a fixed turret up here.
+UA: Мене тут притисла стаціонарна турель.
+
+EN: I’ll draw its fire, but I need one of you to get rid of the damn thing.
+UA: Я відверну вогонь, а хтось із вас хай знищить цю кляту штуку.
+
+EN: Look at you, all born-again hard. Hope you can keep it up.
+UA: Дивись, який крутий став. Гляди не видихайся.
+
+EN: Not your turret bitch, Burns.
+UA: Я тобі не хлопчик для турелей, Бернсе.
+
+EN: Well done.
+UA: Чудова робота.
+
+EN: You can pay me back later.
+UA: Потім віддячиш.
+
+EN: You still screwin’ around down here? Up top is clean and clear.
+UA: Ви ще тут вовтузитеся? Нагорі вже чисто.
+
+EN: Tough son of a bitch...
+UA: Живучий, сучий син...
+
+EN: Sam! Clear out!
+UA: Семе! Відійди!
+
+EN: Take down the remaining reds and get back through the gate!
+UA: Добийте решту червоних і назад крізь ворота!
+
+EN: My leg! Medic!
+UA: Нога! Медика!
+
+EN: Over here, ya pansy ass vacuum cleaner!
+UA: Ану сюди, пилосос недороблений!
+
+EN: Now! Open fire!
+UA: Зараз! Вогонь!
+
+EN: Ambush!
+UA: Засідка!
+
+EN: Spread out!
+UA: Розосередитися!
+
+EN: MIKE:
+UA: МАЙК:
+
+EN: TERRY:
+UA: ТЕРРІ:
+
+## od128
+
+EN: Someone blow that thing up.
+UA: Хто-небудь, підірвіть цю штуку.
+
+EN: Sam, remember the high explosives equipped in the suit.
+UA: Семе, згадай про вибухівку в костюмі.
+
+EN: Coming right up.
+UA: Уже роблю.
+
+EN: Fire in the hole!
+UA: Зараз рвоне!
+
+EN: Enemies ahead.
+UA: Попереду вороги.
+
+EN: They won’t be for long.
+UA: Це ненадовго.
+
+EN: Relax. We take them on here and we risk the structural integrity of the tunnel.
+UA: Спокійно. Якщо битися тут, тунель може не витримати.
+
+EN: DARPA eggheads...
+UA: Розумники з DARPA...
+
+EN: Mike 7-2. Barricade up ahead. We cannot proceed forward.
+UA: Майк 7-2. Попереду барикада. Далі не проїхати.
+
+EN: Roger, Mike 7-2. Everyone listen up.
+UA: Прийнято, Майк 7-2. Усі, слухайте сюди.
+
+EN: We need to remove that barricade and continue our advance.
+UA: Прибираємо барикаду й наступаємо далі.
+
+EN: Why is that thing still in the way! Someone take care of it, now!
+UA: Чому ця штука досі на дорозі! Приберіть її хтось, негайно!
+
+EN: The APC is still stuck. You need to remove that barricade.
+UA: БТР досі стоїть. Приберіть барикаду.
+
+EN: Path clear. Everyone move on through!
+UA: Шлях вільний. Усі вперед!
+
+EN: Still picking up signs of enemy activity. Proceed with caution.
+UA: Досі бачу ворожу активність. Обережно.
+
+EN: They aren’t going to go away! When do we get out of this tunnel?
+UA: Їм кінця нема! Коли вже вихід із цього тунелю?
+
+EN: Still a ways to go.
+UA: Ще далеченько.
+
+EN: Mike 7 is taking fire. Cover them!
+UA: Майк 7 під вогнем. Прикрийте їх!
+
+EN: Mike 7-2.
+UA: Майк 7-2.
+
+EN: Our electric systems were damaged in that last burst. We could really use some fire support. Over.
+UA: Останній залп пошкодив нам електроніку. Дуже треба вогнева підтримка. Прийом.
+
+EN: Affirmative, Mike 7-2. Everyone gather around that Victory.
+UA: Прийнято, Майк 7-2. Усі до "Вікторі".
+
+EN: Mike 7-2. This thing is on her last legs.
+UA: Майк 7-2. Машина ледве дихає.
+
+EN: Listen up! This Victory isn’t going down on my watch! Defensive positions!
+UA: Слухайте! При мені цю "Вікторі" ніхто не знищить! До оборони!
+
+EN: We need to evac immediately!
+UA: Треба негайно тікати!
+
+EN: It’s collapsing!
+UA: Зараз завалиться!
+
+EN: Calm the fuck down! Everyone group up!
+UA: Та заспокойтеся, чорт забирай! Усі до мене!
+
+EN: Boom! Move on through!
+UA: Бабах! Проходьте!
+
+EN: Everybody back up!|Mobile mine!
+UA: Усі назад!|Рухома міна!
+
+EN: Do not approach that thing!
+UA: Не наближайтеся до неї!
+
+EN: That thing’s running the show?
+UA: То оце тут головний?
+
+EN: That "thing" is called a Jellyfish.
+UA: "Оце" називається "Медуза".
+
+EN: It is an area superiority, guided mobile explosive easily capable of destroying a light bunker.
+UA: Це самохідна керована міна для контролю території. Легкий бункер знесе завиграшки.
+
+EN: Don’t even think about getting close to that thing! It’ll take us all out.
+UA: Навіть не думай підходити до неї! Нас усіх рознесе.
+
+EN: What about the tunnel?
+UA: А як же тунель?
+
+EN: I don’t know. You got any better ideas?
+UA: Не знаю. Маєш кращі ідеї?
+
+EN: Explosives set. Take cover!
+UA: Вибухівку закладено. В укриття!
+
+EN: Good.|Now get out of there, Sam.
+UA: Добре.|А тепер тікай звідти, Семе.
+
+EN: I’ll let you know when you’re outside the blast radius.
+UA: Скажу, коли вийдеш із зони ураження.
+
+EN: Explosives are set.
+UA: Вибухівку закладено.
+
+EN: That’s not going to be enough to take down the barricade. You need to place another set of charges.
+UA: Цього замало, щоб знести барикаду. Треба закласти ще один заряд.
+
+EN: You’re safe to detonate now.
+UA: Тепер можна підривати.
+
+EN: Mike 7-2, what is your status!? Do you copy!?
+UA: Майк 7-2, що у вас!? Чуєте мене!?
+
+EN: Roger, Bravo 6 actual. We’re at half armor and our gunner’s seriously injured. Another hit and we’re done.
+UA: Прийнято, командире Браво 6. Броні лишилася половина, стрілець важко поранений. Ще одне влучання, і нам кінець.
+
+EN: Understood, Mike 7-2. We’ll keep you clear, over!
+UA: Зрозумів, Майк 7-2. Ми вас прикриємо!
+
+EN: Bravo, you hear that!? We need to take out that big one before it gets too close!
+UA: Браво, чули!? Треба знищити ту велику, поки не підійшла!
+
+EN: Mike 7-2. Our engine’s FUBAR!
+UA: Майк 7-2. Двигуну гаплик!
+
+EN: Get the fire out!
+UA: Гасіть вогонь!
+
+EN: No!!
+UA: Ні!!
+
+EN: They’re swarming above us!
+UA: Вони кишать над нами!
+
+EN: It’s fine! We need to take down the Jellyfish first!
+UA: Байдуже! Спершу знищити "Медузу"!
+
+EN: There’s too many of ’em!
+UA: Їх забагато!
+
+EN: Back the fuck off!
+UA: Ану геть звідси!
+
+EN: One down!
+UA: Один готовий!
+
+EN: I’m gonna have to hold here! Help me out!!
+UA: Я тримаю позицію тут! Допоможіть!!
+
+EN: Don’t you dare retreat! I’m ordering you to return fire!
+UA: Не смійте відступати! Наказую відкрити вогонь!
+
+EN: They’re surrounding you! Back off and return fire!
+UA: Вас оточують! Відійдіть і стріляйте!
+
+EN: That thing’s got a fuckin’ flame thrower!
+UA: У цієї штуки ще й довбаний вогнемет!
+
+EN: Use the ladder and flank it!
+UA: Залізьте по драбині й обійдіть!
+
+EN: If you don’t feel like being brisket, I suggest you get the fuck outta there!
+UA: Не хочеш стати шашликом - вшивайся звідти!
+
+EN: Get the hell out of that thing’s laser radius! I did not give you permission to die!!
+UA: Геть із зони дії лазера! Я не дозволяв вам помирати!!
+
+EN: Fuck! My TAC light just died. I can’t see shit!
+UA: Бляха! Ліхтар здох. Нічого не бачу!
+
+EN: Will someone please do something about that piece shit up there!
+UA: Та зробить хтось щось із тим лайном нагорі!
+
+## od130
+
+EN: Straight shot to the core of the colony now. Keep moving!
+UA: Тепер прямо до ядра колонії. Не зупиняйтеся!
+
+EN: Wait. Your path is obstructed ahead.
+UA: Стійте. Попереду шлях перекрито.
+
+EN: There another way around?
+UA: Є обхід?
+
+EN: There should be a large service lift ahead on the left. Use that to head up.
+UA: Попереду ліворуч має бути вантажний підйомник. Підніміться на ньому.
+
+EN: Damn! We’ve got R.I.s over here!
+UA: Чорт! Тут роботи!
+
+EN: Defend the lift!
+UA: Захищайте підйомник!
+
+EN: Mike 7-2, is that railgun ready?
+UA: Майк 7-2, рейкотрон готовий?
+
+EN: We are good to go, Bravo 6.
+UA: Усе готово, Браво 6.
+
+EN: Then shoot the damn thing!
+UA: То стріляйте вже!
+
+EN: What the!?
+UA: Що за!?
+
+EN: Area clear.
+UA: Чисто.
+
+EN: Good! Everyone to the lift!
+UA: Добре! Усі до підйомника!
+
+EN: Take the lift to the left. There should be a control panel on board.
+UA: Сідайте в лівий підйомник. На борту має бути пульт керування.
+
+EN: Incidentally, the other lift appears to be in motion.
+UA: До речі, інший підйомник, здається, рухається.
+
+EN: R.I.s coming up to say hello.
+UA: Роботи їдуть привітатися.
+
+EN: We’ve got company, Bravo! Get ready to roll out the welcome mat!
+UA: У нас гості, Браво! Готуйтеся зустрічати!
+
+EN: Look out! Something is headed your way.
+UA: Обережно! До вас щось рухається.
+
+EN: Where? We can’t see a thing from here.
+UA: Де? Нам нічого не видно.
+
+EN: It’s right below you.
+UA: Просто під вами.
+
+EN: Holy shit!
+UA: Матінко рідна!
+
+EN: Look alive! Here they come!
+UA: Не спати! Ідуть!
+
+## od138
+
+EN: Why didn’t you tell me about the Professor?
+UA: Чому ти не сказав мені про професора?
+
+EN: It didn’t come up.
+UA: Не було нагоди.
+
+EN: So this is a rescue mission for you two?
+UA: То для вас двох це рятувальна операція?
+
+EN: My orders are classified.
+UA: Мої накази засекречені.
+
+EN: Not when we’re on the lines together. I need to know everything you know.
+UA: Не тоді, коли ми в одному окопі. Я маю знати все, що знаєш ти.
+
+EN: Elena and I do not fall under military jurisdiction, Lt. Col.
+UA: Ми з Еленою не підпорядковуємося військовим, підполковнику.
+
+EN: I think what you’re trying to say is "fuck off!"
+UA: Тобто ти хотів сказати: "Іди в сраку!"
+
+EN: What do I do when I get up top?
+UA: Що робити, коли піднімуся?
+
+EN: There should be a freight transport on the highest level platform. Try hacking it.
+UA: На найвищій платформі має бути вантажний транспорт. Спробуй зламати його.
+
+EN: OK! Let’s head for that platform!
+UA: Гаразд! Рушаймо до платформи!
+
+EN: I wonder if this asshole realizes we patented the ARS suit.
+UA: Цікаво, чи знає цей гад, що костюм ARS запатентований.
+
+EN: Movin’ pretty good for a knock-off.
+UA: Як на підробку, рухається непогано.
+
+EN: He added thrusters. Might as well have put a big fuckin’ spoiler on the damn thing.
+UA: Прискорювачі причепив. Ще б спойлер на сраку почепив.
+
+EN: Hacking in. Should be OK.
+UA: Зламую. Має вийти.
+
+EN: Hacking now...
+UA: Зламую...
+
+## od140
+
+EN: Where’s the freight transport?
+UA: Де вантажний транспорт?
+
+EN: The room is on the other side of that door. You’ll want to take the stairs in there up a level.
+UA: За тими дверима. Там сходи, підніміться на рівень вище.
+
+EN: Headed there now.
+UA: Уже йдемо.
+
+EN: That’s the staircase.
+UA: Он сходи.
+
+EN: This place is overrun.
+UA: Тут їх повно.
+
+EN: They’re jamming the control interfaces. You can’t hack in until you get rid of those R.I.s.
+UA: Вони глушать панелі керування. Не зламаєш, доки не знищиш роботів.
+
+EN: Funny, we were gonna get rid of them anyways.
+UA: Кумедно, ми й так збиралися їх знищити.
+
+## od150
+
+EN: Enemy R.I.s closing in from behind your position.
+UA: Ззаду наближаються ворожі роботи.
+
+EN: Let’s go, Bravo! Get to the back of this thing!
+UA: Вперед, Браво! У хвіст цієї штуки!
+
+EN: Numerous small craft approaching on a fast vector to your position.
+UA: До вас швидко наближається багато малих апаратів.
+
+EN: We’ll take them out before they get on board!
+UA: Знищимо їх, поки не дісталися борту!
+
+EN: Swarm of enemies below you!
+UA: Під вами рій ворогів!
+
+EN: Out-fucking-standing.
+UA: Просто, бляха, чудово.
+
+EN: Enemy ship approaching on your six.
+UA: Ворожий корабель у вас на хвості.
+
+EN: Defensive positions!
+UA: До оборони!
+
+EN: You think we shook ’em off?
+UA: Думаєш, відірвалися?
+
+EN: Seems like it.
+UA: Схоже на те.
+
+EN: Freight transport coming your way.
+UA: До вас наближається вантажний транспорт.
+
+EN: Enemy?
+UA: Ворог?
+
+EN: No other possibility, Sam.
+UA: А хто ж іще, Семе.
+
+EN: If you continue on your present course, you’ll intercept the neighboring corridor in approximately 2 minutes.
+UA: Якщо не зміните курс, приблизно за 2 хвилини перетнете сусідній коридор.
+
+EN: The enemy is matching speed. They might be trying for a collision.
+UA: Ворог іде з вами врівень. Може піти на таран.
+
+EN: Take out the combatants on that transport, then I’ll hack in and kill its propulsion systems.
+UA: Знищте бійців на транспорті, тоді я зламаю його й заглушу двигуни.
+
+EN: Alright! We got rid of the R.I.s. Your turn!
+UA: Є! Роботів знищено. Твоя черга!
+
+EN: Relax. We’re already clear on my end.
+UA: Спокійно. У мене все готово.
+
+EN: 60 seconds. Are you ready?
+UA: 60 секунд. Готові?
+
+EN: 30 seconds to intercept!
+UA: 30 секунд до перетину!
+
+EN: You’ve got less than 15 seconds now!
+UA: Менш ніж 15 секунд!
+
+EN: Looks like we’re in the clear.
+UA: Схоже, пронесло.
+
+EN: Works for me.
+UA: Мене влаштовує.
+
+EN: The track is damaged! We’re derailing!
+UA: Колія пошкоджена! Сходимо з рейок!
+
+EN: Grab onto something!
+UA: Хапайтеся за щось!
+
+EN: The propulsion systems were destroyed by that hit.
+UA: Те влучання знищило двигуни.
+
+EN: Damn it.
+UA: Чорт.
+
+EN: It’s too quiet. No sign of enemy units in the area?
+UA: Занадто тихо. Ворогів поблизу не видно?
+
+EN: Nothing on the scanner.
+UA: На сканері чисто.
+
+EN: Stay frosty! I want you ready to shoot if you see so much as a fucking Roomba.
+UA: Не розслаблятися! Стріляти навіть по довбаному роботу-пилососу.
+
+EN: You call for evac?
+UA: Евакуацію викликав?
+
+EN: The call’s in, but it’s going to take some time.
+UA: Викликав, але доведеться зачекати.
+
+EN: You’d think they’d come running for a little bird like you, Burns.
+UA: Я думав, по таку пташку, як ти, Бернсе, прилетять бігом.
+
+EN: You’ve got enemies approaching, dead ahead!
+UA: Попереду вороги!
+
+EN: Hmph! Well here they come.
+UA: Гм! А ось і вони.
+
+EN: We’re gonna have to hold them off until reinforcements arrive.
+UA: Доведеться стримувати їх, доки не прийде підкріплення.
+
+EN: I’m showing enemy forces in the adjacent building.
+UA: Бачу ворожі сили в сусідній будівлі.
+
+EN: There are enemies in every building.
+UA: Вороги в кожній будівлі.
+
+EN: Bad news! Large troop transports inbound.
+UA: Погані новини! Летять великі десантні транспорти.
+
+EN: Where are they coming from?
+UA: Звідки вони?
+
+EN: Everywhere!
+UA: Звідусіль!
+
+EN: This is a damn hornet’s nest.
+UA: Справжнє осине гніздо.
+
+EN: Let me get them off our backs.
+UA: Я зніму їх із нашого хвоста.
+
+EN: Sam, I’m releasing the limiters on the ARS suit.
+UA: Семе, вимикаю обмежувачі костюма ARS.
+
+EN: The gate is closing!!
+UA: Ворота зачиняються!!
+
+EN: Banking right!
+UA: Повертаю праворуч!
+
+EN: What’s my location?
+UA: Де я?
+
+EN: Northern part of the city complex. You’ve got a good lead on your pursuers.
+UA: Північна частина міста. Ти добряче відірвався.
+
+EN: Enemy ships spotted. Preparing to engage.
+UA: Бачу ворожі кораблі. Готуюся до бою.
+
+EN: Hold your fire! I’m a DARPA operative!
+UA: Не стріляйте! Я з DARPA!
+
+EN: We’ve got a situation ahead. You DARPA folk need to fall back!
+UA: Попереду гаряче. Хлопцям із DARPA краще відійти!
+
+EN: Hey! Elena!
+UA: Гей! Елено!
+
+EN: I should lower your speed, right?
+UA: Мені сповільнити хід, так?
+
+EN: You kidding!? Go faster! I want a piece of the action.
+UA: Жартуєш!? Швидше! Я теж хочу повоювати.
+
+EN: We’re not taking responsibility if you end up K.I.A., sir.
+UA: Якщо вас уб'ють, ми не винні, сер.
+
+EN: I don’t expect you to! Now where’s the fight!?
+UA: Я й не сподівався! То де тут б'ються!?
+
+EN: Elena, slow down!
+UA: Елено, сповільни!
+
+EN: Slowing now!
+UA: Сповільнюю!
+
+EN: I’ll fire on them with the automatic turret.
+UA: Я стрілятиму по них з автоматичної турелі.
+
+EN: That would be nice.
+UA: Було б добре.
+
+EN: I’ll match my aim to yours, so all you have to do is target them and I’ll do the rest.
+UA: Я цілитиму туди, куди й ти. Наводься на ворогів, решту зроблю я.
+
+EN: JASON:
+UA: ДЖЕЙСОН:
+
+## od160
+
+EN: Confirmed KNRB-0 ahead. Engaging momentarily.
+UA: Попереду KNRB-0. Зараз вступимо в бій.
+
+EN: That transport might as well crash itself now.
+UA: Тому транспорту простіше самому розбитися.
+
+EN: Can’t you stop them?
+UA: Можеш їх зупинити?
+
+EN: No. We don’t have the authority to give them orders.
+UA: Ні. Ми не маємо права їм наказувати.
+
+EN: It’s a trap!
+UA: Це пастка!
+
+EN: Thanks for the update, Admiral.
+UA: Дякую за новину, адмірале.
+
+EN: They’re jamming me again. You’ll have to get rid of the R.I.s first.
+UA: Мене знову глушать. Спершу знищ роботів.
+
+EN: I’m into the system.
+UA: Я в системі.
+
+EN: Goin’ over there, huh?
+UA: То туди, значить?
+
+EN: ALEXANDER:
+UA: АЛЕКСАНДР:
+
+## od168
+
+EN: Good job! One more to go.
+UA: Молодець! Лишився один.
+
+EN: Raven 32. The LZ is clear. Come on down.
+UA: Рейвен 32. Майданчик чистий. Сідайте.
+
+EN: Roger that, Bravo 6.
+UA: Прийнято, Браво 6.
+
+EN: I’ve just gotten a SITREP from JSOC.
+UA: Щойно прийшло зведення від JSOC.
+
+EN: Intelligence indicates an MSOB team stationed on the colony are setting up a base in the Central Building.
+UA: За даними розвідки, група MSOB, що служила в колонії, облаштовує базу в Центральній будівлі.
+
+EN: Meaning there are remaining colony forces?
+UA: Тобто сили колонії ще є?
+
+EN: Communications were cut off before they were able to confirm any survivors.
+UA: Зв'язок обірвався раніше, ніж вони підтвердили, що хтось вижив.
+
+EN: Should we go and check it out?
+UA: Може, підемо перевіримо?
+
+EN: We don’t have time to be ’checking things out’.
+UA: У нас нема часу на "перевіримо".
+
+EN: If there are survivors, they might have intelligence on enemy positions.
+UA: Якщо хтось вижив, вони можуть знати ворожі позиції.
+
+EN: And any information on enemy locations is better than what we know right now.
+UA: А будь-які дані про ворога кращі за те, що ми маємо зараз.
+
+EN: Trying to convince me it’s worth it, huh?
+UA: Переконуєш мене, що воно того варте?
+
+EN: Gray Fox field ops will be providing intel support, sir.
+UA: Розвіддані надаватиме група Грей Фокс, сер.
+
+EN: I’m unlocking the door, proceed through to the other side.
+UA: Відмикаю двері. Проходьте на той бік.
+
+EN: All right, Bravo. Move out!
+UA: Гаразд, Браво. Вперед!
+
+EN: SPENCER:
+UA: СПЕНСЕР:
+
+EN: GRAY FOX 1-5:
+UA: ГРЕЙ ФОКС 1-5:
+
+## od16c
+
+EN: Gray Fox 1-5, can you get us to that Central Building?
+UA: Грей Фокс 1-5, можете доставити нас до Центральної будівлі?
+
+EN: Negative, Bravo 6 actual.
+UA: Ніяк ні, командире Браво 6.
+
+EN: The Central Building’s in the colony’s center ring; we just can’t get a transport ship in there.
+UA: Вона в центральному кільці колонії, туди транспортом не пробитися.
+
+EN: Why not?
+UA: Чому?
+
+EN: An installation on Grand Hill’s using a directional transmitter to jam all our frequencies.
+UA: Установка на Гранд-Гіллі глушить спрямованим передавачем усі наші частоти.
+
+EN: Our nav systems won’t work between the Northern and Central Rings.
+UA: Між північним і центральним кільцями не працює навігація.
+
+EN: Then find a way that doesn’t use your navigation systems.
+UA: То знайдіть шлях без навігації.
+
+EN: There is no other way apart from walking up to that jamming transmitter and turning it off, sir.
+UA: Єдиний шлях - дійти до того передавача пішки й вимкнути його, сер.
+
+EN: Fine, Gray Fox 1-5. Then what’s the SITREP on enemy force strength?
+UA: Гаразд, Грей Фокс 1-5. А які там сили ворога?
+
+EN: Not positive on that yet, Bravo 6 actual. But I figure they’ve got to be dug in pretty deep by now.
+UA: Точно ще не знаємо, командире Браво 6. Але, мабуть, уже добряче окопалися.
+
+EN: Bravo 6 actual, over.
+UA: Командире Браво 6, прийом.
+
+EN: Bravo 6 actual. This is DEVGRU Gold 5. Encountering resistance on Grand Hill.
+UA: Командире Браво 6. Це DEVGRU Голд 5. Ведемо бій на Гранд-Гіллі.
+
+EN: Casualties heavy. Repeat. Heavy resistance and casualties. Over.
+UA: Великі втрати. Повторюю. Сильний опір і великі втрати. Прийом.
+
+EN: Gold 5, estimate force strength. Over.
+UA: Голд 5, оцініть сили ворога. Прийом.
+
+EN: Fuck!
+UA: Бляха!
+
+EN: This way.
+UA: Сюди.
+
+EN: DEVGRU GOLD 5:
+UA: DEVGRU ГОЛД 5:
+
+## od170
+
+EN: That container is on the move!
+UA: Контейнер рухається!
+
+EN: We’ve got lots of movement on the interior.
+UA: Усередині багато руху.
+
+EN: Here they come! Line ’em up and knock ’em down!
+UA: Ідуть! Кладіть їх рядами!
+
+EN: Another container is showing movement!
+UA: Ще один контейнер рухається!
+
+EN: Cannon fire incoming!
+UA: Гарматний обстріл!
+
+EN: Heads up, people!
+UA: Увага, люди!
+
+EN: You want us to breach that thing?
+UA: Хочете, щоб ми прорвалися крізь це?
+
+EN: The directional transmitters are on top of Grand Hill.
+UA: Спрямовані передавачі на вершині Гранд-Гіллу.
+
+EN: No other way to get up there but to huff it.
+UA: Туди тільки пішки.
+
+EN: If it was easy, we’d have already done it.
+UA: Якби було легко, ми б уже це зробили.
+
+EN: Fuck! I can’t get close to the gate! Elena, hack it.
+UA: Бляха! Не можу підійти до воріт! Елено, зламай їх.
+
+EN: I can’t, Sam. It doesn’t support remote operation.
+UA: Не можу, Семе. Вони без дистанційного керування.
+
+EN: You need to use the control panel in the building to the right of the gate.
+UA: Пульт керування в будівлі праворуч від воріт.
+
+EN: OK. I’ll see what I can do.
+UA: Гаразд. Подивлюся, що можна зробити.
+
+EN: We’re going to have to breach that gate. Elena, help us out here.
+UA: Ворота доведеться ламати. Елено, допоможи.
+
+EN: I tried hacking, but they’ve put analog locks on it. You’re going to have to blow that gate up.
+UA: Я пробувала, але там механічні замки. Доведеться підривати.
+
+EN: We’re going to need some heavy explosives.
+UA: Тут треба серйозна вибухівка.
+
+EN: Demo team up front. Everyone else provide fire support!
+UA: Підривники, вперед. Решта, вогонь на прикриття!
+
+EN: We’re at the gate! Setting charges now!
+UA: Ми біля воріт! Закладаємо заряди!
+
+EN: The demo team has set their charges. You need to get away from that gate!
+UA: Підривники заклали заряди. Відійдіть від воріт!
+
+EN: Not inspiring confidence here, Burns.
+UA: Щось ти мене не надихаєш, Бернсе.
+
+EN: We need to take that damn hill!
+UA: Нам потрібен цей клятий пагорб!
+
+EN: Is it strategically important!?
+UA: Він стратегічно важливий!?
+
+EN: They teach you those big words at DARPA pansy academy.
+UA: Це вас у DARPA таких розумних слів навчили?
+
+EN: No pussyfooting up here, ladies. We run out and we take ’em down.
+UA: Годі тупцяти, дівчатка. Вибігаємо й валимо їх.
+
+EN: Affirmative, Bravo 6 actual!
+UA: Слухаюсь, командире Браво 6!
+
+## od190
+
+EN: Elena, lead the way.
+UA: Елено, веди.
+
+EN: Head to the left of that KNRB-0.
+UA: Обійди той KNRB-0 ліворуч.
+
+EN: Right!
+UA: Добре!
+
+EN: Get down! Everyone get down, now!!
+UA: Лягай! Усі на землю, негайно!!
+
+EN: Heads up! Got another piece coming down!
+UA: Обережно! Ще одна брила падає!
+
+EN: Go for the gate on the left!
+UA: До лівих воріт!
+
+EN: Enemies closing from above.
+UA: Вороги згори.
+
+## od1a0
+
+EN: No... That’s a suicide mission!
+UA: Ні... Це самогубство!
+
+EN: What was that last transmission?
+UA: Що було в останньому повідомленні?
+
+EN: Reinforcements on their way to your position, but they can’t get there because of the cannon fire and signal jamming.
+UA: До вас іде підкріплення, але не може пробитися через обстріл і глушіння.
+
+EN: Have them hold!! We need to blow this piece of shit up first!
+UA: Хай чекають!! Спершу треба підірвати цю купу лайна!
+
+EN: Mayday! Mayday! We’re going down!
+UA: Аварія! Аварія! Ми падаємо!
+
+EN: I told you to have them hold!!
+UA: Я ж сказав, хай чекають!!
+
+EN: They didn’t get the transmission! The signal jammers are too strong!
+UA: Вони не почули! Глушать надто сильно!
+
+EN: I’m broadcasting the hold order at maximum power!
+UA: Передаю наказ чекати на повній потужності!
+
+EN: Damn. I guess I’ll have to bring the jammers down myself.
+UA: Чорт. Доведеться самому знести ті глушилки.
+
+EN: Hey! We’ve got one of the hatches opening up!
+UA: Гей! Один люк відчиняється!
+
+EN: Here we go!
+UA: Почалося!
+
+EN: We’ve got a Romanov!
+UA: Це "Романов"!
+
+EN: Grenade it! Take down those hatches!
+UA: Гранатами! Знищте люки!
+
+EN: We got another Romanov!
+UA: Ще один "Романов"!
+
+EN: Take down the hatch the minute it opens! Don’t let those bastards out!
+UA: Бийте по люку, щойно відчиниться! Не випускайте цих гадів!
+
+EN: Romanov!
+UA: "Романов"!
+
+EN: Systems failing!
+UA: Системи відмовляють!
+
+EN: We need to take down that cannon. We can’t let them take out any more marines!
+UA: Треба знищити гармату. Досить морпіхів загинуло!
+
+EN: Shit!
+UA: Чорт!
+
+EN: Take down that fucking cannon! They aren’t reinforcements if they all fucking die before they get here!
+UA: Знищте цю довбану гармату! Яке ж це підкріплення, якщо вони всі здохнуть у дорозі!
+
+EN: That cannon fire is too heavy! We can’t land! I’m turning the ship around for another pass!
+UA: Обстріл надто сильний! Не можемо сісти! Іду на друге коло!
+
+EN: Don’t screw around! Get low and hold ASAP!
+UA: Годі викаблучуватися! Опустіться нижче й чекайте!
+
+EN: There’s gotta be something we can shoot at on that thing! Find it and concentrate fire!
+UA: Має ж у цій штуці бути слабке місце! Знайдіть його й зосередьте вогонь!
+
+EN: Don’t just spray and pray! Concentrate your fire, dammit!
+UA: Годі палити навмання! Зосередьте вогонь, чорт забирай!
+
+EN: NATO codename is Bia. Don’t know shit other than that!
+UA: Кодове ім'я в НАТО - "Бія". Більше ні біса не знаю!
+
+EN: Some things are better left unsaid.
+UA: Деякі речі краще не казати вголос.
+
+## od200
+
+EN: Enemy vehicle ahead.
+UA: Попереду ворожа машина.
+
+EN: If we compromise OPSEC, we’re screwed.
+UA: Якщо нас помітять, нам гаплик.
+
+EN: You’ve still got time before they spot you.
+UA: Ще є час, поки вас не помітили.
+
+EN: We aren’t fighting in this thing. I’m giving the order to land.
+UA: У цій штуці ми не битимемося. Наказую сідати.
+
+## od210
+
+EN: This is all the men you’re taking!?
+UA: Це всі, кого ти береш!?
+
+EN: An MSOC fire team is in the area. We’re gonna link up with them.
+UA: Поблизу вогнева група MSOC. З'єднаємося з ними.
+
+EN: Red Maven 1.
+UA: Ред Мейвен 1.
+
+EN: This is Bravo 6 actual. I’m at grid coordinate F-28.
+UA: Це командир Браво 6. Я у квадраті F-28.
+
+EN: Give me a SITREP on your location.
+UA: Доповідайте обстановку.
+
+EN: We hit heavy resistance. They’ve got us pinned on the main staircase.
+UA: Натрапили на сильний опір. Нас притисли на головних сходах.
+
+EN: Roger, Red Maven 1. Bravo on its way. Hold steady.
+UA: Прийнято, Ред Мейвен 1. Браво вже йде. Тримайтеся.
+
+EN: That we can do, Bravo 6!
+UA: Це ми можемо, Браво 6!
+
+EN: The Gorgies just keep coming! There’s no stopping ’em!
+UA: "Горгії" все пруть і пруть! Їх не спинити!
+
+EN: Don’t waste your time on those soup cans! Just aim for the Romanovs.
+UA: Не марнуйте часу на ті бляшанки! Ціляйте в "Романових".
+
+EN: Don’t stop, dammit! Keep moving!!
+UA: Не спиняйтеся, чорт забирай! Вперед!!
+
+EN: Hold! We’re taking position here.
+UA: Стій! Займаємо позицію тут.
+
+EN: Now! Everyone forward!
+UA: Зараз! Усі вперед!
+
+EN: Hold this position!
+UA: Тримайте позицію!
+
+EN: You have a Romanov-F closing in.
+UA: До вас наближається "Романов-F".
+
+EN: Everyone keep their distance! Stick your necks out too far and it’s do svidaniya.
+UA: Тримайтеся на відстані! Хто висуне носа задалеко, тому до свіданія.
+
+EN: We’re clear! Everyone move!
+UA: Чисто! Усі вперед!
+
+EN: Hold your horses! We’re forming up here!
+UA: Не поспішайте! Шикуємося тут!
+
+EN: The enemies appear unresponsive.
+UA: Вороги, здається, не реагують.
+
+EN: Good. Keep pushing. Elena, take care of the door locks.
+UA: Добре. Тиснемо далі. Елено, розберися із замками.
+
+EN: Roger.
+UA: Прийнято.
+
+EN: Unlocked.
+UA: Відімкнено.
+
+EN: Alright!|Move out!
+UA: Гаразд!|Рушаймо!
+
+EN: Super 35.
+UA: Супер 35.
+
+EN: Super 35. Good to know you’re OK.
+UA: Супер 35. Радий, що ви цілі.
+
+EN: Thanks, Bravo 6 actual. We shook the enemy and we’re approaching your location.
+UA: Дякую, командире Браво 6. Ми відірвалися від ворога й летимо до вас.
+
+EN: Super 35, the skies are not clear. Elena, is there anywhere they can land?
+UA: Супер 35, у небі небезпечно. Елено, є де їм сісти?
+
+EN: There’s a landing zone up ahead.
+UA: Попереду є посадковий майданчик.
+
+EN: Good. Super 35! We’ll rendezvous there.
+UA: Добре. Супер 35! Зустрінемося там.
+
+EN: Affirmative, Bravo 6.
+UA: Прийнято, Браво 6.
+
+EN: That must a new type of Romanov!
+UA: Це якийсь новий "Романов"!
+
+EN: Just digging it’s own grave.
+UA: Сам собі могилу риє.
+
+EN: EVAN:
+UA: ЕВАН:
+
+EN: BEN:
+UA: БЕН:
+
+## od218
+
+EN: If you lose that transport, you’ll lose all means of further infiltrating the colony.
+UA: Втратите цей транспорт - далі в колонію вже не потрапите.
+
+EN: Watch out for any sign of enemy forces.
+UA: Пильнуйте, чи нема ворожих сил.
+
+EN: Be careful would have sufficed!
+UA: Вистачило б і "будьте обережні"!
+
+EN: We’re under fire! You need to defend the ship!
+UA: Нас обстрілюють! Захищайте корабель!
+
+EN: We’re going down if you can’t keep us clear! Do something!!
+UA: Ми впадемо, якщо не прикриєте! Зробіть щось!!
+
+EN: You just lost your only way out, Sam!
+UA: Семе, щойно ви втратили єдиний шлях звідси!
+
+EN: I’ve confirmed no resistance on the far bank. Landing now!
+UA: На тому березі опору немає. Сідаємо!
+
+EN: The bridge is down. You can cross now!
+UA: Міст опущено. Можна переходити!
+
+EN: Enemies breaching from below!
+UA: Вороги лізуть з-під землі!
+
+EN: Everyone to the central plaza!
+UA: Усі до центральної площі!
+
+EN: Another two drill transports breaching the surface!
+UA: Ще два бурові транспорти вилазять на поверхню!
+
+EN: Well, this is going to be interesting.
+UA: Ох, буде весело.
+
+EN: Enemies are entering the plaza!
+UA: Вороги на площі!
+
+EN: Keep your distance and return fire!
+UA: Тримайте відстань і стріляйте!
+
+EN: Enemy armor!
+UA: Ворожа бронетехніка!
+
+EN: Great. More damn things to deal with.
+UA: Чудово. Ще одна кара на нашу голову.
+
+EN: I’ll open the terminal doors. They’re connected to the highway on the other side.
+UA: Я відчиню двері термінала. За ними вихід на шосе.
+
+EN: There is an elevator on the other side. Take it up to the highway.
+UA: По той бік є ліфт. Підніміться ним до шосе.
+
+EN: ADAM:
+UA: АДАМ:
+
+## od21c
+
+EN: They aren’t letting up, are they?
+UA: Не вгамовуються, еге ж?
+
+EN: Probably getting wiped out area by area.
+UA: Мабуть, зачищають район за районом.
+
+EN: I don’t imagine resistance getting any lighter.
+UA: Не думаю, що далі буде легше.
+
+EN: They want to win just as much as we do.
+UA: Вони хочуть перемогти не менше за нас.
+
+EN: I’ll open the elevators.
+UA: Я відчиню ліфти.
+
+EN: Good. Take care of ’em.
+UA: Добре. Займися.
+
+EN: There is too much rubble blocking the road, sir.
+UA: Дорогу завалило уламками, сер.
+
+EN: Then someone blow that shit up!
+UA: То підірвіть цю срань хто-небудь!
+
+EN: Enemy fire incoming!
+UA: Ворожий вогонь!
+
+EN: These assholes are going down first.
+UA: Спершу поляжуть ці покидьки.
+
+## od220
+
+EN: That attack just softened up the whole area. Stay alert for the enemy and watch your step, Marines!
+UA: Після цього обстрілу все тримається на чесному слові. Пильнуйте ворога й дивіться під ноги, морпіхи!
+
+EN: We’re gonna go down with the road!
+UA: Ми впадемо разом із дорогою!
+
+EN: Move, move, move!
+UA: Вперед, вперед, вперед!
+
+EN: Debris blocking us ahead!
+UA: Попереду завал!
+
+EN: Stay frosty,
+UA: Не розслабляйтеся.
+
+EN: First, hold down and get your head straight. Then we take down that rubble.
+UA: Спершу закріпіться й опануйте себе. Потім приберемо завал.
+
+EN: It’s coming down!
+UA: Падає!
+
+EN: Move! Do not get dragged into this shit!
+UA: Рухайтеся! Щоб вас туди не затягло!
+
+EN: Sam! Hurry! That area won’t hold for very long!
+UA: Семе! Швидше! Дорога довго не витримає!
+
+EN: I know! Moving now!!
+UA: Знаю! Уже біжу!!
+
+EN: Sam! Get off your ass! I have not given you permission to die!
+UA: Семе! Підніми дупу! Я не дозволяв тобі помирати!
+
+EN: On the move!
+UA: Рушаємо!
+
+EN: Run!
+UA: Біжіть!
+
+EN: Forget the enemy! Run!!
+UA: До біса ворогів! Біжіть!!
+
+EN: DYLAN:
+UA: ДІЛАН:
+
+## od230
+
+EN: Elena, chart that thing’s course.
+UA: Елено, простеж, куди ця штука йде.
+
+EN: On it, Sam.
+UA: Уже, Семе.
+
+EN: Something blocking your path, Sam. The enemy R.I.s must have put it there.
+UA: Семе, щось перекриває шлях. Мабуть, це зробили роботи.
+
+EN: Explosives should do the trick.
+UA: Вибухівка впорається.
+
+EN: You need to place another set of charges.
+UA: Треба закласти ще один заряд.
+
+EN: Explosives set.
+UA: Вибухівку закладено.
+
+EN: Get back from that barricade!
+UA: Відійди від барикади!
+
+EN: I’ll let you know when you’re out of the blast radius.
+UA: Скажу, коли вийдеш із зони ураження.
+
+EN: The barricade is down, Sam! Get back to the monorail.
+UA: Барикаду знищено, Семе! Повертайся до монорейки.
+
+EN: You need to take out those search lights before they spot you. I’ve pinpointed them on radar.
+UA: Знищ прожектори, поки тебе не помітили. Я позначила їх на радарі.
+
+EN: OK. Slow down the monorail so I can take clean shots.
+UA: Гаразд. Сповільни монорейку, щоб я міг прицілитися.
+
+EN: It’s already moving as slow as it can. There should be a silenced anti-personnel rifle aboard.
+UA: Повільніше вже нікуди. На борту має бути снайперська гвинтівка з глушником.
+
+EN: You need to make sure they don’t hear you as well.
+UA: Стеж, щоб тебе ще й не почули.
+
+EN: Not a problem.
+UA: Без проблем.
+
+EN: Sam! I’ve detected a missile launch! You need to get rid of those search lights!
+UA: Семе! Запуск ракети! Знищ прожектори!
+
+EN: The bogey is circling on your six, Sam. Fire from the aft of the monorail car.
+UA: Ціль заходить тобі у хвіст, Семе. Стріляй із задньої частини вагона.
+
+EN: Enemy ahead!
+UA: Попереду ворог!
+
+EN: Well done, Sam. You left them none the wiser.
+UA: Чудово, Семе. Вони нічого й не запідозрили.
+
+EN: Structural integrity at 20%. Any more damage and you risk catastrophic failure.
+UA: Міцність конструкції 20%. Ще трохи, і вагон розвалиться.
+
+EN: Structural integrity at 50%. Take out the enemy before they hit you!
+UA: Міцність конструкції 50%. Знищ ворогів, поки вони не влучили!
+
+EN: We’re clear.
+UA: Чисто.
+
+EN: Nice, Sam. You’ve got a smooth ride ahead of you.
+UA: Молодець, Семе. Далі дорога спокійна.
+
+EN: The Kreon is headed for the center of the colony. It’s in landing position.
+UA: "Креон" прямує до центру колонії. Він заходить на посадку.
+
+EN: Roger. I’m get off at the next station and after it.
+UA: Прийнято. Зійду на наступній станції й піду за ним.
+
+## od240
+
+EN: Sam, the Kreon is headed for the Central Building.
+UA: Семе, "Креон" прямує до Центральної будівлі.
+
+EN: Meaning the R.I.s are after the MSOB Marines gathering in there.
+UA: Отже, роботи полюють на морпіхів MSOB, які там збираються.
+
+EN: They want to take them out before we even get near them.
+UA: Хочуть знищити їх, доки ми не підійшли.
+
+EN: Is there any way to stop that damn thing?
+UA: Цю кляту штуку можна якось спинити?
+
+EN: Reverse the gain medium of the main laser cannon up top and you should be able to cause the Kreon to explode.
+UA: Зміни полярність активного середовища головного лазера вгорі, і "Креон" вибухне.
+
+EN: But approaching by air is suicide.
+UA: Але підлетіти до нього - самогубство.
+
+EN: Anyone got any ideas how to get inside that thing?
+UA: Хтось знає, як залізти всередину?
+
+EN: Just bust a hole in its leg with the railgun.
+UA: Проб'ємо йому ногу рейкотроном.
+
+EN: We can’t bust a hole in anything until we clear the area of these damn robots, sir!
+UA: Нічого ми не проб'ємо, поки не виб'ємо звідси клятих роботів, сер!
+
+EN: I’m on pest control. Ex-girlfriend hated bugs.
+UA: Шкідниками займуся я. Колишня терпіти не могла комах.
+
+EN: Sensors are showing the railgun team is being targeted by the Kreon.
+UA: Датчики показують: "Креон" цілиться в розрахунок рейкотрона.
+
+EN: You need to clear the area for them before they get wiped out!
+UA: Розчисть їм дорогу, поки їх не знищили!
+
+EN: OK. Sam out.
+UA: Гаразд. Кінець зв'язку.
+
+EN: You’re out of range to use the wire gun. You need to get those combat engineers beneath the hole in the Kreon.
+UA: Для троса задалеко. Доведи саперів під діру в "Креоні".
+
+EN: Sam! You need to get out of there! The Kreon is preparing to fire!
+UA: Семе! Тікай звідти! "Креон" готується стріляти!
+
+EN: Alright! Moving forward! Sam, keep me covered!
+UA: Гаразд! Рухаємося! Семе, прикривай!
+
+EN: This is Mike 5-1. We need some help from the pedestrian bridge to move this railgun up.
+UA: Це Майк 5-1. Допоможіть із пішохідного мосту просунути рейкотрон уперед.
+
+EN: You’ve lost all the railgun teams, Sam! The mission is over!
+UA: Усі розрахунки рейкотронів загинули, Семе! Завдання провалено!
+
+EN: You need to stop the Kreon from moving to pass by. If you fire up into the leg burners, you should be able to disable its locomotion.
+UA: Не дай "Креону" пройти повз. Стріляй знизу в сопла на ногах, тоді він зупиниться.
+
+EN: Opening fire on the Kreon!!
+UA: Вогонь по "Креону"!!
+
+EN: We’ve disabled the Kreon’s laser!
+UA: Лазер "Креона" виведено з ладу!
+
+EN: Nice to know we won’t be ending up roast!
+UA: Приємно знати, що ми не станемо печенею!
+
+EN: Sam, you’ve only got one railgun team left. You need to protect them from enemy fire!
+UA: Семе, лишився один розрахунок рейкотрона. Захисти його від ворожого вогню!
+
+EN: We just lost one of our railgun teams! Sam, you need to eliminate the enemy armor. Use a Gatling gun or something.
+UA: Ми втратили один розрахунок рейкотрона! Семе, знищ ворожу бронетехніку. З "Гатлінга" абощо.
+
+EN: Elena! Why is the suit overheating!? Figure it out! And fast!
+UA: Елено! Чому костюм перегрівається!? З'ясуй! І швидко!
+
+EN: Hold on... You’re too close to the blast radius of the Kreon’s engines.
+UA: Чекай... Ти надто близько до сопел "Креона".
+
+EN: I need cover! I’m pinned down by the Romanov!
+UA: Прикрийте! Мене притис "Романов"!
+
+EN: Cover! Now! This thing is burning my pants off!
+UA: Прикрийте! Негайно! Ця штука мені штани підпалює!
+
+EN: Sam! I need you to cover me! Burns will haunt me in hell if I die here!
+UA: Семе! Прикрий мене! Якщо я тут здохну, Бернс і в пеклі не дасть спокою!
+
+EN: We’re on target! Preparing to launch the wire gun now!
+UA: Ми на місці! Готуємося випустити трос!
+
+EN: Sir! We’re over the bridge, but surrounded by hostiles. Can you back us up!?
+UA: Сер! Ми пройшли міст, але нас оточили. Прикриєте!?
+
+EN: We’re at the transport truck!
+UA: Ми біля вантажівки!
+
+EN: Over the bridge and fucked as ever.
+UA: Міст пройшли, а справи все одно дрянь.
+
+EN: It looks like the Kreon is launching more R.I.s!
+UA: Схоже, "Креон" випускає нових роботів!
+
+EN: MIKAMI:
+UA: МІКАМІ:
+
+EN: STEVE:
+UA: СТІВ:
+
+## od244
+
+EN: Hell of an amusement park they built in here.
+UA: Нічогенький вони тут збудували парк розваг.
+
+EN: That drive system is the heart of the beast. You can travel through the ring, but don’t
+UA: Цей привід - серце машини. Крізь кільце можна пройти, але не
+
+EN: get caught inside when the energy is cycling or you and the suit will be atomized.
+UA: лишайся всередині під час циклу, бо тебе разом із костюмом розпорошить на атоми.
+
+EN: No smoking in here, right?
+UA: Курити тут, мабуть, не можна?
+
+EN: That’s what you’re worried about? I’d be more concerned about your lack of radar.
+UA: Тебе це хвилює? Краще подумай про те, що в тебе нема радара.
+
+EN: No smokes or radar? Cheap bastards.
+UA: Ні цигарок, ні радара? От жмоти.
+
+EN: Take that emergency elevator up to the top deck. It will take you to the pump!
+UA: Піднімися аварійним ліфтом на верхню палубу. Він довезе до системи накачування!
+
+EN: There should be a terminal to activate that nearby lift.
+UA: Там має бути термінал, який вмикає підйомник поруч.
+
+## od248
+
+EN: You need to take the maintenance route up to the Pump Source.
+UA: До джерела накачування веде технічний хід.
+
+EN: Just like rock climbing back home.
+UA: Як удома на скелях.
+
+## od24b
+
+EN: The suit can’t take any more hits!
+UA: Костюм більше не витримає!
+
+EN: Aww shit!
+UA: От срань!
+
+## od250
+
+EN: Can you see the building in the distance.
+UA: Бачиш будівлю вдалині?
+
+EN: That’s the Grand Coulee Dam. Take the elevator and head towards it.
+UA: Це гребля Гранд-Кулі. Сідай у ліфт і прямуй до неї.
+
+EN: Alright. You lead the way.
+UA: Гаразд. Веди.
+
+EN: Be careful. There are reports of an enemy sniper team ahead.
+UA: Обережно. Кажуть, попереду ворожі снайпери.
+
+EN: The gate is open.
+UA: Ворота відчинено.
+
+EN: The room is clear. I’m unlocking the door.
+UA: У залі чисто. Відмикаю двері.
+
+EN: The dam facility is up ahead. Go through it and you’ve got another elevator you can use.
+UA: Попереду гребля. Пройди крізь неї, там буде ще один ліфт.
+
+EN: I’m almost there.
+UA: Я майже на місці.
+
+EN: Enemy R.I.s seem to be readying for a siege and have the place locked down.
+UA: Схоже, роботи готуються до облоги й усе замкнули.
+
+EN: These R.I.s are starting to get on my god damn nerves.
+UA: Ці роботи починають діяти мені на нерви.
+
+EN: GRASSI:
+UA: ҐРАССІ:
+
+## od258
+
+EN: R.I.s!
+UA: Роботи!
+
+EN: Reinforcements inbound!
+UA: До них іде підкріплення!
+
+EN: I’m not picking anything up inside the complex.
+UA: Усередині комплексу нічого не бачу.
+
+EN: Good. Then unlock the door. We’re going in.
+UA: Добре. Тоді відмикай двері. Заходимо.
+
+EN: Incoming fire! Light their asses up!
+UA: Обстріл! Підсмажте їм дупи!
+
+EN: Sam! It’s going to be a while before that elevator arrives!
+UA: Семе! Ліфт буде ще нескоро!
+
+EN: So hurry up and wait? I’m getting good at that.
+UA: Тобто поспішай і чекай? Це я вже вмію.
+
+EN: Coming up from below!
+UA: Лізуть знизу!
+
+EN: Here comes the fuckin cavalry!
+UA: А ось і довбана кавалерія!
+
+EN: Elena, you got that elevator for us?
+UA: Елено, де там наш ліфт?
+
+EN: Working on it.
+UA: Працюю над цим.
+
+EN: The elevator is there. Hurry up and get on board.
+UA: Ліфт на місці. Швидше заходьте.
+
+EN: Disengage targets and regroup on the elevator! Go! Now!
+UA: Припинити бій, усі до ліфта! Бігом!
+
+EN: Sam, you need to get to the elevator now!
+UA: Семе, до ліфта, негайно!
+
+EN: We’re leaving your DARPA ass if you don’t hurry the fuck up!
+UA: Не поворушишся - покинемо твою дупу з DARPA тут!
+
+EN: Sam, hit that damn elevator switch.
+UA: Семе, натисни ту кляту кнопку ліфта.
+
+EN: Screw ’em! Elena, close this door.
+UA: До біса їх! Елено, зачиняй двері.
+
+EN: Understood.
+UA: Зрозуміла.
+
+EN: So this is how the Marines do business.
+UA: То ось як працюють морпіхи.
+
+EN: Marines complete the mission. We don’t get the luxury of choosing how. Corps and country come first!
+UA: Морпіхи виконують завдання. Як саме, нам обирати не дають. Корпус і країна понад усе!
+
+EN: Clear!
+UA: Чисто!
+
+## od260
+
+EN: Open it up!
+UA: Відчиняй!
+
+EN: The enemy is jamming me. I can’t hack in.
+UA: Ворог мене глушить. Не можу зламати.
+
+EN: Get rid of the R.I.s!
+UA: Знищте роботів!
+
+EN: Water levels critical. Commencing emergency floodgate release.
+UA: Критичний рівень води. Аварійне відкриття шлюзів.
+
+EN: Elena, hack this.
+UA: Елено, зламай це.
+
+EN: I’m being jammed.
+UA: Мене глушать.
+
+EN: Get rid of the R.I.s
+UA: Знищте роботів.
+
+EN: We should be able to get into the industrial complex from here.
+UA: Звідси має бути вхід до промислового комплексу.
+
+EN: What’s the SITREP for that area?
+UA: Яка там обстановка?
+
+EN: Don’t know, sir. Enemy R.I.s are occupying the area and we aren’t getting any actionable intel.
+UA: Невідомо, сер. Район зайняли ворожі роботи, розвідка нічого не дає.
+
+EN: Then we’ll just figure it out when we get there.
+UA: То розберемося на місці.
+
+## od270
+
+EN: Good news. The hole that tank just blew open gives you a clear shot at the next colony gate.
+UA: Добрі новини. Резервуар рвонув і пробив прямий шлях до наступних воріт.
+
+EN: The situation up ahead is hot, sir. We’re gonna need to stay frosty.
+UA: Попереду гаряче, сер. Треба бути напоготові.
+
+EN: What do you mean, hot?
+UA: Наскільки гаряче?
+
+EN: The enemy have turned the plasma complex into a lake of fire. Could blow us all to kingdom come.
+UA: Ворог перетворив плазмовий комплекс на озеро вогню. Можемо всі злетіти на той світ.
+
+EN: Yeah, any way to avoid said kingdom come scenario?
+UA: А є спосіб на той світ не злітати?
+
+EN: Praying...
+UA: Молитися...
+
+EN: Thank god I’m an atheist. Let’s go!
+UA: Слава Богу, я атеїст. Вперед!
+
+## od290
+
+EN: This way’s impassible.
+UA: Тут не пройти.
+
+EN: You’re going to have to cut through the dam complex.
+UA: Доведеться йти через комплекс греблі.
+
+EN: You mean try not to fry myself.
+UA: Тобто спробувати не підсмажитися.
+
+EN: Got any better ideas?
+UA: Маєш кращі ідеї?
+
+EN: No... You’re right.
+UA: Ні... Твоя правда.
+
+EN: Who in the hell invited the chandelier?
+UA: А люстру хто запросив?
+
+EN: Cute, Sam. That thing’s an assassin R.I., a test version. NATO calls them ’Crystal Vipers.’
+UA: Дотепно, Семе. Це дослідний робот-убивця. У НАТО його звуть "Кришталева гадюка".
+
+EN: Its light-refracting armor serves both as camouflage and as a shield against penetrative and polarized attacks.
+UA: Його броня заломлює світло: і маскує, і захищає від пробивних та поляризованих ударів.
+
+EN: Optical weapons are useless on it.
+UA: Оптична зброя на нього не діє.
+
+EN: This is starting to sound like a bad video game.
+UA: Схоже на якусь паскудну відеогру.
+
+## od2a0
+
+EN: You’re in a zero-gravity zone. Take caution.
+UA: Тут невагомість. Обережно.
+
+EN: I don’t have time for this.
+UA: Не маю на це часу.
+
+EN: Like damned cockroaches, aren’t they?
+UA: Лізуть, як ті таргани, скажи?
+
+EN: Where is the containment wall control panel?
+UA: Де пульт керування гермостіною?
+
+EN: I’ll guide you to it.
+UA: Я тебе проведу.
+
+## od310
+
+EN: Sam, you’re almost up to the colony core.
+UA: Семе, ти майже біля ядра колонії.
+
+EN: Almost? Jesus, this place is much bigger than it looks from space.
+UA: Майже? Господи, з космосу вона здається значно меншою.
+
+EN: I’m orbiting nearby, in case you need me.
+UA: Я на орбіті поруч, якщо знадоблюся.
+
+EN: Good. Don’t go anywhere.
+UA: Добре. Нікуди не зникай.
+
+EN: Burns is taking his sweet time.
+UA: Щось Бернс не поспішає.
+
+EN: He’s still in the room below you.
+UA: Він досі в залі під тобою.
+
+EN: What the hell’s he doing down there?
+UA: Що він там у біса робить?
+
+EN: Hold on. Scanners are showing Burns isn’t alone.
+UA: Чекай. На сканерах Бернс не сам.
+
+EN: Maybe he’s linking up with some reinforcements.
+UA: Може, зустрів підкріплення.
+
+EN: Even though he locked everyone out?
+UA: І при цьому всіх замкнув зовні?
+
+EN: It is rather strange.
+UA: Справді дивно.
+
+EN: Well, I’m gonna worry about the devils we know. The R.I.s from here on out aren’t gonna give us a free ride.
+UA: Гаразд, краще думати про тих ворогів, яких знаємо. Далі роботи нас так просто не пропустять.
+
+EN: You’re right.
+UA: Твоя правда.
+
+## od320
+
+EN: That Buzzard up there is starting to piss me off.
+UA: Той "Баззард" угорі вже мене дратує.
+
+EN: There should be a Gatling gun off to the left of the Buzzard’s position.
+UA: Ліворуч від "Баззарда" має бути "Гатлінг".
+
+EN: Nice. Heading there now.
+UA: Чудово. Уже йду.
+
+EN: Area clear!
+UA: Чисто!
+
+EN: Good. Hop on that Gatling gun and back me up.
+UA: Добре. Ставай до "Гатлінга" й прикривай мене.
+
+EN: That Buzzard is flying in hot.
+UA: "Баззард" іде в атаку.
+
+EN: I preferred it when that thing wasn’t moving!
+UA: Мені він більше подобався, коли не рухався!
+
+EN: I’m opening the interior door now.
+UA: Відчиняю внутрішні двері.
+
+EN: Get it done.
+UA: Давай.
+
+EN: I’m pinned down by those two laser cannons!
+UA: Мене притисли ті дві лазерні гармати!
+
+EN: I’m on my way to blow them up now. Hold tight.
+UA: Іду їх підривати. Тримайся.
+
+EN: One more to go, Sam.
+UA: Лишилася одна, Семе.
+
+EN: H.E. is in place!
+UA: Вибухівку закладено!
+
+EN: Sam! You can’t detonate from your current position. You need to get out of the blast radius.
+UA: Семе! Звідси підривати не можна. Вийди із зони ураження.
+
+EN: Thanks.
+UA: Дякую.
+
+EN: You’re out of the blast radius and clear to detonate.
+UA: Ти поза зоною ураження, можеш підривати.
+
+EN: Alright.
+UA: Гаразд.
+
+EN: Boom! We’re clear.
+UA: Бабах! Чисто.
+
+EN: On my way now, sir.
+UA: Уже йду, сер.
+
+EN: Enemies closing in from behind you!
+UA: Вороги ззаду!
+
+EN: Got em.
+UA: Готові.
+
+EN: I think we’re clear.
+UA: Здається, чисто.
+
+EN: Rendezvous in front of the door on the 2nd floor. Once the area is clear, I’ll open it up.
+UA: Зустрінемося біля дверей на другому поверсі. Коли буде чисто, я їх відчиню.
+
+EN: OK.
+UA: Гаразд.
+
+EN: Yes, ma’am.
+UA: Слухаюсь, мем.
+
+EN: You know this part of the colony, Grassi?
+UA: Знаєш цю частину колонії, Ґрассі?
+
+EN: Yeah, but I have no idea what it’s like now.
+UA: Так, але не уявляю, що там зараз.
+
+EN: Better than nothing. Elena, do you have any idea on force strength?
+UA: Краще, ніж нічого. Елено, які там сили ворога?
+
+EN: Sam, the electro-magnetic interference is building up.
+UA: Семе, електромагнітні завади сильнішають.
+
+EN: I’m not sure how much longer I can provide ops support.
+UA: Не знаю, чи довго ще зможу допомагати.
+
+EN: Not a good time to be saying that.
+UA: Знайшла час таке казати.
+
+EN: I’ll do what I can to keep you apprised.
+UA: Повідомлятиму, доки зможу.
+
+EN: I’m counting on it.
+UA: Розраховую на тебе.
+
+## od328
+
+EN: Opening!
+UA: Відчиняю!
+
+EN: Lock and load. We might have enemies on the other side of that gate.
+UA: Готуйтеся. За воротами можуть бути вороги.
+
+EN: All set. Open her up.
+UA: Готові. Відчиняй.
+
+EN: OK. Move on in, but proceed with caution.
+UA: Гаразд. Заходимо, але обережно.
+
+EN: No sign of red.
+UA: Червоних не видно.
+
+EN: Don’t assume we’re alone. They could be hiding anywhere.
+UA: Не думайте, що ми самі. Вони можуть ховатися де завгодно.
+
+EN: Arrghhh!
+UA: А-а-а!
+
+EN: Get me a position on that thing!
+UA: Дайте мені її позицію!
+
+EN: Be careful! It’s cloaking up!
+UA: Обережно! Вона маскується!
+
+EN: Stay alert and watch your corners. You should be OK.
+UA: Пильнуйте кути, і все буде гаразд.
+
+EN: You make it sound so easy.
+UA: Тебе послухати, то все легко.
+
+EN: Sam! Get out of there!
+UA: Семе! Тікай звідти!
+
+EN: I’ve confirmed the Viper is down.
+UA: Підтверджую: "Гадюку" знищено.
+
+EN: Get to work on the door then.
+UA: Тоді берися за двері.
+
+EN: The control room is up ahead.
+UA: Попереду зала керування.
+
+EN: Elena, what happened to the map?
+UA: Елено, що сталося з картою?
+
+EN: Interference is too heavy. I can’t transmit the data.
+UA: Завади надто сильні. Не можу передати дані.
+
+EN: Sam, where are you?
+UA: Семе, де ти?
+
+EN: In front of the control room. Where the hell are you?
+UA: Біля зали керування. А тебе де чорти носять?
+
+EN: I got myself into a little ambush.
+UA: Я тут утрапив у невеличку засідку.
+
+EN: You too? I’m sending the rest of the Marines your way.
+UA: І ти теж? Відправляю до тебе решту морпіхів.
+
+EN: Grassi, take the rest of these men and go back up Burns.
+UA: Ґрассі, бери решту хлопців і йди на допомогу Бернсові.
+
+EN: Wait. You’re gonna go forward on your own?
+UA: Стривайте. Ви підете далі самі?
+
+EN: I’ll handle it. Your C.O. is in the shit. Go fish him out. Now.
+UA: Я впораюся. Твій командир у халепі. Витягни його. Негайно.
+
+## od330
+
+EN: Burns is headed for the lift to the array’s manual controls. You need to follow him, Sam.
+UA: Бернс іде до підйомника ручного керування випромінювачем. Наздожени його, Семе.
+
+EN: He’s going for service pathway to the array!
+UA: Він прямує службовим ходом до випромінювача!
+
+EN: You can’t let him get to the manual control panel.
+UA: Не дай йому дістатися ручного пульта.
+
+EN: He won’t.
+UA: Не дістанеться.
+
+## od340
+
+EN: The wrong one, I’m afraid.
+UA: Боюся, не того.
+
+EN: Pain in the ass.
+UA: От морока.
+
+EN: Microwave transmission final charge sequence initiated.
+UA: Мікрохвильова передача: розпочато останній етап заряджання.
+
+EN: All personnel please exit the areas surrounding emitters 1 and 2.
+UA: Персоналу покинути зону випромінювачів 1 і 2.
+
+EN: Setting chamber connectors to default positions.
+UA: З'єднувачі камер переведено у вихідне положення.
+
+EN: Three unauthorized personnel detected on Connector A-04. Movement nominal.
+UA: Троє сторонніх на з'єднувачі A-04. Рух у межах норми.
+
+EN: Charge proceeding.
+UA: Заряджання триває.
+
+EN: Emitters 1 and 2 linked. Connectors A-01 to A-08 moving into position.
+UA: Випромінювачі 1 і 2 з'єднано. З'єднувачі A-01 - A-08 стають на позиції.
+
+EN: Connector A-04 now idling.
+UA: З'єднувач A-04 на холостому ході.
+
+EN: Connectors B-01 to B-08 moving into position.
+UA: З'єднувачі B-01 - B-08 стають на позиції.
+
+EN: Abnormal operation in connector B-06. Minimal impact on primary operation.
+UA: Збій у з'єднувачі B-06. На основний процес майже не впливає.
+
+EN: Electron transmitters operating at 87% efficacy.
+UA: Ефективність електронних передавачів 87%.
+
+EN: Electron charge in emitters rising. Operation nominal.
+UA: Заряд електронів у випромінювачах зростає. Робота в нормі.
+
+EN: Emitters containing excited electrons.
+UA: Випромінювачі утримують збуджені електрони.
+
+EN: Microwave transmission final charge sequence. 30% complete.
+UA: Мікрохвильова передача: останній етап заряджання. Готово 30%.
+
+EN: Microwave transmission final charge sequence. 50% complete.
+UA: Мікрохвильова передача: останній етап заряджання. Готово 50%.
+
+EN: Microwave transmission final charge sequence. 75% complete.
+UA: Мікрохвильова передача: останній етап заряджання. Готово 75%.
+
+EN: Microwave transmission final charge sequence. 90% complete.
+UA: Мікрохвильова передача: останній етап заряджання. Готово 90%.
+
+EN: Microwave transmission final charge sequence completed. Microwave transmission is now available.
+UA: Заряджання завершено. Мікрохвильова передача готова до запуску.
+
+EN: He’s too fast.
+UA: Він надто швидкий.
+
+EN: Damnit! Can’t this suit react faster!?
+UA: Чорт! А цей костюм швидше не вміє!?
+
+EN: Elena! Ditch the safety limiters on the suit!
+UA: Елено! Вимкни обмежувачі костюма!
+
+EN: Sam! They’re there for a reason! It isn’t safe!
+UA: Семе! Вони там не просто так! Це небезпечно!
+
+EN: Getting killed out here isn’t safe either!
+UA: Здохнути тут теж небезпечно!
+
+EN: Understood... I’m disabling them now.
+UA: Зрозуміла... Вимикаю.
+
+EN: Move!
+UA: Рухайся!
+
+EN: God damnit!!
+UA: Та щоб тебе!!
+
+EN: Move!!
+UA: Рухайся!!
+
+EN: ZAITSEV:
+UA: ЗАЙЦЕВ:
+
+## odf40
+
+EN: Sam, how’s the view on your monitor?
+UA: Семе, як картинка на моніторі?
+
+EN: Looking good. The scenery’s a little bland though.
+UA: Непогано. Хоча краєвид нудненький.
+
+EN: Alright. Let’s proceed with functionality testing.
+UA: Гаразд. Перейдімо до перевірки функцій.
+
+EN: We’re starting with electro-optical targeting systems calibration.
+UA: Почнемо з калібрування електронно-оптичного прицілу.
+
+EN: Sam, I’m going to display a virtual target. Try to follow it visually.
+UA: Семе, зараз я покажу віртуальну ціль. Стеж за нею очима.
+
+EN: If things seem backwards, let me know and I’ll adjust the optical nerve sensors.
+UA: Якщо все здаватиметься навпаки, скажи, і я налаштую датчики зорового нерва.
+
+EN: You know, this is a real pain in the ass.
+UA: Знаєш, це добряча морока.
+
+EN: How many times you guys going to make me do this?
+UA: Скільки ще разів ви змусите мене це робити?
+
+EN: It’s important we have baselines, Gideon.
+UA: Нам потрібні базові показники, Гідеоне.
+
+EN: Just because you can read a manual doesn’t mean you know what you’re doing.
+UA: Уміти читати інструкцію - ще не означає знати, що робиш.
+
+EN: True. You know I know what I’m doing, so let’s do something different.
+UA: Правда. Але ж ви знаєте, що я знаю, тож зробімо щось інше.
+
+EN: What’s on today’s test schedule?
+UA: Що сьогодні в програмі?
+
+EN: Look, I know you’re in a rush to get to the bar, but we’ve got a lot to go over.
+UA: Слухай, я знаю, що ти поспішаєш у бар, але роботи багато.
+
+EN: Passing full control to you now.
+UA: Передаю тобі повне керування.
+
+EN: What’s on deck?
+UA: Що далі?
+
+EN: Go ahead and give us some basic rotational movement readings.
+UA: Дай нам базові показники обертання.
+
+EN: Skeletal actuators functioning nominally.
+UA: Скелетні приводи працюють у нормі.
+
+EN: We’re going to get readings on boost limitation. Engage whenever you want.
+UA: Тепер виміряємо межу бусту. Вмикай, коли захочеш.
+
+EN: Overheating.
+UA: Перегрів.
+
+EN: That’s maximum practical output on our current reactor design.
+UA: Більше нинішній реактор на практиці не дає.
+
+EN: The suits cooling system can’t keep up with that output level.
+UA: Охолодження костюма не встигає за такою потужністю.
+
+EN: It’s causing some temporary performance loss, especially in the skeletal actuators. I’m losing like 30% mobility here.
+UA: Через це тимчасово падають показники, надто у скелетних приводах. Я втрачаю десь 30% рухливості.
+
+EN: 30% is within our project goals.
+UA: 30% - у межах цілей проєкту.
+
+EN: Elena, let’s move on before Frank reads us the project grant, chapter and verse.
+UA: Елено, рухаймося далі, поки Френк не зачитав нам увесь грант від кірки до кірки.
+
+EN: Firing systems. Proceed with test.
+UA: Системи стрільби. Починай перевірку.
+
+EN: Affirmative. Launching virtual target.
+UA: Прийнято. Запускаю віртуальну ціль.
+
+EN: We’re going to adjust target acquisition.
+UA: Зараз налаштуємо захоплення цілі.
+
+EN: Recoil compensators are on and functioning normally.
+UA: Компенсатори віддачі ввімкнено, працюють нормально.
+
+EN: You can’t suppress the recoil any more?
+UA: А ще зменшити віддачу не можна?
+
+EN: Sam, your weapon isn’t exactly stock.
+UA: Семе, у тебе зброя не зовсім серійна.
+
+EN: I’m changing BLADE modes. Let’s try firing something different.
+UA: Перемикаю BLADE. Спробуймо постріляти з чогось іншого.
+
+EN: We are still working on expanding the number of configurations stored in memory.
+UA: Ми ще працюємо над тим, щоб у пам'ять вміщалося більше конфігурацій.
+
+EN: You can’t just scan whatever you want and have it work.
+UA: Не можна просканувати що завгодно й чекати, що воно запрацює.
+
+EN: That being said, go ahead and activate the scanner.
+UA: А втім, увімкни сканер.
+
+EN: This thing is even picking up surface scratches.
+UA: Він бачить навіть подряпини.
+
+EN: BLADE can only replicate what already exists. Even the imperfections.
+UA: BLADE відтворює лише те, що вже є. Навіть вади.
+
+EN: Now we’re going to check the grenade mounts.
+UA: Тепер перевіримо кріплення для гранат.
+
+EN: Sam, we took the measurements we made of your brain’s sympathetic nervous system and tuned
+UA: Семе, за вимірами твоєї симпатичної нервової системи ми налаштували
+
+EN: the ARS suit’s synaptic emitters to augment your reactions under fire.
+UA: синаптичні випромінювачі ARS, щоб у бою ти реагував швидше.
+
+EN: Doesn’t really make walking around with electrodes all day any more comfortable.
+UA: Ходити цілий день в електродах від цього не зручніше.
+
+EN: Small price to pay for having elevated synaptic activity during critical fight or flight situations.
+UA: Невелика ціна за підвищену синаптичну активність, коли треба бити або тікати.
+
+EN: Will you two quit bickering like a couple of M.I.T. grad students.
+UA: Годі вам двом гризтися, як аспірантам з MIT.
+
+EN: Now let’s proceed with our test of the ARS functionality. Let me know when you are ready, Sam.
+UA: А тепер перевіримо режим AR. Скажи, коли будеш готовий, Семе.
+
+EN: I finished implementing the manual trigger system you asked for.
+UA: Я зробила ручний запуск, про який ти просив.
+
+EN: The system will automatically lock if it detects any life-threatening imbalances in your hormonal levels due to extended use.
+UA: Система заблокується сама, якщо від тривалого використання гормони вийдуть за безпечні межі.
+
+EN: We need to get some data on how far we can push the actuators.
+UA: Нам треба дізнатися, на що здатні приводи.
+
+EN: I’m releasing an object to test your impact force.
+UA: Випускаю об'єкт, щоб перевірити силу удару.
+
+EN: Our friends at the Pentagon were happy to lend us a brand new piece of equipment - electromagnetic armor.
+UA: Друзі з Пентагону радо позичили нам новісіньку іграшку: електромагнітну броню.
+
+EN: Punch it as much as you’d like, Sam.
+UA: Бий скільки влізе, Семе.
+
+EN: Confirming electro-magnetic reaction.
+UA: Електромагнітна реакція підтверджена.
+
+EN: Sam, give the electro-magnetic engine generating the reaction force a second to cool.
+UA: Семе, дай двигуну, що створює силу протидії, секунду охолонути.
+
+EN: So we can’t hit the thing too quick, huh?
+UA: Тобто надто часто бити не можна, так?
+
+EN: Go ahead and punch it again.
+UA: Можеш бити знову.
+
+EN: Nothing beats the old one-two.
+UA: Нема нічого кращого за стару добру двійку.
+
+EN: Looks like you’ve still got some bite in you, Sam.
+UA: Бачу, ти ще вмієш кусатися, Семе.
+
+EN: Very well. I think that’s enough for today’s test.
+UA: Чудово. На сьогодні, мабуть, досить.
+
+EN: Good job, Sam.
+UA: Молодець, Семе.
+
+EN: That little workout made me hungry. Elena, you up for some Lucky’s?
+UA: Після розминки я зголоднів. Елено, ходімо в Lucky's?
+
+EN: CANDIDE:
+UA: КАНДІД:

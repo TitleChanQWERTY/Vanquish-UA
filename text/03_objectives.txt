@@ -1,0 +1,455 @@
+# UA is what the game shows. {67} is a button icon: keep it. | forces a line break.
+
+## ti100
+
+EN: Proceed to the hangar bay.
+UA: Дістатися ангара.
+
+## ti108
+
+EN: Flank around the enemy position.
+UA: Обійти ворожу позицію.
+
+EN: Proceed to Landing Dock 3.
+UA: Дістатися посадкового доку 3.
+
+EN: Infiltrate via the hole in the gate.
+UA: Пробратися крізь діру у воротах.
+
+EN: Support friendly troops in the area.
+UA: Підтримати союзників поблизу.
+
+## ti110
+
+EN: Proceed to Landing Dock 3 Lobby.
+UA: Дістатися зали посадкового доку 3.
+
+EN: Eliminate enemies in lobby.
+UA: Знищити ворогів у залі.
+
+EN: Repel the enemy reinforcements.
+UA: Відбити ворожі підкріплення.
+
+EN: Breach the main gate.
+UA: Прорватися крізь головні ворота.
+
+EN: Eliminate the enemy reinforcements.
+UA: Знищити ворожі підкріплення.
+
+EN: Destroy the KNRB-0 Argus robot.
+UA: Знищити робота KNRB-0 "Аргус".
+
+EN: Proceed to the East Port Deck.
+UA: Дістатися східної портової палуби.
+
+## ti120
+
+EN: Proceed to the rally point.
+UA: Дістатися місця збору.
+
+EN: Release captive friendly forces.
+UA: Звільнити полонених союзників.
+
+EN: Proceed through the East Deck gate.
+UA: Пройти крізь ворота східної палуби.
+
+## ti124
+
+EN: Proceed through transport corridor junction.
+UA: Пройти розв'язку транспортного коридору.
+
+EN: Support friendly troops through gate.
+UA: Провести союзників крізь ворота.
+
+EN: Rescue Jorge Mendez.
+UA: Урятувати Хорхе Мендеса.
+
+EN: Eliminate enemy forces and clear the transport route.
+UA: Знищити ворогів і розчистити транспортний шлях.
+
+EN: Proceed to transport corridor.
+UA: Дістатися транспортного коридору.
+
+EN: Open the gate.
+UA: Відчинити ворота.
+
+## ti128
+
+EN: Proceed through the highway transport corridor.
+UA: Пройти транспортним коридором шосе.
+
+EN: Clear route of obstructions.
+UA: Розчистити шлях.
+
+EN: Proceed forward while escorting friendly armored vehicle.
+UA: Рухатися вперед, супроводжуючи союзний бронетранспортер.
+
+EN: Destroy the barricade.
+UA: Знищити барикаду.
+
+EN: Escort friendly armored vehicle.
+UA: Супроводжувати союзний бронетранспортер.
+
+## ti130
+
+EN: Overtake the construction facility.
+UA: Захопити будівельний комплекс.
+
+EN: Activate the heavy lift.
+UA: Увімкнути вантажний підйомник.
+
+EN: Eliminate any enemy pursuers.
+UA: Знищити переслідувачів.
+
+## ti138
+
+EN: Eliminate the enemy forces and hold the transport route.
+UA: Знищити ворогів і втримати транспортний шлях.
+
+EN: Clear the area of obstacles and defend Professor Candide.
+UA: Прибрати перешкоди й захистити професора Кандіда.
+
+EN: Disable the unknown enemy bogey.
+UA: Знешкодити невідомого ворога.
+
+EN: Board the elevator.
+UA: Сісти в ліфт.
+
+## ti140
+
+EN: Eliminate all enemy forces.
+UA: Знищити всіх ворогів.
+
+EN: Ride the adjacent conveyor belt system.
+UA: Проїхати сусіднім конвеєром.
+
+EN: Proceed up the stairs.
+UA: Піднятися сходами.
+
+EN: Proceed down the conveyor belts.
+UA: Пройти конвеєрами.
+
+EN: Proceed forward through the gate.
+UA: Пройти крізь ворота.
+
+## ti150
+
+EN: Eliminate enemy pursuers and escape.
+UA: Знищити переслідувачів і втекти.
+
+EN: Proceed on the transport.
+UA: Рухатися далі на транспорті.
+
+EN: Eliminate resistance originating from enemy transports.
+UA: Знищити ворогів на ворожих транспортах.
+
+EN: Defend against enemy attack.
+UA: Відбити атаку ворога.
+
+EN: Proceed on the enemy transport.
+UA: Рухатися далі на ворожому транспорті.
+
+## ti160
+
+EN: Proceed to the airport.
+UA: Дістатися аеропорту.
+
+EN: Eliminate all enemies in the transport corridor.
+UA: Знищити всіх ворогів у транспортному коридорі.
+
+## ti168
+
+EN: Board the heavy service lift.
+UA: Сісти у вантажний підйомник.
+
+## ti16c
+
+EN: Proceed to Grand Hill.
+UA: Дістатися Гранд-Гіллу.
+
+## ti170
+
+EN: Eliminate enemy resistance.
+UA: Придушити опір ворога.
+
+EN: Proceed to the bunker.
+UA: Дістатися бункера.
+
+EN: Proceed to the roof of the bunker.
+UA: Дістатися даху бункера.
+
+EN: Proceed through the container yard.
+UA: Пройти крізь контейнерний майданчик.
+
+EN: Proceed to the bunker above.
+UA: Дістатися бункера вгорі.
+
+EN: Use the control panel to order the elevator down.
+UA: Викликати ліфт із пульта керування.
+
+EN: Defend the combat engineers and destroy the gate.
+UA: Захистити саперів і знищити ворота.
+
+## ti190
+
+EN: Proceed to the gate at the top of the hill.
+UA: Дістатися воріт на вершині пагорба.
+
+EN: Proceed to target area.
+UA: Дістатися цільового району.
+
+## ti1a0
+
+EN: Proceed through enemy lines.
+UA: Прорватися крізь ворожі позиції.
+
+EN: Destroy enemy artillery and call in reinforcements.
+UA: Знищити ворожу артилерію й викликати підкріплення.
+
+EN: Destroy the jamming beam energy source.
+UA: Знищити джерело живлення глушилки.
+
+## ti200
+
+EN: Proceed via the small freight transport.
+UA: Летіти на малому вантажному транспорті.
+
+## ti210
+
+EN: Rendezvous with the MSOB-2 fire team.
+UA: З'єднатися з вогневою групою MSOB-2.
+
+EN: Proceed down the stairs with the friendly fire team.
+UA: Спуститися сходами разом із союзниками.
+
+EN: Proceed onto the high speed transport.
+UA: Сісти у швидкісний транспорт.
+
+EN: Eliminate all enemy resistance.
+UA: Придушити весь опір ворога.
+
+EN: Proceed to the door.
+UA: Дістатися дверей.
+
+EN: Proceed to the high speed transport.
+UA: Дістатися швидкісного транспорту.
+
+## ti218
+
+EN: Rendezvous with the friendly transport ship.
+UA: Зустрітися із союзним транспортом.
+
+EN: Defend the transport ship and eliminate enemy resistance.
+UA: Захистити транспорт і знищити ворогів.
+
+EN: Proceed to the plaza.
+UA: Дістатися площі.
+
+EN: Proceed to the terminal.
+UA: Дістатися термінала.
+
+## ti21c
+
+EN: Proceed to the elevator.
+UA: Дістатися ліфта.
+
+EN: Proceed down the high speed transport corridor.
+UA: Пройти швидкісним транспортним коридором.
+
+EN: Activate the elevator.
+UA: Увімкнути ліфт.
+
+EN: Proceed to the high speed transport corridor.
+UA: Дістатися швидкісного транспортного коридору.
+
+## ti220
+
+EN: Proceed down the highway.
+UA: Рухатися по шосе.
+
+EN: Hold position until an exit route is found.
+UA: Тримати позицію, доки не знайдеться вихід.
+
+EN: Proceed to the highway.
+UA: Дістатися шосе.
+
+## ti230
+
+EN: Proceed to the Central Building.
+UA: Дістатися Центральної будівлі.
+
+EN: Disable the search lights.
+UA: Знищити прожектори.
+
+EN: Pursue the Kreon.
+UA: Переслідувати "Креона".
+
+EN: Defend the monorail.
+UA: Захистити монорейку.
+
+## ti240
+
+EN: Destroy the enemy armor.
+UA: Знищити ворожу бронетехніку.
+
+EN: Infiltrate the interior of the Kreon.
+UA: Пробратися всередину "Креона".
+
+EN: Support the railgun team.
+UA: Підтримати розрахунок рейкотрона.
+
+EN: Disable the Kreon’s leg.
+UA: Пошкодити ногу "Креона".
+
+EN: Destroy the enemy armor with a gun turret.
+UA: Знищити ворожу бронетехніку з турелі.
+
+## ti244
+
+EN: Proceed to the upper deck.
+UA: Дістатися верхньої палуби.
+
+EN: Destroy the Unknown.
+UA: Знищити Невідомого.
+
+## ti248
+
+EN: Find a path to the Pump Source.
+UA: Знайти шлях до джерела накачування.
+
+## ti24b
+
+EN: Disconnect the energy conduits.
+UA: Від'єднати енергопроводи.
+
+## ti250
+
+EN: Proceed through the wooded area.
+UA: Пройти лісом.
+
+## ti258
+
+EN: Fight until the elevator arrives.
+UA: Триматися, доки не приїде ліфт.
+
+EN: Push the elevator activation switch.
+UA: Натиснути кнопку ліфта.
+
+EN: Proceed to the dam.
+UA: Дістатися греблі.
+
+## ti260
+
+EN: Proceed through the open gate.
+UA: Пройти крізь відчинені ворота.
+
+EN: Open and proceed through the gate.
+UA: Відчинити ворота й пройти.
+
+## ti270
+
+EN: Proceed through the facility.
+UA: Пройти крізь комплекс.
+
+EN: Destroy the enemy armored infantry.
+UA: Знищити броньовану піхоту ворога.
+
+## ti290
+
+EN: Proceed through the industrial complex.
+UA: Пройти крізь промисловий комплекс.
+
+EN: Destroy the Crystal Viper.
+UA: Знищити "Кришталеву гадюку".
+
+EN: Proceed to the shelter.
+UA: Дістатися укриття.
+
+## ti2a0
+
+EN: Proceed to the containment wall control panel.
+UA: Дістатися пульта керування гермостіною.
+
+## ti310
+
+EN: Proceed to the Microwave Transmission Control Room.
+UA: Дістатися зали керування мікрохвильовою передачею.
+
+## ti320
+
+EN: Place explosives on the two cannons.
+UA: Закласти вибухівку на дві гармати.
+
+EN: Move out of range of the blast radius.
+UA: Вийти із зони ураження.
+
+EN: Support Bravo company.
+UA: Підтримати загін Браво.
+
+EN: Rendezvous with Bravo company.
+UA: З'єднатися із загоном Браво.
+
+## ti330
+
+EN: Stop Lt. Col. Robert Burns.
+UA: Зупинити підполковника Роберта Бернса.
+
+EN: Chase Lt. Col. Robert Burns.
+UA: Наздогнати підполковника Роберта Бернса.
+
+EN: Defeat Lt. Col. Robert Burns.
+UA: Перемогти підполковника Роберта Бернса.
+
+## ti340
+
+EN: Complete the mission.
+UA: Завершити місію.
+
+EN: Defeat Zaitsev.
+UA: Перемогти Зайцева.
+
+EN: Restart the ARS suit and settle things once and for all.
+UA: Перезапустити костюм ARS і поставити крапку.
+
+## ti450
+
+EN: Proceed to the lower floor.
+UA: Спуститися на нижній поверх.
+
+## tif40
+
+EN: Place the target object at the center of your screen.
+UA: Навести центр екрана на ціль.
+
+EN: Open the ARS suit operator’s manual.
+UA: Відкрити інструкцію до костюма ARS.
+
+EN: Move to the points marked on your screen.
+UA: Дійти до точок, позначених на екрані.
+
+EN: Move using the boost function of the ARS suit.
+UA: Пересуватися на бусті костюма ARS.
+
+EN: Fire at the targets.
+UA: Стріляти по цілях.
+
+EN: Use the recoil control (Aim mode) function to increase accuracy.
+UA: Прицілитися, щоб зменшити віддачу й стріляти влучніше.
+
+EN: Change weapons using the B.L.A.D.E. system.
+UA: Змінити зброю через систему B.L.A.D.E.
+
+EN: Scan a weapon and place it into B.L.A.D.E. memory for future use.
+UA: Просканувати зброю й записати її в пам'ять B.L.A.D.E.
+
+EN: Throw a grenade and switch grenade types.
+UA: Кинути гранату й змінити тип гранат.
+
+EN: Manually activate and use AR Mode.
+UA: Вручну ввімкнути режим AR і скористатися ним.
+
+EN: Execute a melee attack and destroy the electro-magnetic barrier.
+UA: Ударити врукопаш і знищити електромагнітний бар'єр.
+
+EN: Obtain the upgrade chip.
+UA: Здобути чип покращення.

@@ -1,0 +1,71 @@
+# UA is what the game shows. {67} is a button icon: keep it. | forces a line break.
+
+## ld000
+
+EN: A star college football player, Sam Gideon’s playing career was cut short by injury during his senior season. Two years later, Sam was recruited by respected energy researcher Dr. Francois "Frank" Candide to serve on his team at DARPA, focusing his research on robotic augmentation and its applications for wounded soldiers. Sam is participating in the SC-01 Providence mission in part to explore the practical application of his research technology, the ARS battle suit system.
+UA: Сем Гідеон був зіркою студентського футболу, та травма на останньому курсі поставила хрест на його кар'єрі. За два роки відомий дослідник енергетики доктор Франсуа "Френк" Кандід запросив його до своєї групи в DARPA. Там Сем вивчає роботизовані підсилювачі, які мають допомогти пораненим солдатам. У місії на SC-01 "Провіденс" він бере участь ще й для того, щоб випробувати на практиці власну розробку: бойовий костюм ARS.
+
+## ld001
+
+EN: Lauded as a prodigy for her 183 IQ, Elena Ivanova is currently a member of Nature Nurtured, a DoD project aimed at exploiting the roots of superior intelligence. As part of her development, Ms. Ivanova was assigned to Dr. Frank Candide’s energy research department at DARPA. While her upbringing and recognition of her own elite status may lead to an air of cool around Elena, she is highly empathetic and is well liked by her peers.
+UA: Елену Іванову з її IQ 183 змалку вважали вундеркіндом. Вона учасниця програми Міноборони США "Виплекана природа", що шукає витоки видатного інтелекту. Щоб розвивати її здібності, Елену призначили до енергетичного відділу доктора Френка Кандіда в DARPA. Через виховання й усвідомлення власної винятковості вона може здатися холодною, але насправді Елена дуже чуйна, і колеги її люблять.
+
+## ld002
+
+EN: Volunteering for military service at the age of 18, Lt. Col. Robert Burns is a true war hero, having seen tours in three major military operations, earning a Silver Star and Navy Cross for his actions. Due to his numerous injuries in battle, Burns has received various bionic implants, transforming nearly half his body into a cyborg. Burns is known for his drill instructor-style of leadership, putting the mission beyond any qualms that the means may induce. Burns continues his active duty service to honor those who have fallen by his side.
+UA: Підполковник Роберт Бернс пішов до війська добровольцем у 18 років. Він справжній герой: пройшов три великі військові операції, має Срібну зірку та Військово-морський хрест. Після численних поранень Бернсові вживили стільки біонічних імплантів, що він майже наполовину кіборг. Командує як сержант-інструктор: завдання понад усе, хай яких засобів воно потребує. Служить і досі, щоб ушанувати тих, хто загинув поруч із ним.
+
+## ld003
+
+EN: Dr. Francois Candide, a solar energy researcher who proposed the colony-based microwave transmission of energy back to Earth, turned his dream into a reality by designing the pioneering energy systems currently aboard SC-01 Providence. For his efforts to solve Earth’s energy crisis via the development of new systems to overcome the problems of microwave transmission, Dr. Candide was awarded the Nobel Prize in Physics late last year. As a director of DARPA, Candide now mentors the next generation of researchers as he himself searches for new discoveries in energy.
+UA: Доктор Франсуа Кандід досліджує сонячну енергію. Він запропонував передавати її з колонії на Землю мікрохвильовим променем і втілив мрію в життя: розробив новаторські енергосистеми SC-01 "Провіденс". За нові системи, що здолали проблеми мікрохвильової передачі й дали відповідь на енергетичну кризу Землі, торік він отримав Нобелівську премію з фізики. Тепер Кандід - один із директорів DARPA, наставник нового покоління дослідників, і сам далі шукає відкриттів в енергетиці.
+
+## ld004
+
+EN: Space Colony 01, a.k.a. "Providence," is a cylindrical orbital installation situated upon one of the five Lagrangian points between the Earth and the Moon. Conceived as the "51st state" of the United States of America, it serves in a dual role, providing energy to terrestrial inhabitants and acting as a population center to ease overcrowding. 6.25 miles (10 km) in diameter and 48.75 miles (78 km) long, the colony is a massive urban center with a population nearing thirty million.
+UA: Космічна колонія 01, або "Провіденс", - це циліндрична орбітальна станція в одній із п'яти точок Лагранжа між Землею та Місяцем. Її задумали як "51-й штат" США. Колонія має дві ролі: дає енергію жителям Землі й приймає людей, щоб розвантажити перенаселену планету. Діаметр 10 км, довжина 78 км. Це величезне місто, де живе майже тридцять мільйонів людей.
+
+## ld005
+
+EN: The ARS, or Augmented Reaction Suit, advanced battle suit system is primarily crafted from a carbon nanotube-based textile, an advanced material known for its stronger-than-steel toughness, and barely perceptible weight. The ARS project grant outlines a desire to create an infantry unit whose firepower, mobility, and command situational awareness capabilities meet or exceed that of existing main battle tanks.
+UA: ARS (Augmented Reaction Suit, костюм посиленої реакції) - передова бойова система, пошита переважно з тканини на основі вуглецевих нанотрубок. Цей матеріал міцніший за сталь і майже нічого не важить. Мета проєкту ARS - піхотинець, який вогневою міццю, рухливістю та обізнаністю на полі бою не поступається сучасним танкам, а то й перевершує їх.
+
+## ld006
+
+EN: The SBC2 is a space-based multi-purpose modular command and control prototype craft developed by DARPA’s Tactical Technology Office. Featuring cutting- edge solar navigation systems and exoatmospheric stealth capabilities, the SBC2 provides advanced battle- field intelligence for forward operations. Currently under the command of Elena Ivanova, it has been deployed to SC-01 Providence to provide support and intelligence to DARPA operator Sam Gideon, while gathering data on the developmental ARS prototype.
+UA: SBC2 - прототип багатоцільового модульного космічного корабля управління, розроблений у відділі тактичних технологій DARPA. Має новітню сонячну навігацію й невидимий за межами атмосфери, тож дає передовим загонам розвіддані з поля бою. Зараз ним командує Елена Іванова. Корабель відправили до SC-01 "Провіденс", щоб підтримувати оператора DARPA Сема Гідеона й збирати дані про дослідний костюм ARS.
+
+## ld007
+
+EN: Upon the dissolution of the Soviet Union in the late 20th century, the massive Soviet military industrial complex was privatized into the hands of the powerful Russian oligarchy. After an extended period of mergers and acquisitions, several large military contractors were established to serve the motherland. The Kerdi Military Components Corporation developed the large unmanned robotic infantry units known by NATO codenames Argus and Bia, while the "View Hound" UAV has been attributed to the Russian conglomerate Vorenus and their secretive aerospace skunk works.
+UA: Коли наприкінці XX століття розпався Радянський Союз, величезний радянський військово-промисловий комплекс перейшов у руки впливових російських олігархів. Після довгих злиттів і поглинань постало кілька великих військових підрядників. Корпорація "Керді" створила великі безпілотні бойові машини, відомі в НАТО як "Аргус" і "Бія". Безпілотник "В'ю Гаунд" приписують російському конгломерату "Воренус" і його таємному авіакосмічному бюро.
+
+## ld008
+
+EN: The Defense Advanced Research Projects Agency, better known as DARPA, was established in 1958 to develop new technologies and battlefield applications for the Department of Defense. Consisting of less than 300 employees, DARPA reports directly to civilian leadership in the form of the Secretary of Defense and the President of the United States. DARPA operatives occasionally accompany military personnel to gather information on their research projects; however, their position outside of the military chain of command has lead to frayed relationships, and many DARPA ops are viewed as an unnecessary added risk by military units.
+UA: Агентство передових оборонних дослідницьких проєктів, відоме як DARPA, заснували 1958 року, щоб створювати нові технології та бойові засоби для Міністерства оборони. У ньому менш ніж 300 працівників, і звітує воно цивільному керівництву: міністрові оборони та президентові США. Оперативники DARPA часом ідуть у бій із військовими, щоб збирати дані для своїх досліджень. Але вони поза військовою ієрархією, тож стосунки напружені: у багатьох підрозділах їх мають за зайвий ризик.
+
+## ld009
+
+EN: The Battlefield Logic ADaptable Electronic Weapons System (BLADE) is a product of DARPA’s research into advanced programmable materials. Based upon a core programmable unit, the exterior of the weapons system can take various shapes; however, present solid state memory limitations permit the storage of only three configurations. The expansive nature of the programmable material employed in the BLADE system allows it to replicate weapons of various sizes, from handguns to heavy weapons such as rocket launchers.
+UA: BLADE (Battlefield Logic ADaptable Electronic Weapons System) - зброя, що виросла з досліджень DARPA у царині програмованих матеріалів. Її основа - програмоване ядро, а зовнішня частина набирає різної форми. Щоправда, нинішня пам'ять вміщає лише три конфігурації. Завдяки властивостям матеріалу BLADE відтворює зброю будь-якого розміру: від пістолета до ракетної установки.
+
+## ld010
+
+EN: Since the late 20th century, the precipitous pace of population rise on Earth has pushed the total number of human beings on the planet past 10 billion. The lack of consumable food and energy for this expanding population led to numerous wars over the depleting number of natural resources. It was in this period of fear, uncertainty, and doubt that America placed her hopes in the skies with the SC-01 Providence space colony.
+UA: Від кінця XX століття населення Землі зростало так стрімко, що перевищило 10 мільярдів. Їжі та енергії на всіх бракувало, і за природні ресурси, яких дедалі меншало, спалахнуло багато воєн. У ці роки страху, непевності й сумнівів Америка звернула погляд у небо й поклала надії на космічну колонію SC-01 "Провіденс".
+
+## ld011
+
+EN: The massive population explosion on Earth pushed many countries to the brink, none more so than Russia, where death by starvation exceeded 8% of the total population. Coupled with the deterioration of their government due to a breakdown in public order, the Russian state was ripe for coup d’état. Elements of the Russian Airborne were happy to capitalize upon the situation, inciting a military uprising that toppled the previous sovereign government. This hawkish faction, the Order of the Russian Star, quickly established a military regime.
+UA: Перенаселення поставило багато країн на межу, а найдужче Росію: там від голоду померло понад 8% населення. Уряд слабшав, громадський лад розвалився, і держава дозріла до перевороту. Цим скористалися російські десантники: вони підняли військовий заколот і скинули владу. Войовниче угруповання "Орден Російської Зірки" швидко встановило військовий режим.
+
+## ld012
+
+EN: Victor Zaitsev is thought to be a principal of the Order of the Russian Star. Intelligence indicates that he was the commander of a special team dedicated to creating a Russian battle suit, taking a direct hand in development by piloting the prototypes, putting Zaitsev at the vanguard of the Providence invasion force. Details of his personal life, such as his age, remain shrouded in mystery; however, it appears he has deep, well-rooted back channel connections to the highest levels of the American government. Intelligence assets are currently searching for any such moles within the US chain-of-command.
+UA: Вважають, що Віктор Зайцев - один із ватажків "Ордену Російської Зірки". За даними розвідки, він командував особливою групою, яка створювала російський бойовий костюм, і сам випробовував прототипи. Тому він і став на чолі вторгнення на "Провіденс". Про його особисте життя, навіть про вік, нічого не відомо. Проте схоже, що він має давні таємні зв'язки з найвищими колами американської влади. Розвідка шукає цих кротів серед командування США.
+
+## ld013
+
+EN: With the world embroiled in a deep financial crisis, Elizabeth Winters took her position of power as a leader of the financial industry and leveraged it into election as the first female President of the United States. Rumored to once have been involved romantically with Lt. Col. Robert Burns, she denies these allegations; however, there is no denying that Winters, fiercely competitive since childhood, is willing to use anyone or anything to further her ascent to the pinnacle of global power.
+UA: Коли світ загруз у фінансовій кризі, Елізабет Вінтерс, одна з лідерок фінансової галузі, перетворила свій вплив на перемогу й стала першою жінкою-президентом США. Подейкують, що колись вона мала роман із підполковником Робертом Бернсом, але Вінтерс це заперечує. А от чого не заперечиш: вона змалку звикла перемагати й ладна використати будь-кого і будь-що, щоб зійти на вершину світової влади.

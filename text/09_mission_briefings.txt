@@ -1,0 +1,123 @@
+# UA is what the game shows. {67} is a button icon: keep it. | forces a line break.
+
+## mission
+
+EN: OUTLINE
+UA: ОГЛЯД
+
+EN: :DIFFICULTY
+UA: :СКЛАДНІСТЬ
+
+EN: The SC-01 Providence station is under the control of the Order of the Russian Star. Sam must find and rescue DARPA research scientist Dr. Francois "Frank" Candide.
+UA: Станцію SC-01 "Провіденс" захопив "Орден Російської Зірки". Сем має знайти і врятувати вченого DARPA доктора Франсуа "Френка" Кандіда.
+
+EN: Sam heads to the Central Bldg. to link up with the forces that were left on the colony. Unless he can stop the directional jamming transmitter on Grand Hill, flight to forward positions will be impossible.
+UA: Сем іде до Центральної будівлі, щоб з'єднатися із силами, що лишилися в колонії. Доки на Гранд-Гіллі працює глушилка, долетіти до передових позицій неможливо.
+
+EN: The remaining troops stationed on SC-01 Providence will be vanquished if the 300 meter (1000 foot) tall Kreon cannot be stopped. Sam must use rail- guns to try and infiltrate the interior of the beast.
+UA: Якщо не спинити 300-метрового "Креона", решту військ на SC-01 "Провіденс" буде знищено. Семові потрібні рейкотрони, щоб потрапити всередину цього звіра.
+
+EN: Passing through the dam and finding the plasma complex ablaze, Sam must retreat to the underground shelters and shut the containment barrier as quickly as possible.
+UA: За греблею Сем бачить палаючий плазмовий комплекс. Треба відступити в підземні укриття й якнайшвидше закрити гермостіну.
+
+EN: Sam must reach the control room of the colony’s microwave transmitter to prevent it from firing on another target. However, more than just the Order of the Russian Star stands in his path.
+UA: Сем має дістатися зали керування мікрохвильовим передавачем, щоб той не вистрілив знову. Але на заваді стоїть не лише "Орден Російської Зірки".
+
+EN: The flagship of Lt. Col. Robert Burns is bathed in enemy fire. The first priority is to remain alive.
+UA: Флагман підполковника Роберта Бернса під шквальним вогнем. Перше завдання - вижити.
+
+EN: Enemy R.I.s have fortified the colony’s space dock; however, there is no inherent need to fight them head-on.
+UA: Ворожі роботи укріпили космічний док колонії, але бити їх у лоб зовсім не обов'язково.
+
+EN: The opening stages of the battle for SC-01 Providence are fever pitched; however, they reach their peak with the appearance of the long rumored WMD-platform Argus robot.
+UA: Битва за SC-01 "Провіденс" запекла від перших хвилин, та найгарячіше стає, коли з'являється "Аргус", робот масового знищення, про якого давно ходили чутки.
+
+EN: Rescue the P.O.W.s currently being tortured. Or are they...?
+UA: Урятуйте полонених, яких зараз катують. Чи не катують?..
+
+EN: Sam and Burns decide to work together for the first time to defend the lagging Bravo troops.
+UA: Сем і Бернс уперше вирішують діяти разом, щоб захистити бійців Браво, які відстали.
+
+EN: Sam must defend the Victory APCs in a substructure tunnel; however, the darkness cannot prevent the fierce fighting caused by an influx of mobile mines.
+UA: Сем має захистити БТРи "Вікторі" в підземному тунелі, але навіть темрява не вбереже від рухомих мін.
+
+EN: Sam and Co. emerge from the darkness of the tunnel to find something digging at their heels.
+UA: Сем і загін виходять із темного тунелю й виявляють, що хтось наступає їм на п'яти.
+
+EN: Sam’s reunion with Dr. Candide ends before it can even begin, as Zaitsev appears in a new type of battle suit.
+UA: Зустріч Сема з доктором Кандідом уривається, не почавшись: з'являється Зайцев у новому бойовому костюмі.
+
+EN: The squad finds itself in the precarious position of traveling on a conveyor system. The mundane, however, is never as bland as it seems.
+UA: Загонові доводиться їхати конвеєром. Та буденні речі ніколи не бувають такими нудними, як здаються.
+
+EN: The battle takes to the skies in an aerial transport corridor where time is of the essence.
+UA: Бій переходить у небо, у повітряний транспортний коридор, де важить кожна секунда.
+
+EN: Two Argus robots are unleashing their fury on the colony airport. Yet, this desperate struggle gives birth to strange bedfellows.
+UA: Два "Аргуси" нищать аеропорт колонії. Але в цій відчайдушній битві знаходяться несподівані союзники.
+
+EN: Grand Hill is an impregnable fortress and an endless stream of enemies leave Sam with little ammo and fewer chances.
+UA: Гранд-Гілл - неприступна фортеця. Вороги сунуть без кінця, а набоїв і шансів у Сема обмаль.
+
+EN: An Argus robot controls the ascent up Grand Hill; however, falling rubble will be only one facet of Sam’s struggle to the top.
+UA: Підйом на Гранд-Гілл стереже "Аргус", але падаючі брили - це ще не вся Семова морока на шляху нагору.
+
+EN: The top of Grand Hill is home to the enemy directional jamming transmitter, but Sam is about to bring an end to its usefulness.
+UA: На вершині Гранд-Гіллу стоїть ворожа глушилка, та Сем зараз покладе їй край.
+
+EN: Air transport impossible, Sam and Co. take to foot; however, the colony’s residential zone is now home to the enemy.
+UA: Летіти не можна, тож Сем і загін ідуть пішки. Але в житлових кварталах тепер господарює ворог.
+
+EN: Sam must eliminate the enemies on the far bank and lower the bridge. Unfortunately, a saw-equipped tank has been tasked with making sure he fails.
+UA: Сем має знищити ворогів на тому березі й опустити міст. На жаль, танк із пилкою подбає, щоб йому це не вдалося.
+
+EN: Sam’s travels on the collapsing highway leave him in constant danger. One false move spells disaster.
+UA: Шосе валиться просто під ногами. Один хибний крок - і кінець.
+
+EN: Sam must aim for the search lights with his sniper rifle. However, a giant new foe known as a Kreon, soon appears to tower 300 meters (1000 feet) overhead.
+UA: Сем має зняти прожектори зі снайперської гвинтівки. Та невдовзі над ним виростає новий ворог: 300-метровий "Креон".
+
+EN: Sam must defend the railgun teams as they seek to punch a hole into the heart of the Kreon.
+UA: Сем має захистити розрахунки рейкотронів, які хочуть пробити діру до серця "Креона".
+
+EN: Sam infiltrates the interior of the Kreon with a wire expertly placed by combat engineers. The best way to face the unknown is always with a shotgun.
+UA: Сем потрапляє всередину "Креона" тросом, який влучно закинули сапери. Невідоме найкраще зустрічати з дробовиком.
+
+EN: Destroy the Kreon’s power source! Yet, the end is never really as close as it seems.
+UA: Знищте джерело живлення "Креона"! Та кінець ніколи не буває так близько, як здається.
+
+EN: The shock wave of the Kreon’s explosion forces an emergency landing in a forested park, yet there will be no strolling here.
+UA: Вибухова хвиля "Креона" змушує сісти в лісопарку, але прогулянки тут не буде.
+
+EN: Sam crosses the dam en route to the control bunker on the other side. The enemy leadership has other plans for his final destination.
+UA: Сем іде через греблю до бункера керування на тому боці. Та ворожі командири мають на нього інші плани.
+
+EN: The control bunker has been fortified as a barrier, and the Romanov D robots occupying the area have no intention of giving it up.
+UA: Бункер керування перетворили на фортецю, і роботи "Романов-D" не збираються її віддавати.
+
+EN: Sam must escape the exploding plasma complex. However, an invisible man aims to cross his path.
+UA: Сем має вирватися з плазмового комплексу, що вибухає. Але дорогу йому хоче перейти хтось невидимий.
+
+EN: The explosion at the plasma complex has ripped a hole in the colony’s containment wall. Those lucky enough to have escaped to shelters must now fight for their lives in zero gravity.
+UA: Вибух плазмового комплексу пробив діру в стіні колонії. Тим, кому пощастило втекти в укриття, доведеться битися за життя в невагомості.
+
+EN: Leaving Burns behind, Sam proceeds to the energy transmission control area; however, an assassin awaits them with bated breath.
+UA: Лишивши Бернса позаду, Сем іде до зали керування передачею енергії. А там уже чекає вбивця, затамувавши подих.
+
+EN: Sam reunites with Dr. Candide, and soon the true colors of betrayal are revealed.
+UA: Сем знову зустрічає доктора Кандіда, і невдовзі зрада показує своє справжнє обличчя.
+
+EN: Sam must stop the microwave energy system from firing once again in his final battle with Zaitsev.
+UA: В останній битві із Зайцевим Сем має не дати мікрохвильовій системі вистрілити знову.
+
+EN: Highest Score:
+UA: Рекорд балів:
+
+EN: Fastest Time:
+UA: Найкращий час:
+
+EN: {06}{07}Select Act    {00}OK    {01}Back
+UA: {06}{07}Вибрати акт    {00}ОК    {01}Назад
+
+EN: {06}{07}Select Mission    {04}{05}Change Difficulty    {00}OK    {01}Back    {08} {09}Select Act
+UA: {06}{07}Вибрати місію    {04}{05}Складність    {00}ОК    {01}Назад    {08} {09}Вибрати акт

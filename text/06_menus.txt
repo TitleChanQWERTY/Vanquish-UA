@@ -1,0 +1,455 @@
+# UA is what the game shows. {67} is a button icon: keep it. | forces a line break.
+
+## challenge
+
+EN: CHALLENGE 1
+UA: ВИПРОБУВАННЯ 1
+
+EN: CHALLENGE 2
+UA: ВИПРОБУВАННЯ 2
+
+EN: CHALLENGE 3
+UA: ВИПРОБУВАННЯ 3
+
+EN: CHALLENGE 4
+UA: ВИПРОБУВАННЯ 4
+
+EN: CHALLENGE 5
+UA: ВИПРОБУВАННЯ 5
+
+EN: CHALLENGE 6
+UA: ВИПРОБУВАННЯ 6
+
+EN: ROUND
+UA: РАУНД
+
+EN: {04}{05}Select Challenge    {00}OK    {01}Back
+UA: {04}{05}Вибрати випробування    {00}ОК    {01}Назад
+
+## core
+
+EN: INQUIRY
+UA: ЗАПИТ
+
+EN: YES
+UA: ТАК
+
+EN: NO
+UA: НІ
+
+EN: OK
+UA: ОК
+
+EN: You will lose any unsaved progress.|Return to the title screen?
+UA: Незбережений поступ буде втрачено.|Вийти в головне меню?
+
+EN: You will lose any unsaved progress.|Restart from last checkpoint?
+UA: Незбережений поступ буде втрачено.|Почати з останньої контрольної точки?
+
+EN: You will lose any unsaved progress.|Restart from beginning of mission?
+UA: Незбережений поступ буде втрачено.|Почати місію спочатку?
+
+EN: Restart from beginning of challenge?
+UA: Почати випробування спочатку?
+
+EN: Activate Automatic aiming mode?
+UA: Увімкнути автоматичне прицілювання?
+
+EN: You will lose previously saved checkpoint data.|Proceed anyways?
+UA: Попередню контрольну точку буде втрачено.|Продовжити?
+
+EN: Restart from last checkpoint?
+UA: Почати з останньої контрольної точки?
+
+EN: Skip tutorial and begin game?
+UA: Пропустити навчання й почати гру?
+
+EN: Save completed game data?
+UA: Зберегти дані завершеної гри?
+
+EN: Are you sure you want to quit?
+UA: Справді вийти?
+
+EN: Return to the title screen?
+UA: Вийти в головне меню?
+
+EN: Saving... Please don’t turn off your computer.
+UA: Збереження... Не вимикайте комп'ютер.
+
+EN: Failed to create save data.
+UA: Не вдалося створити збереження.
+
+EN: Failed to load save data.
+UA: Не вдалося завантажити збереження.
+
+EN: Failed to delete save data.
+UA: Не вдалося видалити збереження.
+
+EN: Save data could not be accessed.
+UA: Немає доступу до збережень.
+
+EN: Unable to load save data created by|another user. Saving the game will|overwrite the existing data.
+UA: Це збереження створив інший користувач.|Якщо зберегти гру, наявні дані|буде перезаписано.
+
+EN: Save data is corrupted.|Please exit the game, and delete|save data.
+UA: Збереження пошкоджено.|Вийдіть із гри та видаліть|файл збереження.
+
+EN: Save data is corrupted.|The existing save data will be|overwritten.
+UA: Збереження пошкоджено.|Наявні дані буде|перезаписано.
+
+EN: Insufficient storage space.|Clear space to save your game.
+UA: Недостатньо місця на диску.|Звільніть місце, щоб зберегти гру.
+
+## game_over
+
+EN: CHECKPOINT
+UA: КОНТРОЛЬНА ТОЧКА
+
+EN: TITLE SCREEN
+UA: ГОЛОВНЕ МЕНЮ
+
+EN: RESTART
+UA: СПОЧАТКУ
+
+EN: Restart game from last checkpoint|with current equipment?
+UA: Почати з останньої контрольної точки|з нинішнім спорядженням?
+
+EN: Return to title screen?
+UA: Вийти в головне меню?
+
+EN: Restart from beginning of current mission?
+UA: Почати поточну місію спочатку?
+
+EN: Restart from beginning of current challenge?
+UA: Почати поточне випробування спочатку?
+
+## paused
+
+EN: RESUME GAME
+UA: ПРОДОВЖИТИ ГРУ
+
+EN: ARMORY
+UA: АРСЕНАЛ
+
+EN: OPTIONS
+UA: НАЛАШТУВАННЯ
+
+EN: RANKING
+UA: РЕЙТИНГ
+
+EN: CHALLENGE MENU
+UA: МЕНЮ ВИПРОБУВАНЬ
+
+EN: LEADERBOARD
+UA: ЛІДЕРИ
+
+EN: Return to the game.
+UA: Продовжити гру.
+
+EN: Restart from last checkpoint.
+UA: Почати з останньої контрольної точки.
+
+EN: View technical data on acquired firearms.
+UA: Переглянути дані про здобуту зброю.
+
+EN: Adjust game settings.
+UA: Змінити налаштування гри.
+
+EN: Return to the title screen.
+UA: Вийти в головне меню.
+
+EN: Restart from beginning of current mission.
+UA: Почати поточну місію спочатку.
+
+EN: View online rankings for score and time.
+UA: Переглянути рейтинг рахунку й часу в мережі.
+
+EN: Return to the Tactical Challenge menu.
+UA: Повернутися до меню випробувань.
+
+EN: PAUSED
+UA: ПАУЗА
+
+EN: MISSION FAILED
+UA: МІСІЮ ПРОВАЛЕНО
+
+## ranking
+
+EN: TOTAL
+UA: УСЬОГО
+
+EN: MISSION
+UA: МІСІЯ
+
+EN: CHALLENGE
+UA: ВИПРОБУВАННЯ
+
+EN: RANK
+UA: МІСЦЕ
+
+EN: SCORE
+UA: РАХУНОК
+
+EN: TIME
+UA: ЧАС
+
+EN: PLAYER
+UA: ГРАВЕЦЬ
+
+EN: ACT
+UA: АКТ
+
+EN: DIFFICULTY
+UA: СКЛАДНІСТЬ
+
+EN: RANKING MENU
+UA: МЕНЮ РЕЙТИНГУ
+
+EN: MISSION RANKING
+UA: РЕЙТИНГ МІСІЙ
+
+EN: TOTAL RANKING
+UA: ЗАГАЛЬНИЙ РЕЙТИНГ
+
+EN: CHALLENGE RANKING
+UA: РЕЙТИНГ ВИПРОБУВАНЬ
+
+EN: GAMERTAG
+UA: ГРАВЕЦЬ
+
+EN: Viewing total score|rankings.
+UA: Загальний рейтинг|за рахунком.
+
+EN: Viewing your friends’|total score rankings.
+UA: Загальний рейтинг|ваших друзів.
+
+EN: Viewing score rankings|per mission.
+UA: Рейтинг за рахунком|у кожній місії.
+
+EN: Viewing your friends’|score rankings per|mission.
+UA: Рейтинг ваших друзів|у кожній місії.
+
+EN: Viewing score rankings|per tactical challenge.
+UA: Рейтинг за рахунком|у кожному випробуванні.
+
+EN: Viewing your friends’|score rankings per|tactical challenge.
+UA: Рейтинг ваших друзів|у кожному випробуванні.
+
+EN: {08}{09}Change Category    {04}{05}Scroll List    {06}{07}Change Difficulty    {00}Details    {14}Friends Only    {01}Back
+UA: {08}{09}Категорія    {04}{05}Гортати    {06}{07}Складність    {00}Докладно    {14}Лише друзі    {01}Назад
+
+EN: {08}{09}Change Category    {04}{05}Scroll List    {06}{07}Change Difficulty    {00}Details    {14}View All    {01}Back
+UA: {08}{09}Категорія    {04}{05}Гортати    {06}{07}Складність    {00}Докладно    {14}Показати всіх    {01}Назад
+
+EN: {01}Back
+UA: {01}Назад
+
+EN: {08}{09}Change Category    {04}{05}Scroll List    {06}{07}Change Difficulty    {00}Filter    {14}Friends Only    {01}Back
+UA: {08}{09}Категорія    {04}{05}Гортати    {06}{07}Складність    {00}Фільтр    {14}Лише друзі    {01}Назад
+
+EN: {08}{09}Change Category    {04}{05}Scroll List    {06}{07}Change Difficulty    {00}Filter    {14}View All    {01}Back
+UA: {08}{09}Категорія    {04}{05}Гортати    {06}{07}Складність    {00}Фільтр    {14}Показати всіх    {01}Назад
+
+EN: {04}{05}Change Selection    {06}{07}Change Setting    {00}Confirm
+UA: {04}{05}Вибрати    {06}{07}Змінити    {00}Підтвердити
+
+EN: {08}{09}Change Category    {04}{05}Scroll List    {06}{07}Change Difficulty    {00}Change Challenge    {14}Friends Only    {01}Back
+UA: {08}{09}Категорія    {04}{05}Гортати    {06}{07}Складність    {00}Інше випробування    {14}Лише друзі    {01}Назад
+
+EN: {08}{09}Change Category    {04}{05}Scroll List    {06}{07}Change Difficulty    {00}Change Challenge    {14}View all    {01}Back
+UA: {08}{09}Категорія    {04}{05}Гортати    {06}{07}Складність    {00}Інше випробування    {14}Показати всіх    {01}Назад
+
+EN: {68}View Gamer Card
+UA: {68}Картка гравця
+
+EN: {04}{05}Scroll List    {00}Details    {14}Friends Only    {01}Back
+UA: {04}{05}Гортати    {00}Докладно    {14}Лише друзі    {01}Назад
+
+EN: {04}{05}Scroll List    {00}Details    {14}View All    {01}Back
+UA: {04}{05}Гортати    {00}Докладно    {14}Показати всіх    {01}Назад
+
+EN: {04}{05}Scroll List    {14}Friends Only    {01}Back
+UA: {04}{05}Гортати    {14}Лише друзі    {01}Назад
+
+EN: {04}{05}Scroll List    {14}View All    {01}Back
+UA: {04}{05}Гортати    {14}Показати всіх    {01}Назад
+
+EN: ESCAPE
+UA: ВТЕЧА
+
+## result2
+
+EN: CHALLENGE RESULT
+UA: ПІДСУМОК ВИПРОБУВАННЯ
+
+EN: FASTEST TIME
+UA: НАЙКРАЩИЙ ЧАС
+
+EN: CURRENT TIME
+UA: ПОТОЧНИЙ ЧАС
+
+EN: NEW RECORD
+UA: НОВИЙ РЕКОРД
+
+EN: CURRENT RANKING
+UA: ПОТОЧНЕ МІСЦЕ
+
+EN: NEW
+UA: НОВЕ
+
+EN: TACTICAL CHALLENGE 1
+UA: ТАКТИЧНЕ ВИПРОБУВАННЯ 1
+
+EN: TACTICAL CHALLENGE 2
+UA: ТАКТИЧНЕ ВИПРОБУВАННЯ 2
+
+EN: TACTICAL CHALLENGE 3
+UA: ТАКТИЧНЕ ВИПРОБУВАННЯ 3
+
+EN: TACTICAL CHALLENGE 4
+UA: ТАКТИЧНЕ ВИПРОБУВАННЯ 4
+
+EN: TACTICAL CHALLENGE 5
+UA: ТАКТИЧНЕ ВИПРОБУВАННЯ 5
+
+EN: TACTICAL CHALLENGE 6
+UA: ТАКТИЧНЕ ВИПРОБУВАННЯ 6
+
+EN: RETURN TO THE CHALLENGE SCREEN
+UA: ПОВЕРНУТИСЯ ДО ВИПРОБУВАНЬ
+
+EN: TRY AGAIN
+UA: ЩЕ РАЗ
+
+## result
+
+EN: MISSION RESULT
+UA: ПІДСУМКИ МІСІЇ
+
+EN: FINAL RESULTS
+UA: ОСТАТОЧНІ ПІДСУМКИ
+
+EN: Mission Time
+UA: Час місії
+
+EN: Cover Usage
+UA: Час в укритті
+
+EN: Deaths
+UA: Смерті
+
+EN: Wounded Friendlies Assisted
+UA: Врятовано союзників
+
+EN: Confirmed Friendlies K.I.A.
+UA: Загинуло союзників
+
+EN: Confirmed Kills
+UA: Знищено ворогів
+
+EN: Distance Traveled
+UA: Подолано
+
+EN: Munitions Fired
+UA: Витрачено набоїв
+
+EN: Total Score
+UA: Усього балів
+
+EN: Pangloss Statues Destroyed
+UA: Знищено статуй Панґлосса
+
+EN: Space Score
+UA: Космічний рахунок
+
+EN: Developers Destroyed
+UA: Знищено розробників
+
+EN: Completion Time Bonus
+UA: Бонус за час проходження
+
+EN: Death Point Deduction
+UA: Штраф за смерті
+
+EN: {00}EXIT BRIEFING
+UA: {00}ВИЙТИ
+
+EN: {00}Next
+UA: {00}Далі
+
+EN: Tactical Challenges are now available. |A Challenge option has been added as an|option to the Title screen.
+UA: Відкрито тактичні випробування.|Вони з'явилися окремим пунктом|у головному меню.
+
+EN: New Tactical Challenges are |now available.
+UA: Відкрито нові|тактичні випробування.
+
+EN: God Hard difficulty is now available.|This difficulty can be accessed|via NEW GAME or MISSION select.
+UA: Відкрито божественну складність.|Її можна вибрати|в НОВІЙ ГРІ або в меню МІСІЯ.
+
+## title
+
+EN: GAME
+UA: ГРА
+
+EN: SYSTEM
+UA: СИСТЕМА
+
+EN: NEW GAME
+UA: НОВА ГРА
+
+EN: CONTINUE
+UA: ПРОДОВЖИТИ
+
+EN: TUTORIAL
+UA: НАВЧАННЯ
+
+EN: INSTALL
+UA: УСТАНОВИТИ
+
+EN: CASUAL
+UA: ЛЕГКО
+
+EN: NORMAL
+UA: НОРМАЛЬНО
+
+EN: HARD
+UA: ВАЖКО
+
+EN: GOD HARD
+UA: БОЖЕСТВЕННО
+
+EN: PRESS START
+UA: НАТИСНІТЬ START
+
+EN: CHALLENGE SELECT
+UA: ВИБІР ВИПРОБУВАННЯ
+
+EN: ©SEGA. All Rights Reserved. Developed by PlatinumGames Inc.
+UA: ©SEGA. Усі права захищено. Розробник: PlatinumGames Inc.
+
+EN: CASUAL AUTO
+UA: ЛЕГКО (АВТО)
+
+EN: QUIT
+UA: ВИЙТИ
+
+EN: VANQUISH OFFICIAL DEMO –| VELOCITY ATTACK
+UA: ДЕМОВЕРСІЯ VANQUISH -| ШВИДКІСНА АТАКА
+
+EN: VANQUISH CHALLENGE MODE DEMO
+UA: ДЕМОВЕРСІЯ ВИПРОБУВАНЬ VANQUISH
+
+EN: TOKYO GAME SHOW 2010
+UA: TOKYO GAME SHOW 2010
+
+EN: Online Interactions Not Rated by the ESRB.
+UA: Онлайн-взаємодія не оцінюється ESRB.
+
+EN: EXIT
+UA: ВИХІД
+
+EN: CREDITS
+UA: АВТОРИ
+
+EN: PRESS ENTER
+UA: НАТИСНІТЬ ENTER

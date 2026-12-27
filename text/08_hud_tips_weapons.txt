@@ -1,0 +1,501 @@
+# UA is what the game shows. {67} is a button icon: keep it. | forces a line break.
+
+## hud
+
+EN: OBJECTIVE
+UA: ЗАВДАННЯ
+
+EN: ZOOM
+UA: ЗУМ
+
+EN: EMPTY
+UA: ПУСТО
+
+EN: DISTANCE
+UA: ВІДСТАНЬ
+
+EN: X
+UA: X
+
+EN: HOLD
+UA: УТРИМ.
+
+EN: Connecting...
+UA: З'єднання...
+
+EN: Loading...
+UA: Завантаження...
+
+EN: MAIN
+UA: ОСН.
+
+EN: UPGRADE:
+UA: ПОКРАЩЕННЯ:
+
+EN: LT. COL.
+UA: ПІДПОЛК.
+
+EN: EQUIPPED
+UA: В РУКАХ
+
+EN: UNEQUIPPED
+UA: У ЗАПАСІ
+
+EN: TARGET
+UA: ЦІЛЬ
+
+EN: CLEAR
+UA: ЧИСТО
+
+EN: SCORE:
+UA: РАХУНОК:
+
+EN: FASTEST TIME:
+UA: РЕКОРД:
+
+EN: CURRENT TIME:
+UA: ПОТОЧНИЙ ЧАС:
+
+EN: {72}: Change Zoom Power
+UA: {72}: Змінити наближення
+
+EN: {74}: Skip Cutscene
+UA: {74}: Пропустити ролик
+
+EN: {65} + {6C}: Boost
+UA: {65} + {6C}: Буст
+
+EN: {03}: Change Weapon|Hold {67}: Pick Up/Exchange Weapon
+UA: {03}: Змінити зброю|Тримати {67}: Узяти / обміняти зброю
+
+EN: {64}: Aim
+UA: {64}: Приціл
+
+EN: Hold {64}: Pick Up/Exchange Weapon
+UA: Тримати {64}: Узяти / обміняти зброю
+
+EN: LOCATION:
+UA: МІСЦЕ:
+
+EN: DIRECTION:
+UA: НАПРЯМ:
+
+EN: SCR INFO:
+UA: ДАНІ СКР:
+
+EN: PLAYER POS:
+UA: ПОЗИЦІЯ:
+
+EN: Maximum ammo capacity increased.
+UA: Збільшено запас набоїв.
+
+EN: Magazine capacity increased.
+UA: Збільшено місткість магазину.
+
+EN: Grenade capacity increased.
+UA: Збільшено запас гранат.
+
+EN: Firepower increased.
+UA: Збільшено вогневу міць.
+
+EN: Rate of fire increased.
+UA: Збільшено швидкострільність.
+
+EN: Target acquisition accuracy increased.
+UA: Поліпшено захоплення цілі.
+
+EN: Lock-on acquisition speed increased.
+UA: Прискорено наведення на ціль.
+
+EN: Blast radius increased.
+UA: Збільшено радіус вибуху.
+
+EN: Lock-on target count increased.
+UA: Збільшено кількість цілей.
+
+EN: Range increased.
+UA: Збільшено дальність.
+
+EN: Enemy R.I.s now vulnerable.
+UA: Ворожі роботи тепер уразливі.
+
+EN: Weapon accuracy increased.
+UA: Збільшено влучність зброї.
+
+EN: Bullets can now penetrate objects.
+UA: Кулі тепер пробивають перешкоди.
+
+EN: Burst duration increased.
+UA: Збільшено тривалість черги.
+
+EN: Aim for the Argus robot’s weak points!
+UA: Ціляйте в слабкі місця "Аргуса"!
+
+## load
+
+EN: OPERATOR DOSSIER
+UA: ДОСЬЄ ОПЕРАТОРА
+
+EN: Press {67} near a weapon to acquire or exchange your current weapon for it.
+UA: Натисніть {67} біля зброї, щоб узяти її або обміняти на свою.
+
+EN: Use {06} to change between grenade types.
+UA: Натискайте {06}, щоб перемикати типи гранат.
+
+EN: Press {65} while in  cover to take a little break.
+UA: Натисніть {65} в укритті, щоб трохи перепочити.
+
+EN: Hold down {64} to aim your weapon precisely.
+UA: Утримуйте {64}, щоб точно прицілитися.
+
+EN: Hold {65} to accelerate your boost.
+UA: Утримуйте {65}, щоб увімкнути буст.
+
+EN: Press {64} while evading to manually activate AR mode.
+UA: Натисніть {64} під час ухилення, щоб увімкнути режим AR.
+
+EN: Use {6B} to execute a melee attack.  This can also be used while boosting or evading.
+UA: Натисніть {6B}, щоб ударити врукопаш. Це працює і під час бусту чи ухилення.
+
+EN: Press {68} to throw a grenade.
+UA: Натисніть {68}, щоб кинути гранату.
+
+EN: Press {67} to reload.
+UA: {67} перезаряджає зброю.
+
+EN: An EMP emitter will disable enemy robots for a short period.
+UA: ЕМІ-випромінювач ненадовго вимикає ворожих роботів.
+
+EN: Approach a downed ally and press {69} to provide them with first aid.
+UA: Підійдіть до пораненого союзника й натисніть {69}, щоб допомогти.
+
+EN: You can manually activate AR mode as you exit from cover.
+UA: Режим AR можна ввімкнути, коли вистрибуєте з укриття.
+
+EN: Use the directional buttons to quickly select the best weapon for any situation.
+UA: Кнопками напрямку можна швидко вибрати найкращу зброю для будь-якої ситуації.
+
+EN: You can change camera controls at any time via the Options menu.
+UA: Керування камерою можна змінити будь-коли в налаштуваннях.
+
+EN: If you acquire a weapon that has already been scanned by the BLADE system, you will upgrade that weapon.
+UA: Якщо взяти зброю, яку BLADE вже просканувала, ця зброя покращиться.
+
+EN: If you exhaust the Boost gauge, your suit will overheat, rendering some functions unavailable for a short period.
+UA: Якщо вичерпати шкалу бусту, костюм перегріється, і частина функцій ненадовго вимкнеться.
+
+EN: If you’ve taken a critical amount of damage, AR mode will be triggered automatically.
+UA: За критичних ушкоджень режим AR вмикається сам.
+
+EN: Melee attacks vary depending on the weapon equipped.
+UA: Рукопашні удари залежать від зброї в руках.
+
+EN: You can earn weapons by rescuing downed allies.
+UA: За врятованих союзників можна отримати зброю.
+
+EN: Excluding grenades, you can hold up to three weapons at once.
+UA: Окрім гранат, можна носити до трьох видів зброї.
+
+EN: You can jump over low pieces of cover.
+UA: Через низькі укриття можна перестрибувати.
+
+EN: You can hold {6B} to charge certain melee attacks. Other melee attacks can be  accentuated by rapidly pressing {6B}.
+UA: Утримуйте {6B}, щоб підсилити деякі рукопашні удари. Інші сильнішають, якщо швидко натискати {6B}.
+
+EN: Upgrading your weapons can increase their power and capacity.
+UA: Покращення збільшують потужність і боєзапас зброї.
+
+EN: You can see your weapon’s status by checking the Armory in the Pause menu.
+UA: Стан зброї можна переглянути в арсеналі, у меню паузи.
+
+EN: According to the ARS Operator’s manual, boost will allow you to pass through low clearance areas.
+UA: За інструкцією до ARS, на бусті можна проїхати під низькими перешкодами.
+
+EN: Some enemies may react to the open flame of a cigarette.
+UA: Деякі вороги реагують на вогник сигарети.
+
+EN: No design is perfect. Robotic infantry all have weak points.
+UA: Ідеальних машин не буває. Кожен бойовий робот має слабке місце.
+
+EN: Charging a back knuckle melee attack makes you temporarily impervious to incoming fire.
+UA: Поки ви заряджаєте удар навідліг, кулі вас не беруть.
+
+EN: Somersault melee attacks can be executed consecutively.
+UA: Удари із сальто можна виконувати один за одним.
+
+EN: Some melee attacks allow you to manually trigger AR mode by aiming immediately after the melee attack is completely.
+UA: Після деяких рукопашних ударів можна ввімкнути режим AR, якщо одразу прицілитися.
+
+EN: Use the D-Pad to quickly select the best weapon for any situation.
+UA: Хрестовиною можна швидко вибрати найкращу зброю для будь-якої ситуації.
+
+EN: You can switch between grenade types by pressing {06}.
+UA: Типи гранат перемикаються кнопкою {06}.
+
+## status
+
+EN: ASSAULT RIFLE
+UA: ШТУРМОВА ГВИНТІВКА
+
+EN: LFE GUN
+UA: LFE-ГАРМАТА
+
+EN: ROCKET LAUNCHER
+UA: РАКЕТНИЦЯ
+
+EN: SNIPER RIFLE
+UA: СНАЙПЕРСЬКА ГВИНТІВКА
+
+EN: LASER CANNON
+UA: ЛАЗЕРНА ГАРМАТА
+
+EN: SHOTGUN
+UA: ДРОБОВИК
+
+EN: DISK LAUNCHER
+UA: ДИСКОМЕТ
+
+EN: ANTI-ARMOR PISTOL
+UA: ПРОТИТАНКОВИЙ ПІСТОЛЕТ
+
+EN: HEAVY MACHINE GUN
+UA: ВАЖКИЙ КУЛЕМЕТ
+
+EN: LOCK-ON LASER
+UA: САМОНАВІДНИЙ ЛАЗЕР
+
+EN: BOOST MACHINE GUN
+UA: БУСТ-КУЛЕМЕТ
+
+EN: HAND GRENADE
+UA: РУЧНА ГРАНАТА
+
+EN: EMP EMITTER
+UA: ЕМІ-ВИПРОМІНЮВАЧ
+
+EN: Rounds
+UA: Набої
+
+EN: Magazine Capacity
+UA: Місткість магазину
+
+EN: Power
+UA: Сила
+
+EN: Rate of Fire
+UA: Темп вогню
+
+EN: Accuracy
+UA: Влучність
+
+EN: Range
+UA: Дальність
+
+EN: Scatter
+UA: Розкид
+
+EN: Penetration
+UA: Пробивність
+
+EN: Lock-On Targets
+UA: Кількість цілей
+
+EN: Lock-On Time
+UA: Час наведення
+
+EN: Grenades
+UA: Гранати
+
+EN: Blast Radius
+UA: Радіус вибуху
+
+EN: Burst Duration
+UA: Тривалість черги
+
+EN: On
+UA: Так
+
+EN: {06}{07}Change Selection    {01}Back
+UA: {06}{07}Вибрати    {01}Назад
+
+EN: Infantry automatic rifle with standard power, rate of fire, and recoil performance. These aspects can all be upgraded via an upgrade chip.
+UA: Автоматична гвинтівка піхоти із середньою потужністю, швидкострільністю та віддачею. Усе це можна поліпшити чипом покращення.
+
+EN: A heavy machine gun that trades strong recoil for high fire power. Upgrading its scatter makes this weapon incredibly reliable.
+UA: Важкий кулемет: сильна віддача, зате й вогнева міць велика. З меншим розкидом стає напрочуд надійним.
+
+EN: Boasts incredible power at close range, but also a slow rate of fire. Upgrading magazine capacity and rate of fire will increase effectiveness.
+UA: Нищівний зблизька, але стріляє повільно. Більший магазин і швидкострільність роблять його ще кращим.
+
+EN: A sharpshooter’s rifle with a high powered scope. Upgrading this weapon will increase its accuracy.
+UA: Гвинтівка влучного стрільця з потужним прицілом. Покращення збільшують її влучність.
+
+EN: A hand cannon that fires a special penetrative shell. Can be upgraded for further power and total round capacity.
+UA: Ручна гармата з особливими бронебійними набоями. Можна збільшити потужність і боєзапас.
+
+EN: A rocket launcher that can lock onto a target and fire a rocket-powered guided missile.
+UA: Ракетна установка, яка захоплює ціль і випускає по ній керовану ракету.
+
+EN: An optical weapon system that can track and engage multiple targets simultaneously. Targeting systems can be upgraded to increase targets.
+UA: Оптична зброя, що стежить за кількома цілями й б'є по всіх одразу. Покращення збільшують кількість цілей.
+
+EN: A low frequency energy weapon with penetrative abilities, it has limited rate of fire and range.
+UA: Низькочастотна енергетична зброя, що пробиває перешкоди. Швидкострільність і дальність обмежені.
+
+EN: A modified Mk II fragmentation grenade for use in low-gravity space environments. Especially effective against targets behind cover.
+UA: Модифікована осколкова граната Mk II для космосу й малої гравітації. Особливо добра проти ворогів за укриттям.
+
+EN: Emits an electromagnetic pulse that disrupts the motor and control systems of nearby R.I.s, rendering them temporarily immobile.
+UA: Електромагнітний імпульс порушує роботу двигунів і систем керування сусідніх роботів, і вони на якийсь час завмирають.
+
+EN: A large bore HMG with impressive overall firepower and rate of fire, this weapon is limited by its magazine capacity.
+UA: Великокаліберний кулемет із чималою вогневою міццю та швидкострільністю. Слабке місце - малий магазин.
+
+EN: A portable laser cannon made possible only by pairing it with the ARS. Firing for short durations, it boasts battleship-class destructive power.
+UA: Переносна лазерна гармата, що працює лише разом із костюмом ARS. Стріляє недовго, зате б'є як корабельна.
+
+EN: Weapon modified to fire spinning disks constructed of carbon nanotubes. The spinning disk can be used as an effective weapon even without firing.
+UA: Стріляє дисками з вуглецевих нанотрубок, які обертаються. Диск небезпечний, навіть коли не стріляєш.
+
+## tutorial
+
+EN: TUTORIAL MENU
+UA: МЕНЮ НАВЧАННЯ
+
+EN: CAMERA CONTROLS
+UA: КЕРУВАННЯ КАМЕРОЮ
+
+EN: BASIC CONTROLS
+UA: ОСНОВНЕ КЕРУВАННЯ
+
+EN: MOVEMENT
+UA: РУХ
+
+EN: WEAPONS & TACTICS
+UA: ЗБРОЯ І ТАКТИКА
+
+EN: CLOSE QUARTERS
+UA: БЛИЖНІЙ БІЙ
+
+EN: AR MODE
+UA: РЕЖИМ AR
+
+EN: EXIT TUTORIAL
+UA: ВИЙТИ З НАВЧАННЯ
+
+EN: {71}: Rotate Camera|{23}: Change Camera Controls
+UA: {71}: Обертати камеру|{23}: Змінити керування камерою
+
+EN: {71}: Rotate Camera|{23}: Change Camera Controls|{24}: Proceed to Next Tutorial
+UA: {71}: Обертати камеру|{23}: Змінити керування камерою|{24}: Наступний урок
+
+EN: {23}: Control Type|{24}: Return to Tutorial Menu
+UA: {23}: Тип керування|{24}: До меню навчання
+
+EN: {6C}: Player Movement|{6C}+ {1E}: Evade
+UA: {6C}: Рух|{6C}+ {1E}: Ухилення
+
+EN: {6C}+ {18}: Boost
+UA: {6C}+ {18}: Буст
+
+EN: {1A}: Melee Attack|{24}: Return to Tutorial Menu
+UA: {1A}: Удар урукопаш|{24}: До меню навчання
+
+EN: {19}: Fire|{1C}: Reload Weapon
+UA: {19}: Стріляти|{1C}: Перезарядити
+
+EN: {1B}: Aim|{1C}: Reload Weapon
+UA: {1B}: Прицілитися|{1C}: Перезарядити
+
+EN: {03}{6D}: Change to Weapon 1|{03}{6E}: Change to Weapon 2|{03}{6F}: Change to Weapon 3
+UA: {03}{6D}: Узяти зброю 1|{03}{6E}: Узяти зброю 2|{03}{6F}: Узяти зброю 3
+
+EN: Hold {1C}: Pick Up/Exchange Weapon
+UA: Тримати {1C}: Узяти / обміняти зброю
+
+EN: Hold {1C}: Pick Up Upgrade Item
+UA: Тримати {1C}: Узяти покращення
+
+EN: {68}: Use Grenade|{03}{70}: Change Grenade Type
+UA: {68}: Кинути гранату|{03}{70}: Змінити тип гранат
+
+EN: {1A}: Melee Attack
+UA: {1A}: Удар урукопаш
+
+EN: During evade, {1B}: Activate AR Mode|{6C}+ {1E}: Evade
+UA: Під час ухилення {1B}: Режим AR|{6C}+ {1E}: Ухилення
+
+EN: {24}: Skip
+UA: {24}: Пропустити
+
+EN: {71}: Rotate Camera|{23}: Change Camera Controls|{24}: Return to Tutorial Menu
+UA: {71}: Обертати камеру|{23}: Змінити керування камерою|{24}: До меню навчання
+
+EN: {24}: Return to Tutorial Menu|During evade, {1B}: Activate AR Mode|While boosting, {1B}: Activate AR Mode
+UA: {24}: До меню навчання|Під час ухилення {1B}: Режим AR|Під час бусту {1B}: Режим AR
+
+EN: {17}: Cover / Action
+UA: {17}: Укриття / дія
+
+EN: {6C}{10}+ {17}: Climb Over
+UA: {6C}{10}+ {17}: Перелізти
+
+EN: {16}+ {17}: Climb Over
+UA: {16}+ {17}: Перелізти
+
+EN: Change camera control settings?
+UA: Змінити керування камерою?
+
+EN: You can change your camera control settings by|selecting Options in the Pause menu.
+UA: Керування камерою можна змінити|в налаштуваннях, у меню паузи.
+
+EN: Start AR mode training.
+UA: Почати навчання режиму AR.
+
+EN: You can confirm and change your control type by|selecting Options in the Pause menu.
+UA: Тип керування можна переглянути й змінити|в налаштуваннях, у меню паузи.
+
+EN: Exit the tutorial?
+UA: Вийти з навчання?
+
+EN: -TRY AGAIN-|Proceed to the next checkpoint before|the icon on radar disappears.
+UA: -СПРОБУЙТЕ ЩЕ-|Дістаньтеся наступної точки, доки|позначка на радарі не зникла.
+
+EN: -TRY AGAIN-|Fire while aiming at the target.
+UA: -СПРОБУЙТЕ ЩЕ-|Стріляйте, прицілившись у мішень.
+
+EN: -TRY AGAIN-|Fire on the target while in|manually triggered AR mode.
+UA: -СПРОБУЙТЕ ЩЕ-|Увімкніть режим AR|і стріляйте по мішені.
+
+EN: Changing weapons will replace the currently|equipped weapon. Picking up the same type of|weapon will replenish your ammunition.
+UA: Нова зброя замінить ту, що в руках.|Якщо підібрати таку саму,|поповняться набої.
+
+EN: Acquiring an Upgrade item will upgrade the current|weapon via the BLADE system and increase its|effectiveness in various ways.
+UA: Покращення через систему BLADE|поліпшує зброю, яку ви тримаєте,|і робить її ефективнішою.
+
+EN: Picking up the same weapon when already carrying|the maximum amount of ammunition will allow you to|proceed on the upgrade path for that weapon.
+UA: Якщо підібрати таку саму зброю,|коли набоїв уже повно,|вона почне покращуватися.
+
+EN: -TRY AGAIN-|Throw a grenade at the target.
+UA: -СПРОБУЙТЕ ЩЕ-|Киньте гранату в мішень.
+
+EN: This is effective against large groups of enemies,|or enemies hiding behind cover.
+UA: Добре діє проти великих груп|або ворогів за укриттям.
+
+EN: An EMP emitter will temporarily disable its target|from moving for a limited period of time.
+UA: ЕМІ-випромінювач ненадовго|знерухомлює ціль.
+
+EN: Melee attacks depend on your currently equipped |weapon. Each has its own merits, so experiment |to find those best suited to the situation.
+UA: Рукопашні удари залежать від зброї|в руках. Кожен має свої переваги, тож|пробуйте й шукайте найкращий.
+
+EN: Taking critical damage will automatically trigger|AR mode until your suit overheats, allowing you to|react to imminent danger.
+UA: За критичних ушкоджень режим AR|вмикається сам, доки костюм не перегріється.|Це дає час зреагувати на небезпеку.
+
+EN: AR mode will allow you to intercept attacks, such|as missiles. However, like Boost, this mode will|overheat your suit, so use it wisely.
+UA: У режимі AR можна збивати ракети.|Але він, як і буст, перегріває|костюм, тож користуйтеся ним розумно.
+
+EN: {75}{76}{1F}: Change to Weapon 1|{75}{76}{20}: Change to Weapon 2|{75}{76}{21}: Change to Weapon 3
+UA: {75}{76}{1F}: Узяти зброю 1|{75}{76}{20}: Узяти зброю 2|{75}{76}{21}: Узяти зброю 3
+
+EN: {1D}: Use Grenade|{22}: Change Grenade Type
+UA: {1D}: Кинути гранату|{22}: Змінити тип гранат

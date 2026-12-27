@@ -1,0 +1,1291 @@
+# UA is what the game shows. {67} is a button icon: keep it. | forces a line break.
+
+## ev00
+
+EN: What the hell is going on down here?
+UA: Що тут у біса відбувається?
+
+EN: Get on board, sir.
+UA: Сідайте, сер.
+
+EN: We’re ready for wheels up.
+UA: Готові до зльоту.
+
+EN: Hoorah!
+UA: Ура!
+
+EN: C’mon you apes! You wanna live forever!?
+UA: Вперед, макаки! Чи ви збиралися жити вічно!?
+
+EN: The Russians have complete control of this place.
+UA: Росіяни повністю контролюють це місце.
+
+## ev03
+
+EN: The main gate is above you.
+UA: Головні ворота над вами.
+
+EN: You need to get up there and open it.
+UA: Треба піднятися туди й відчинити їх.
+
+EN: Burns.
+UA: Бернсе.
+
+EN: I need some backup.
+UA: Мені потрібне прикриття.
+
+EN: Franklin. Rios. You two escort Sam.
+UA: Франкліне, Ріосе. Супроводжуйте Сема.
+
+EN: Everyone else provide cover.
+UA: Решта, прикривайте їх.
+
+## ev04
+
+EN: A heat-source is coming up from within the substructure.
+UA: З глибини конструкції піднімається джерело тепла.
+
+EN: I need a bit more intel than that.
+UA: А трохи точніше можна?
+
+EN: Data analysis complete.
+UA: Аналіз даних завершено.
+
+EN: It’s highly probable we’re looking at the Russian KNRB-0 Argus robot
+UA: Найімовірніше, це російський робот KNRB-0 "Аргус",
+
+EN: that’s been at the center of the arms control debate.
+UA: той самий, через який сперечаються про контроль над озброєнням.
+
+EN: Oh shit!
+UA: От чорт!
+
+EN: I think I’m gonna need a bigger gun.
+UA: Здається, мені потрібна більша гармата.
+
+EN: It’s a monocoque design. They sacrificed armor for payload capacity,
+UA: Це монокок. Броню віддали заради вантажопідйомності,
+
+EN: so the outer shell should have some strength issues.
+UA: тож зовнішня оболонка має бути слабкою.
+
+EN: Motherfuckers!!
+UA: От сучі діти!!
+
+EN: They’d rather go all-out than bother with defense.
+UA: Їм аби бити щосили, а про захист байдуже.
+
+EN: Time to hit hard and make ’em regret it.
+UA: То вріжмо так, щоб пошкодували.
+
+## ev07
+
+EN: R.I.!
+UA: Роботи!
+
+EN: Go! Go! Go!
+UA: Вперед! Вперед! Вперед!
+
+EN: Burns. Look.
+UA: Бернсе. Глянь.
+
+EN: Hmph.
+UA: Гм.
+
+EN: They’re just trying to lure us in.
+UA: Вони просто заманюють нас.
+
+EN: I know that.
+UA: Сам знаю.
+
+EN: You want me to sacrifice an entire unit to help three men?
+UA: Хочеш, щоб я поклав цілий загін заради трьох бійців?
+
+EN: No. Let me do it.
+UA: Ні. Я сам.
+
+EN: You just keep the R.I.s off my ass.
+UA: А ти тримай роботів подалі від моєї дупи.
+
+## ev08
+
+EN: Enemy!
+UA: Ворог!
+
+EN: Lt. Col. Burns!
+UA: Підполковнику Бернс!
+
+EN: We’ll handle this.
+UA: Ми впораємося.
+
+EN: You two. Stay here.
+UA: Ви двоє. Лишайтеся тут.
+
+EN: Yes, sir!
+UA: Слухаюсь!
+
+EN: But you’ll die.
+UA: Але ж ви загинете.
+
+EN: Come on. We’re moving.
+UA: Ходімо. Рушаємо.
+
+EN: Shit.
+UA: Чорт.
+
+## ev09
+
+EN: Burns!
+UA: Бернсе!
+
+EN: Over there.
+UA: Он там.
+
+EN: Fuck those idiots.
+UA: До сраки тих ідіотів.
+
+EN: Wait!
+UA: Стривай!
+
+EN: You’re just going to leave them out there!?
+UA: Ти що, просто кинеш їх там!?
+
+EN: We’ll cover them from above!
+UA: Прикриємо їх згори!
+
+EN: Lock and load.
+UA: До бою.
+
+## ev0a
+
+EN: Fucking robot.
+UA: Довбаний робот.
+
+EN: We’ve still got one out there.
+UA: Там ще лишився наш.
+
+EN: Just shut that thing.
+UA: Та зачини вже ту штуку.
+
+EN: We can still help him!
+UA: Його ще можна врятувати!
+
+EN: Do what you like.
+UA: Роби що хочеш.
+
+## ev0b
+
+EN: Hurry up!
+UA: Швидше!
+
+EN: Just close the gate! Leave me!
+UA: Зачиняйте ворота! Лишіть мене!
+
+EN: You OK?
+UA: Ти цілий?
+
+EN: Sam!
+UA: Семе!
+
+EN: I’m going high.
+UA: Я піду верхом.
+
+EN: You take the squad down the low road.
+UA: А ти веди загін низом.
+
+EN: You don’t need me to hold your hand?
+UA: За ручку тебе вже не треба вести?
+
+EN: To drag your sorry ass into battle?
+UA: Чи тягти твою нещасну дупу в бій?
+
+## ev0d
+
+EN: Just one of you?
+UA: Лише один із вас?
+
+EN: Mike 2 was destroyed by enemy fire,
+UA: Майк 2 знищений ворожим вогнем,
+
+EN: and Mike 4 had a mechanical.
+UA: а в Майка 4 поломка.
+
+EN: Par for the course.
+UA: Усе як завжди.
+
+## ev11
+
+EN: Are the ambient light reflectors down?
+UA: Відбивачі світла вимкнулися?
+
+EN: Affirmative.
+UA: Так точно.
+
+## ev12
+
+EN: Elena, isn’t that Professor Candide?
+UA: Елено, то не професор Кандід?
+
+EN: Professor?
+UA: Професор?
+
+EN: No doubt about it. Sam, you have to help him!
+UA: Жодних сумнівів. Семе, врятуй його!
+
+EN: I know!|But I’m kinda busy right now!
+UA: Та знаю!|Але я зараз трохи зайнятий!
+
+## ev13
+
+EN: Professor!
+UA: Професоре!
+
+EN: What the hell is that thing?
+UA: Що це в біса таке?
+
+EN: I hate surprises!
+UA: Ненавиджу сюрпризи!
+
+EN: That will be far enough.
+UA: Далі ні кроку.
+
+EN: Zaitsev!!
+UA: Зайцев!!
+
+EN: What do you want with Candide!?
+UA: Навіщо тобі Кандід!?
+
+EN: There is much I want from Mr. Candide.
+UA: Мені багато чого треба від пана Кандіда.
+
+EN: Dammit!
+UA: Дідько!
+
+EN: You need practice!
+UA: Вам бракує практики!
+
+## ev14
+
+EN: Our business here is done.
+UA: Наші справи тут скінчено.
+
+EN: Do svidaniya!
+UA: До свіданія!
+
+EN: No!
+UA: Ні!
+
+EN: Fuck me!
+UA: Та щоб мене!
+
+## ev18
+
+EN: Yes, sir.
+UA: Слухаюсь.
+
+EN: We’re going on foot from here.|Elena, what’s the status on the road?
+UA: Звідси йдемо пішки.|Елено, що там на дорозі?
+
+EN: It’s going to be conspicuous, but your best option is the highway.
+UA: Ви будете як на долоні, але найкраще йти по шосе.
+
+EN: Affirmative. Bravo, let’s roll out.
+UA: Прийнято. Браво, рушаймо.
+
+## ev19
+
+EN: Elena, call in Super 35.
+UA: Елено, виклич Супер 35.
+
+EN: Not without air superiority.|It’s too big a risk.
+UA: Без переваги в повітрі - ні.|Ризик завеликий.
+
+EN: There is a monorail nearby you can use.
+UA: Поруч є монорейка, можна скористатися нею.
+
+EN: No. We’re going by air.
+UA: Ні. Полетимо.
+
+EN: I think I’ll take the monorail.
+UA: А я, мабуть, поїду монорейкою.
+
+EN: You and your god damn rides.
+UA: Знову ти зі своїми покатушками.
+
+## ev1b
+
+EN: Burns! Where the hell are you!?
+UA: Бернсе! Де тебе чорти носять!?
+
+EN: Below you! Just jump!
+UA: Під тобою! Просто стрибай!
+
+EN: Grab on!
+UA: Хапайся!
+
+EN: Declaring an emergency!
+UA: Аварійна ситуація!
+
+EN: Hold on!
+UA: Тримайтеся!
+
+EN: Private Daniel Grassi, MSOB-2, sir.
+UA: Рядовий Деніел Ґрассі, MSOB-2, сер.
+
+EN: I was stationed here, so I can take you to the enemy positions.
+UA: Я служив тут, тож можу провести вас до ворожих позицій.
+
+EN: Lead on, pri-
+UA: Веди, рядо...
+
+EN: This way, sir.
+UA: Сюди, сер.
+
+## ev1c
+
+EN: I’m in.
+UA: Я всередині.
+
+## ev1e
+
+EN: What happened?
+UA: Що сталося?
+
+EN: The plasma energy containment tank just blew.
+UA: Щойно вибухнув резервуар з плазмою.
+
+EN: Hold on...
+UA: Зачекайте...
+
+EN: This is bad, Sam.
+UA: Погані новини, Семе.
+
+EN: There’s a large hole in the outer containment wall of the colony!
+UA: У зовнішній стіні колонії величезна діра!
+
+EN: A hole!?
+UA: Діра!?
+
+EN: Sam! You two got a way out of this one?
+UA: Семе! Ви двоє можете звідти вибратися?
+
+EN: Our briefing said there were shelters below this area.
+UA: На інструктажі казали, що під цим районом є укриття.
+
+EN: You should be able to close an internal barrier down there.
+UA: Там унизу можна закрити внутрішній бар'єр.
+
+EN: OK! Move out, Bravo!
+UA: Гаразд! Браво, вперед!
+
+## ev1f
+
+EN: What’s it looking like outside?
+UA: Що там зовні?
+
+EN: There’re still some stragglers heading for the shelter.
+UA: Дехто ще не дістався укриття.
+
+EN: How much time we got left?
+UA: Скільки в нас часу?
+
+EN: Not sure...
+UA: Не знаю...
+
+EN: But if you don’t hurry, internal pressure in the colony will drop below sustainable levels.
+UA: Але якщо не поспішите, тиск у колонії впаде нижче безпечного рівня.
+
+EN: Enough with the physics.
+UA: Годі цієї фізики.
+
+EN: Just shut the damn blast doors.
+UA: Зачиняй кляті гермодвері.
+
+EN: We can’t do that! You’ve still got men out there!
+UA: Не можна! Там ще твої люди!
+
+EN: Men who were ready to die when they signed up for this mission.
+UA: Ці люди були готові померти, коли підписувалися на це завдання.
+
+EN: You know that.
+UA: І ти це знаєш.
+
+EN: Let’s not give up on them just yet.
+UA: Не ховай їх раніше часу.
+
+EN: There’s still time.
+UA: Час іще є.
+
+EN: I don’t take orders from DARPA.
+UA: DARPA мені не командир.
+
+EN: So this is how you do things?
+UA: То ось як ви працюєте?
+
+EN: Don’t you get sentimental with me.
+UA: Тільки не розкисай мені тут.
+
+EN: How many people you think have already died for this?
+UA: Скільки людей, по-твоєму, вже загинуло заради цього?
+
+EN: Failure is not an option now. It never was.
+UA: Тепер програти не можна. І ніколи не можна було.
+
+EN: So you fail those men out there instead?
+UA: То краще зрадити тих людей за дверима?
+
+EN: What part of "Marines complete the mission" did you not understand?
+UA: Що саме в словах "морпіхи виконують завдання" ти не зрозумів?
+
+EN: We do what has to be done.
+UA: Ми робимо те, що мусимо.
+
+EN: I don’t pick and choose how.
+UA: А як саме, я не перебираю.
+
+EN: You go ahead.
+UA: Ідіть уперед.
+
+EN: I’ll make sure our rear flank is covered.
+UA: Я прикрию тил.
+
+EN: This high-speed elevator can take us right up to the enemy position.
+UA: Цей швидкісний ліфт підніме нас просто до ворожих позицій.
+
+EN: You really think this is gonna be the lifeline that drags the US out of recession?
+UA: Ти справді думаєш, що це витягне США з кризи?
+
+EN: History should lend credence to that theory.
+UA: Історія підтверджує цю теорію.
+
+EN: Even with the sacrifice of San Francisco?
+UA: Навіть ціною Сан-Франциско?
+
+EN: I never planned for that to happen.
+UA: Цього я не планувала.
+
+EN: But sacrifice of some sort is unavoidable.
+UA: Але без жертв не обійтися.
+
+EN: This is not the time or the place for regrets.
+UA: Зараз не час і не місце шкодувати.
+
+EN: The ends come before the means now.
+UA: Тепер мета важливіша за засоби.
+
+EN: Then I will let you handle the means.
+UA: Тоді засоби залишу вам.
+
+EN: And I will bring about the ends.
+UA: А я подбаю про мету.
+
+EN: Let’s go!
+UA: Вперед!
+
+## ev21
+
+EN: Elena, how should we proceed?
+UA: Елено, куди нам далі?
+
+EN: If you cross the drawbridge and cut through the terminal,
+UA: Якщо перейдете розвідний міст і пройдете крізь термінал,
+
+EN: you’ll end up right on top of the highway.
+UA: вийдете просто на шосе.
+
+EN: The drawbridge is up, and it ain’t movin’.
+UA: Міст піднятий і опускатися не збирається.
+
+EN: Then you’re just going to have to find the manual controls on the other side.
+UA: Тоді доведеться знайти ручне керування на тому боці.
+
+EN: Wheels down, Bravo 6.
+UA: Сідаємо, Браво 6.
+
+EN: Burns, have Super 35 land on the opposite bank.
+UA: Бернсе, хай Супер 35 сяде на тому березі.
+
+EN: Gotcha.
+UA: Зрозумів.
+
+EN: You hear that, Super 35?
+UA: Чув, Супер 35?
+
+EN: Land on the other side of the bridge.
+UA: Сідайте по той бік мосту.
+
+EN: Enemy fire!
+UA: Ворожий вогонь!
+
+EN: Super 35, provide air support!
+UA: Супер 35, підтримайте з повітря!
+
+EN: You can land when we clear these assholes out!
+UA: Сядете, коли ми вичистимо цих покидьків!
+
+EN: Happy hunting, Bravo 6.
+UA: Вдалого полювання, Браво 6.
+
+## ev22
+
+EN: Professor Candide!
+UA: Професоре Кандід!
+
+EN: Sam...
+UA: Семе...
+
+EN: Where are the Marines?
+UA: А де морпіхи?
+
+EN: I’m alone, Frank.
+UA: Я сам, Френку.
+
+EN: Stay back!
+UA: Не підходь!
+
+EN: I’ve told you we can’t trust the Commander-in-Chief!
+UA: Я ж казав, що головнокомандувачці не можна вірити!
+
+EN: Why are you working with the military?
+UA: Чому ти працюєш на військових?
+
+EN: Frank...
+UA: Френку...
+
+EN: Thank god!
+UA: Слава Богу!
+
+EN: I stopped it in time.
+UA: Я встиг його зупинити.
+
+EN: Burns! Why!?
+UA: Бернсе! Навіщо!?
+
+EN: Sorry, Sam.
+UA: Вибач, Семе.
+
+EN: This fight is for the men going home in pine boxes now.
+UA: Тепер я б'юся за тих, хто повернеться додому в труні.
+
+EN: I’m changing the microwave’s target to Moscow.
+UA: Я перенацілюю мікрохвильовий промінь на Москву.
+
+EN: Why would the President order this!?
+UA: Навіщо президентці такий наказ!?
+
+EN: Consider it a kind of...
+UA: Вважай, що це такий собі...
+
+EN: Economic stimulus package.
+UA: Пакет економічної допомоги.
+
+EN: What!?
+UA: Що!?
+
+EN: War is not economic stimulus!
+UA: Війна - це не допомога економіці!
+
+EN: San Francisco is gone now!!
+UA: Сан-Франциско більше нема!!
+
+EN: That was for the good of all Americans!
+UA: Це було заради всіх американців!
+
+EN: The target can’t be reset with this panel, Burns.
+UA: З цього пульта ціль не змінити, Бернсе.
+
+EN: You think I don’t know that.
+UA: Думаєш, я не знаю?
+
+EN: Besides, I was gonna retarget this thing the old fashioned way.
+UA: Я й так збирався навести цю штуку по-старому.
+
+EN: Manually.
+UA: Вручну.
+
+EN: And you expect me to just stand by and watch!?
+UA: І думаєш, я просто стоятиму й дивитимуся!?
+
+EN: Well, well. You’re on a battlefield now, Sammy boy.
+UA: Так-так. Тепер ти на полі бою, Семмі.
+
+EN: Let’s see you fight for what you believe in.
+UA: Подивимося, як ти б'єшся за те, у що віриш.
+
+## ev23
+
+EN: Reinforcements, Sam.
+UA: Підкріплення, Семе.
+
+EN: Wonderful.
+UA: Чудово.
+
+EN: Burns! You’ve gotta stay still!
+UA: Бернсе! Лежи й не рухайся!
+
+EN: You win, Sam.
+UA: Ти переміг, Семе.
+
+EN: Now get out of here!
+UA: А тепер забирайся звідси!
+
+EN: No, we leave together.
+UA: Ні, підемо разом.
+
+EN: Get out of here!!
+UA: Тікай звідси!!
+
+EN: That’s an order.
+UA: Це наказ.
+
+EN: My men are dead.
+UA: Мої люди загинули.
+
+EN: I belong with them.
+UA: Моє місце з ними.
+
+## ev24
+
+EN: Two down!
+UA: Двоє готові!
+
+EN: Elena, this is a slave unit...
+UA: Елено, це керована машина...
+
+EN: He must have been operating them remotely.
+UA: Мабуть, він керував ними здалеку.
+
+EN: Yeah... and controlling both of them at the same time.
+UA: Так... і обома одночасно.
+
+EN: And he stuffed them with tactical nukes.
+UA: Ще й напхав їх тактичними ядерними зарядами.
+
+EN: It was a pleasure meeting you.
+UA: Приємно було познайомитися.
+
+EN: Zaitsev! Your bombs are gonna to knock the colony out of orbit!
+UA: Зайцев! Твої бомби зіб'ють колонію з орбіти!
+
+EN: You cannot be foolish enough to think I would let it fall back into American hands.
+UA: Невже ви такі дурні, щоб думати, ніби я поверну її американцям?
+
+EN: I’d be more worried about my own whereabouts if I were you.
+UA: На вашому місці я б хвилювався про те, де зараз ви.
+
+EN: Seeing as how you are...
+UA: Адже ви...
+
+EN: Actually there.
+UA: таки там.
+
+EN: I’d rather be dead than a slave.
+UA: Краще здохнути, ніж бути рабом.
+
+EN: Elena, I’m on my way.
+UA: Елено, я йду.
+
+EN: There are escape pods above you. Get in one of those.
+UA: Над тобою рятувальні капсули. Сідай в одну з них.
+
+EN: Sounds good.
+UA: Гарна думка.
+
+## ev25
+
+EN: I’m in the escape pod!
+UA: Я в капсулі!
+
+EN: Ejecting now.
+UA: Катапультуюся.
+
+EN: OK, Sam.
+UA: Гаразд, Семе.
+
+EN: I’ll be waiting near the escape hatch.
+UA: Чекатиму біля аварійного люка.
+
+EN: Sam!!
+UA: Семе!!
+
+EN: Where are you!?
+UA: Де ти!?
+
+EN: Oh no...
+UA: О ні...
+
+EN: Sam!! |No...
+UA: Семе!!|Ні...
+
+EN: Don’t go making funeral arrangements just yet.
+UA: Рано ще мене ховати.
+
+EN: You’re alive!
+UA: Ти живий!
+
+EN: Are you hurt?
+UA: Тебе поранено?
+
+EN: Here we go.
+UA: Поїхали.
+
+EN: Elena!
+UA: Елено!
+
+EN: I’m sorry about the Professor, Sam.
+UA: Мені шкода професора, Семе.
+
+EN: So am I.
+UA: І мені.
+
+EN: You know, I’m not that different from Burns.
+UA: Знаєш, я не дуже відрізняюся від Бернса.
+
+EN: Huh?
+UA: Що?
+
+EN: We both sacrificed others to uphold our own ideals.
+UA: Ми обидва жертвували іншими заради власних ідеалів.
+
+EN: But Sam, you saved so many more than that.
+UA: Але ж ти врятував набагато більше людей, Семе.
+
+EN: Yeah...
+UA: Так...
+
+EN: Mission accomplished.
+UA: Завдання виконано.
+
+EN: Our ascent to power is complete. On to the next phase.
+UA: Наш шлях до влади завершено. Переходимо до наступного етапу.
+
+EN: This is the end of my Presidency.
+UA: На цьому моє президентство закінчено.
+
+## ev28
+
+EN: Thank you for dispatching one of my many nuisances.
+UA: Дякую, що позбулися одного з моїх численних клопотів.
+
+EN: Are you kidding me!?
+UA: Та ви знущаєтеся!?
+
+EN: Die.
+UA: Помри.
+
+EN: Nothing better than a smoke to remind you you’re alive.
+UA: Ніщо так не нагадує, що ти живий, як добра цигарка.
+
+EN: Just won’t let me finish this one in peace, will ya?
+UA: Не дасте мені спокійно докурити, так?
+
+EN: A dead man’s last cigar... Take your time.
+UA: Остання цигарка мерця... Не поспішай.
+
+EN: I’d rather hear something other than bullshit from you.
+UA: Краще скажи щось, окрім брехні.
+
+EN: You want some truth, comrade? Here is glimpse.
+UA: Хочеш правди, товаришу? Ось тобі краплина.
+
+EN: Madame Winters backed our takeover of Russia.
+UA: Пані Вінтерс підтримала наше захоплення Росії.
+
+EN: The President was behind your coup?
+UA: За вашим переворотом стояла президентка?
+
+EN: She promised to support our sovereign government.
+UA: Вона обіцяла підтримати наш суверенний уряд.
+
+EN: I said no bullshit.
+UA: Я ж казав: без брехні.
+
+EN: To Winters, war was necessary to regain economic footing and reassert world hegemony.
+UA: Війна була потрібна Вінтерс, щоб підняти економіку й повернути світове панування.
+
+EN: What more suitable target than us?
+UA: А хто підходить на роль цілі краще за нас?
+
+EN: So she used you as a pretext for war.
+UA: Тобто ви стали для неї приводом до війни.
+
+EN: We had no choice but to proclaim war before we were attacked ourselves.
+UA: Нам лишалося тільки оголосити війну, поки не напали на нас.
+
+EN: I can’t condone Winters trying to attack Moscow,
+UA: Я не виправдовую Вінтерс за удар по Москві,
+
+EN: but you have no right to declare war with a weapon of mass destruction.
+UA: але ви не маєте права починати війну зброєю масового знищення.
+
+EN: The betrayed have a right to retribution.
+UA: Зраджені мають право на відплату.
+
+EN: You cannot deny this.
+UA: Ти не можеш цього заперечити.
+
+EN: If you’re gonna make this my fight...
+UA: Якщо вже ви втягли мене в цей бій...
+
+EN: Then I’m gonna end it.
+UA: То я його й закінчу.
+
+## ev2a
+
+EN: Shove some tungsten up this tunnel’s ass.
+UA: Запхайте в сраку цього тунелю трохи вольфраму.
+
+EN: Roger that.
+UA: Прийнято.
+
+EN: This colony won’t be walking straight for a while.
+UA: Після такого колонія ще довго рівно не ходитиме.
+
+## ev30
+
+EN: We don’t have time for this. Fly that thing down its throat!
+UA: Нема коли з ним панькатися. Загнати цю штуку йому в горлянку!
+
+EN: OK. I’ll activate the engine and have Elena handle the rest.
+UA: Гаразд. Я запущу двигун, а решту зробить Елена.
+
+EN: Elena, can you hijack this thing remotely?
+UA: Елено, можеш перехопити керування?
+
+EN: Negative. The jamming signal is encrypted.
+UA: Ні. Сигнал глушіння зашифрований.
+
+EN: Damn. Guess this one’s up to me.
+UA: Чорт. Доведеться мені самому.
+
+EN: Sam! What are you doing?
+UA: Семе! Що ти робиш?
+
+EN: Watch and learn.
+UA: Дивись і вчися.
+
+EN: This is gonna hurt!
+UA: Зараз буде боляче!
+
+EN: I’m getting good at this falling-out- of-transports thing, don’t you think?
+UA: А я вже наловчився випадати з транспорту, правда?
+
+EN: More like getting good at looking like an asshole.
+UA: Радше наловчився виглядати дурнем.
+
+## ev31
+
+EN: Enemy aircraft approaching at high speed.
+UA: Ворожа авіація наближається на великій швидкості.
+
+EN: You need to get aboard now!
+UA: Негайно на борт!
+
+EN: Thank you, sir.
+UA: Дякую, сер.
+
+EN: Well done!
+UA: Молодці!
+
+EN: Be a little bit more careful next time. Got it, Elena?
+UA: Наступного разу трохи обережніше. Гаразд, Елено?
+
+EN: Sorry.
+UA: Вибач.
+
+EN: Damn flies must be looking to get swatted!
+UA: Кляті мухи самі просяться під мухобійку!
+
+EN: Bravo, time to recycle these tin-cans!
+UA: Браво, час здати ці бляшанки на брухт!
+
+## ev32
+
+EN: Well, that wasn’t very much fun...
+UA: Не скажу, що було весело...
+
+EN: I’m increasing velocity.
+UA: Збільшую швидкість.
+
+EN: Got it.
+UA: Прийнято.
+
+EN: Oh fuck me...
+UA: Ой, бляха...
+
+EN: Bail out!!
+UA: Стрибаймо!!
+
+EN: Oh shit!!
+UA: От чорт!!
+
+EN: Oh god...
+UA: О боже...
+
+EN: Not gonna live that one down.
+UA: Цього мені довіку не забудуть.
+
+EN: Well, at least you’re alive.
+UA: Зате ти живий.
+
+EN: Hey hey! Not so loud.
+UA: Гей-гей! Не так голосно.
+
+EN: I already feel like a drum corps is beating on my skull.
+UA: У мене й так у голові барабанний оркестр.
+
+EN: Where do I need to go?
+UA: Куди мені йти?
+
+EN: You’re going to have to head to the airport.
+UA: Доведеться йти до аеропорту.
+
+EN: I’m sure our robot friend’ll be happy to see me again.
+UA: Наш друг-робот мені точно зрадіє.
+
+EN: Sorry, I don’t see any way around it.
+UA: Вибач, іншого шляху я не бачу.
+
+EN: Then off I go.
+UA: То я пішов.
+
+## ev35
+
+EN: Wonderful. They even made flying merry-go-rounds!
+UA: Чудово. Вони навіть зробили літаючу карусель!
+
+EN: You’re welcome to take a ride.
+UA: Можеш покататися.
+
+EN: That would be the jamming transmitter.
+UA: А це, мабуть, передавач, що нас глушить.
+
+EN: I just scanned it quickly.
+UA: Я швидко його просканувала.
+
+EN: You won’t be able to take that installation down with standard fire.
+UA: Звичайною зброєю цю установку не знищити.
+
+EN: We’d better take it down, or our reinforcements aren’t coming.
+UA: Її треба збити, інакше підкріплення не прийде.
+
+EN: Bravo, aim for that red core!
+UA: Браво, ціляйте в те червоне ядро!
+
+EN: Don’t stop shooting ’til you’re out of ammo!
+UA: Стріляйте, доки є набої!
+
+## ev36
+
+EN: The signal’s no longer being jammed!
+UA: Сигнал більше не глушать!
+
+EN: Alright! Let’s get these troop transports on the ground and head for the Central Building!
+UA: Чудово! Саджаймо транспорти й рушаймо до Центральної будівлі!
+
+EN: So much for your ride on the merry-go-round, son.
+UA: От і покатався на каруселі, синку.
+
+EN: It’s me.
+UA: Це я.
+
+EN: Why did you attack!?|We were supposed to be cooperating!
+UA: Чому ви напали!?|Ми ж мали співпрацювати!
+
+EN: Do you take me for a fool?
+UA: Ви маєте мене за дурня?
+
+EN: Cooperation is mutual exploitation.
+UA: Співпраця - це взаємне використання.
+
+EN: We have merely exploited you first.
+UA: Просто ми використали вас першими.
+
+EN: What are you saying?
+UA: Про що ви?
+
+EN: I am saying that our spirit of cooperation may be a little less spirited.
+UA: Про те, що наш дух співпраці дещо вивітрився.
+
+EN: It is time to move on.
+UA: Час рухатися далі.
+
+EN: We will speak again after your unconditional surrender.
+UA: Поговоримо знову після вашої беззастережної капітуляції.
+
+EN: Damn you!
+UA: Будьте ви прокляті!
+
+## ev37
+
+EN: Two of ’em this time.
+UA: Цього разу їх двоє.
+
+EN: Miss me, sweetheart?
+UA: Скучила за мною, красуне?
+
+EN: Jesus, you!?
+UA: Господи, ти!?
+
+EN: I liked you better when I thought you were dead.
+UA: Ти мені більше подобався, коли я думав, що ти мертвий.
+
+EN: And I liked you better when I didn’t have to hear your shit.
+UA: А ти мені, коли я не чув твого патякання.
+
+EN: They must think I like punishment.
+UA: Вони, мабуть, думають, що мені подобається, коли мене б'ють.
+
+## ev38
+
+EN: Elena, take control of this thing!
+UA: Елено, перехопи цю штуку!
+
+EN: Whenever you’re ready, Sam.
+UA: Коли будеш готовий, Семе.
+
+EN: We’ll be fine. Keep moving forward!
+UA: З нами все гаразд. Рухайся далі!
+
+EN: Hold on! I’m coming after you!
+UA: Тримайся! Я йду по тебе!
+
+## ev39
+
+EN: The hell is that thing?
+UA: Що це в біса таке?
+
+EN: It’s a god damn Kreon. Bigger than I thought it’d be.
+UA: Це клятий "Креон". Більший, ніж я думав.
+
+EN: That thing is at least a 1000 feet tall!!
+UA: Він же метрів триста заввишки!!
+
+EN: That was easier than expected.
+UA: Це було легше, ніж я думав.
+
+EN: That big piece o’work won’t be.
+UA: А от із цією бандурою так не вийде.
+
+## ev3c
+
+EN: That got it open!
+UA: Відчинили!
+
+EN: Everyone help Sam get inside that opening!
+UA: Допоможіть Семові пробратися всередину!
+
+EN: I’ve reached the Central Building and will be handling the MSOB team rescue.
+UA: Я біля Центральної будівлі. Беруся рятувати групу MSOB.
+
+## ev3e
+
+EN: The cannon’s hooked up to this power line, right.
+UA: Гармата живиться від цієї лінії, так?
+
+EN: If you can destroy the Pump Source,
+UA: Якщо знищити джерело накачування,
+
+EN: that should reverse the polarity on the gain medium and cause a critical explosion.
+UA: полярність активного середовища зміниться, і воно вибухне.
+
+EN: On it.
+UA: Беруся.
+
+## ev3f
+
+EN: They really rolled out the welcome mat.
+UA: Та вони нам червону доріжку розстелили.
+
+EN: Must have a thing for VIPs.
+UA: Мабуть, люблять важливих гостей.
+
+EN: Head for the control tower on the other side of the bridge.
+UA: Прямуй до вежі керування на тому боці мосту.
+
+EN: Easy for you to say.
+UA: Легко тобі казати.
+
+## ev44
+
+EN: You want me to take this thing out, right?
+UA: Хочеш, щоб я знищив цю штуку, так?
+
+EN: Then what do I do?
+UA: А далі що?
+
+EN: Well...
+UA: Ну...
+
+EN: Hey!
+UA: Гей!
+
+EN: I don’t plan on blowing up with this thing!
+UA: Я не збираюся вибухати разом із нею!
+
+EN: This is Bravo 6.
+UA: Це Браво 6.
+
+EN: I’ve rescued the Marines and am heading back to the transport ship.
+UA: Морпіхів урятовано, повертаюся до транспорту.
+
+EN: We need that laser out of commission now!
+UA: Лазер треба вивести з ладу негайно!
+
+EN: I’ll pick you up when it’s done.
+UA: Я заберу тебе, коли закінчиш.
+
+EN: That helps.
+UA: Оце вже краще.
+
+## ev51
+
+EN: The Order of the Russian Star now welcomes you to the inauguration of a new Russian state.
+UA: "Орден Російської Зірки" вітає вас на інавгурації нової російської держави.
+
+EN: My order is now the only authority in Russia.
+UA: Відтепер мій орден - єдина влада в Росії.
+
+EN: In ten hours, we exercise our new found strength once again.
+UA: За десять годин ми знову застосуємо нашу нову силу.
+
+EN: There is but one way to prevent the destruction of New York City...
+UA: Є лише один спосіб урятувати Нью-Йорк від знищення...
+
+EN: Your complete and unconditional surrender.
+UA: Ваша повна й беззастережна капітуляція.
+
+EN: My fellow Americans,
+UA: Любі американці!
+
+EN: today has been a day of great tragedy.
+UA: Сьогодні день великої трагедії.
+
+EN: San Francisco will never be the same,
+UA: Сан-Франциско вже ніколи не буде таким, як раніше,
+
+EN: and the toll of our war has increased by
+UA: а ціна нашої війни зросла
+
+EN: countless men, women, and children.
+UA: на незліченну кількість чоловіків, жінок і дітей.
+
+EN: Their loss is deeply felt by every American.
+UA: Цю втрату відчуває кожен американець.
+
+EN: To those who have committed this heinous act, we say firmly:
+UA: Тим, хто скоїв цей жахливий злочин, ми твердо кажемо:
+
+EN: We will not negotiate with those who wish to destroy us.
+UA: ми не ведемо переговорів із тими, хто хоче нас знищити.
+
+EN: Our strength is unmatched,
+UA: Наша сила не має рівних,
+
+EN: our will resolute.
+UA: наша воля незламна.
+
+EN: We will be victorious.
+UA: Ми переможемо.
+
+EN: God bless you all,
+UA: Хай Бог благословить вас усіх,
+
+EN: and God bless the United States of America.
+UA: і хай Бог благословить Сполучені Штати Америки.
+
+EN: SC-01 Providence is currently under the control of those responsible for the coup in Moscow.
+UA: SC-01 "Провіденс" зараз під контролем тих, хто влаштував переворот у Москві.
+
+EN: We believe the operation’s being led by a red known as Zaitsev.
+UA: Ми вважаємо, що операцією керує червоний на прізвище Зайцев.
+
+EN: Oh yeah...
+UA: А, так...
+
+EN: This is Sam.
+UA: Це Сем.
+
+EN: DARPA sent him to come along with us.
+UA: DARPA відправила його з нами.
+
+EN: Men, we’ve got 8 hours to stop New York from becoming the next San Francisco.
+UA: Хлопці, у нас 8 годин, щоб Нью-Йорк не став другим Сан-Франциско.
+
+EN: Make no mistake.
+UA: Майте на увазі:
+
+EN: We will stop that from happening.
+UA: ми цього не допустимо.
+
+EN: Sam, I am not sure if you’ve noticed,
+UA: Семе, не знаю, чи ти помітив,
+
+EN: but your new friends don’t seem too fond of you.
+UA: але твої нові друзі тебе, здається, не дуже люблять.
+
+EN: DARPA operatives take their orders directly from POTUS and SECDEF.
+UA: DARPA підпорядковується напряму президентці та міністрові оборони.
+
+EN: These guys are just interested in marking their territory.
+UA: А ці хлопці просто мітять територію.
+
+EN: Sam, remember why we are here...
+UA: Семе, пам'ятай, чому ми тут...
+
+EN: Just listen to me.
+UA: Просто вислухайте мене.
+
+EN: The American government has been betrayed by one of its one.
+UA: Американський уряд зрадила людина з його ж лав.
+
+EN: You two are the only ones I can trust with this information.
+UA: Лише вам двом я можу це довірити.
+
+EN: The Russian military is planning on using the Microwave Energy Array to attack the US.
+UA: Російські військові хочуть ударити по США мікрохвильовим випромінювачем.
+
+EN: As its designer, I cannot abide this misuse for such a heinous purpose.
+UA: Я його сконструював і не можу допустити такого жахливого злочину.
+
+EN: You know what must be done.
+UA: Ви знаєте, що робити.
+
+EN: We’ll get the Professor back.
+UA: Ми повернемо професора.
+
+EN: This place, hell, even this suit,
+UA: Це місце і навіть цей костюм
+
+EN: runs on his energy designs.
+UA: працюють на його енергетичних розробках.
+
+EN: He’s too valuable to kill.
+UA: Він надто цінний, щоб його вбили.
+
+EN: I know.
+UA: Знаю.
+
+EN: This the toy you’ve been working on?
+UA: Це та іграшка, над якою ви працювали?
+
+EN: Not even scratched! You did get some training in this thing, right?
+UA: Навіть не подряпаний! Тебе ж учили в ньому ходити, правда?
+
+EN: Our simulators are very thorough.
+UA: У нас дуже ретельні симулятори.
+
+EN: They did quite a number on you, huh?
+UA: Добряче тебе пошматували, га?
+
+EN: We could use you as a test subject at DARPA.
+UA: Нам у DARPA такий піддослідний придався б.
+
+EN: What the fuck, man!?
+UA: Якого біса, чуваче!?
+
+EN: We’re going in hard and fast! All units proceed to the ramps!
+UA: Заходимо швидко й жорстко! Усі підрозділи до рамп!
+
+EN: You’re not allowed to smoke on the ship.
+UA: На кораблі не курять.
